@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>전기기능사 KEC 정리 | 전압 구분·전선 색상·접지·절연저항·누전차단기 정격</title>
+  <meta name="description" content="전기기능사 KEC 정리를 2026년 시행 한국전기설비규정(기후에너지환경부 공고 제2025-227호) 기준으로 정리했습니다. KEC 전압 구분, KEC 121.2 전선 색상(옛 R·S·T 비교표), 누전차단기 정격·동작시간, 접지·절연저항 표, 과전류 보호까지 한 장에 담았습니다.">
+  <meta name="keywords" content="전기기능사 KEC 정리, KEC 전선 색상, KEC 전압 구분, KEC 접지 절연저항, 누전차단기 정격, 한국전기설비규정, KEC 121.2, KEC 211.2.4, 접지도체 최소 단면적, 저압전로 절연저항, 전기기능사 전기설비">
+  <meta name="author" content="전기기능사 CBT">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0f1e3d">
+
+  <!-- canonical: 실제 배포 주소 (GitHub Pages) -->
+  <link rel="canonical" href="https://hansunok.github.io/exam_elec_kec.html">
+
+  <!-- Open Graph (SNS 공유 미리보기) -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="전기기능사 CBT">
+  <meta property="og:title" content="전기기능사 KEC 정리 — 전압 구분·전선 색상·접지·절연저항·누전차단기">
+  <meta property="og:description" content="2026년 시행 한국전기설비규정(KEC) 기준으로 전압 구분, 전선 색상, 누전차단기 정격, 접지·절연저항, 과전류 보호를 표로 한눈에 정리했습니다.">
+  <meta property="og:url" content="https://hansunok.github.io/exam_elec_kec.html">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary">
+
+  <!-- 파비콘: 외부 파일 없이 인라인 SVG(data URI)로 표시 -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1e3d'/%3E%3Cpath d='M36 8 16 37h13l-3 19 22-30H34l2-18z' fill='%23fbbf24'/%3E%3C/svg%3E">
+
+  <!-- Google AdSense 자동 광고(Auto Ads) 스크립트 (게시자 ID: ca-pub-9185416760411328) -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9185416760411328" crossorigin="anonymous"></script>
+
+  <!-- 구조화 데이터 (Article) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "전기기능사 KEC 정리 — 전압 구분·전선 색상·접지·절연저항·누전차단기",
+    "description": "전기기능사 KEC 정리를 2026년 시행 한국전기설비규정(기후에너지환경부 공고 제2025-227호) 기준으로 정리했습니다. KEC 전압 구분, KEC 121.2 전선 색상(옛 R·S·T 비교표), 누전차단기 정격·동작시간, 접지·절연저항 표, 과전류 보호까지 한 장에 담았습니다.",
+    "inLanguage": "ko",
+    "datePublished": "2026-12-31",
+    "dateModified": "2026-12-31",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://hansunok.github.io/exam_elec_kec.html"
+    },
+    "url": "https://hansunok.github.io/exam_elec_kec.html",
+    "author": {
+      "@type": "Organization",
+      "name": "전기기능사 CBT",
+      "url": "https://hansunok.github.io/exam_elec.html"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "전기기능사 CBT",
+      "url": "https://hansunok.github.io/exam_elec.html"
+    },
+    "about": [
+      { "@type": "Thing", "name": "전기기능사 KEC 정리" },
+      { "@type": "Thing", "name": "KEC 전선 색상" },
+      { "@type": "Thing", "name": "KEC 전압 구분" },
+      { "@type": "Thing", "name": "KEC 접지 절연저항" },
+      { "@type": "Thing", "name": "누전차단기 정격" }
+    ],
+    "keywords": "전기기능사 KEC 정리, KEC 전선 색상, KEC 전압 구분, KEC 접지 절연저항, 누전차단기 정격"
+  }
+  </script>
+
+  <!-- 구조화 데이터 (FAQPage) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "KEC 전선 색상에서 L1·L2·L3·N은 각각 무슨 색인가요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "KEC 121.2 표 121.2-1에 따라 L1은 갈색, L2는 흑색, L3는 회색, 중성선 N은 청색, 보호도체 PE는 녹색-노란색입니다. 옛 내선규정의 R상 흑색·S상 적색·T상 청색과 헷갈리지 않도록 주의하세요."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "KEC에서 저압·고압·특고압은 어떻게 구분하나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "전기설비기술기준 제3조와 KEC 111.1에 따라 교류는 1 kV 이하, 직류는 1.5 kV 이하가 저압입니다. 고압은 교류 1 kV 초과·직류 1.5 kV 초과이면서 7 kV 이하이고, 특고압은 7 kV 초과입니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "누전차단기의 정격감도전류와 동작시간 기준은?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "인체감전보호용 누전차단기는 정격감도전류 30 mA 이하, 동작시간 0.03초 이하의 전류동작형입니다. 욕실·화장실 콘센트는 15 mA 이하·0.03초 이하(KEC 234.5.1)이고, 정격전부하전류 50 A 이상인 기기는 산업안전보건기준에 따라 200 mA 이하·0.1초 이내로 할 수 있습니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "저압전로의 절연저항 기준값은 얼마인가요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "전기설비기술기준 제52조에 따라 SELV·PELV는 DC 250 V 시험전압으로 0.5 MΩ 이상, FELV와 500 V 이하는 DC 500 V로 1.0 MΩ 이상, 500 V 초과는 DC 1,000 V로 1.0 MΩ 이상이어야 합니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "접지도체의 최소 단면적은 얼마인가요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "큰 고장전류가 흐르지 않는 경우 접지도체 최소 단면적은 구리 6 mm² 이상, 철제 50 mm² 이상입니다(KEC 142.3.1). 피뢰시스템이 접속되는 경우 구리 16 mm² 이상이며, 변압기 중성점 접지도체는 공칭단면적 16 mm² 이상(7 kV 이하 전로 등은 6 mm² 이상)입니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "건조한 곳에 시설하는 기계기구는 지금도 외함 접지를 생략할 수 있나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "아닙니다. 2025년 12월 30일 개정으로 KEC 142.7의 기계기구 철대·금속제 외함 접지 생략 조항이 삭제되어, 현행 2026년 1월 5일 시행본에서는 건조한 곳·대지전압 150 V 이하·이중절연 등의 사유로 접지를 생략할 수 없습니다. 다만 이런 사유는 KEC 211.2.4 누전차단기 설치를 적용하지 않는 경우로는 남아 있으므로 혼동하지 않아야 합니다."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- 구조화 데이터 (BreadcrumbList) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "글틈 홈", "item": "https://hansunok.github.io/" },
+      { "@type": "ListItem", "position": 2, "name": "전기기능사 CBT 모의고사", "item": "https://hansunok.github.io/exam_elec.html" },
+      { "@type": "ListItem", "position": 3, "name": "전기기능사 KEC 정리", "item": "https://hansunok.github.io/exam_elec_kec.html" }
+    ]
+  }
+  </script>
+
+  <style>
+    /* =========================================================
+       디자인 토큰 (네이비 · 앰버 · 화이트) — exam_elec.html과 동일 계열
+       ========================================================= */
+    :root{
+      --navy-950:#0b1730;
+      --navy-900:#0f1e3d;
+      --navy-800:#162b52;
+      --navy-700:#1f3b6e;
+      --navy-600:#2a4f8f;
+      --navy-100:#e9eff9;
+      --navy-50:#f3f6fb;
+      --amber-600:#b86e00;
+      --amber-500:#f59e0b;
+      --amber-400:#fbbf24;
+      --amber-100:#fff1d6;
+      --amber-50:#fffaef;
+      --bg:#f2f5fa;
+      --card:#ffffff;
+      --text:#172033;
+      --muted:#5d6b82;
+      --line:#dde4ef;
+      --ok:#127a3d;
+      --radius:16px;
+      --shadow:0 1px 2px rgba(15,30,61,.04), 0 8px 24px rgba(15,30,61,.06);
+      --font:"Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+    body{margin:0;font-family:var(--font);background:var(--bg);color:var(--text);font-size:16px;line-height:1.68;word-break:keep-all;overflow-wrap:anywhere}
+    a{color:inherit}
+    img,svg{max-width:100%}
+    :focus-visible{outline:3px solid var(--amber-400);outline-offset:2px}
+
+    .skip-link{position:absolute;left:-9999px;top:0;background:var(--navy-900);color:#fff;padding:10px 16px;border-radius:0 0 10px 0;z-index:200;font-weight:700;font-size:13px;text-decoration:none}
+    .skip-link:focus{left:0}
+
+    /* 헤더 */
+    .site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+    .header-inner{max-width:920px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy-900);min-width:0}
+    .brand-mark{width:36px;height:36px;border-radius:11px;background:var(--navy-900);display:grid;place-items:center;flex:none;box-shadow:0 4px 10px rgba(15,30,61,.22)}
+    .brand-mark svg{width:20px;height:20px;display:block}
+    .brand-text{display:flex;flex-direction:column;min-width:0}
+    .brand-name{font-weight:800;font-size:16.5px;letter-spacing:-.02em;line-height:1.2;white-space:nowrap}
+    .brand-sub{font-size:11px;font-weight:600;color:var(--muted);margin-top:2px;white-space:nowrap}
+    .header-links{display:flex;align-items:center;gap:6px;flex:none}
+    .header-link{display:inline-flex;align-items:center;gap:5px;text-decoration:none;font-size:13px;font-weight:700;padding:8px 12px;border-radius:10px;color:var(--navy-800);background:var(--navy-50);border:1px solid var(--line);white-space:nowrap}
+    .header-link:hover{background:var(--navy-100)}
+    .header-link.is-primary{background:var(--navy-900);border-color:var(--navy-900);color:#fff}
+    .header-link.is-primary:hover{background:var(--navy-800)}
+
+    /* 레이아웃 · 공통 */
+    .container{max-width:920px;margin:0 auto;padding:20px 16px 56px}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+    section[id]{scroll-margin-top:74px}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px}
+
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid transparent;border-radius:12px;font:inherit;font-weight:700;font-size:15px;padding:11px 18px;cursor:pointer;text-decoration:none;line-height:1.3;transition:transform .08s, background .15s}
+    .btn:active{transform:translateY(1px)}
+    .btn-amber{background:linear-gradient(180deg,#fbbf24,#f59e0b);color:#3b2500;box-shadow:0 4px 12px rgba(245,158,11,.28)}
+    .btn-amber:hover{filter:brightness(1.03)}
+    .btn-light{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.28)}
+    .btn-light:hover{background:rgba(255,255,255,.2)}
+    .btn-lg{padding:14px 22px;font-size:16px;border-radius:13px}
+
+    /* 히어로 */
+    .hero{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--navy-950),var(--navy-800) 60%,var(--navy-700));color:#fff;border-radius:22px;padding:26px 20px;box-shadow:var(--shadow)}
+    .hero::after{content:"";position:absolute;right:-70px;top:-90px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle at 30% 30%, rgba(251,191,36,.30), rgba(251,191,36,0) 65%);pointer-events:none}
+    .hero-eyebrow{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;letter-spacing:.05em;color:var(--amber-400)}
+    .hero h1{font-size:clamp(24px,5vw,35px);line-height:1.28;margin:8px 0 10px;font-weight:800;letter-spacing:-.02em}
+    .hero h1 .accent{color:var(--amber-400)}
+    .hero p{color:#d7e1f2;max-width:700px;margin:0 0 16px;font-size:15px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:8px;position:relative;z-index:1}
+    .hero-meta{margin:14px 0 0;font-size:12px;color:#a9bcd7;line-height:1.55}
+
+    /* 상호 연결 배너(5개 페이지) */
+    .xnav{margin-top:16px}
+    .xnav-title{margin:0 0 8px;font-size:12px;font-weight:800;letter-spacing:.05em;color:var(--navy-700)}
+    .xlinks{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    .xlink{display:flex;flex-direction:column;gap:2px;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;box-shadow:var(--shadow);line-height:1.35}
+    .xlink:hover{border-color:var(--navy-600);background:var(--navy-50)}
+    .xlink b{font-size:13.5px;font-weight:800;color:var(--navy-900)}
+    .xlink b::after{content:" →";color:var(--navy-600)}
+    .xlink span{font-size:11.5px;color:var(--muted)}
+    .xlink.is-current{background:var(--navy-900);border-color:var(--navy-900);box-shadow:none}
+    .xlink.is-current b,.xlink.is-current span{color:#fff}
+    .xlink.is-current span{color:#c5d3ea}
+    .xlink.is-current b::after{content:" · 현재 페이지";color:var(--amber-400);font-size:11px;font-weight:700}
+    .xlink.wide{grid-column:1/-1}
+
+    /* 목차 점프 */
+    .jump{display:flex;gap:6px;overflow-x:auto;padding:12px 2px 4px;margin:0 -2px;scrollbar-width:thin}
+    .jump a{flex:none;text-decoration:none;font-size:13px;font-weight:700;color:var(--navy-700);background:#fff;border:1px solid var(--line);padding:7px 12px;border-radius:999px;white-space:nowrap}
+    .jump a:hover{background:var(--navy-50);border-color:var(--navy-600)}
+
+    /* 섹션 */
+    .sec{margin-top:40px}
+    .sec-head{margin:0 0 14px}
+    .sec-eyebrow{margin:0 0 4px;font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--amber-600)}
+    .sec h2{margin:0;font-size:clamp(21px,3.6vw,27px);font-weight:800;line-height:1.3;letter-spacing:-.02em;color:var(--navy-900)}
+    .sec-lead{margin:8px 0 0;font-size:14.5px;color:var(--muted);line-height:1.65}
+    .subhead{margin:22px 0 8px;padding-left:11px;border-left:4px solid var(--amber-500);font-size:16px;font-weight:800;color:var(--navy-900);line-height:1.42}
+    .subhead small{display:block;font-size:12px;font-weight:600;color:var(--muted);margin-top:2px}
+
+    /* 표 */
+    .table-card{padding:0;overflow:hidden;margin-top:12px}
+    .table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+    .scroll-hint{display:none;margin:0;padding:7px 14px;font-size:12px;font-weight:600;color:var(--muted);background:var(--navy-50);border-bottom:1px solid var(--line)}
+    .data-table{width:100%;min-width:560px;border-collapse:collapse;font-size:13.5px;line-height:1.55}
+    .data-table th,.data-table td{padding:10px 11px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+    .data-table thead th{background:var(--navy-900);color:#fff;font-size:12.5px;font-weight:700;white-space:nowrap;border-bottom:0}
+    .data-table tbody th{background:var(--navy-50);color:var(--navy-900);font-weight:800;white-space:nowrap;border-right:1px solid var(--line)}
+    .data-table tbody tr:last-child th,.data-table tbody tr:last-child td{border-bottom:0}
+    .data-table tbody tr:nth-child(even) td{background:#fbfcfe}
+    .data-table strong{color:var(--navy-900)}
+    .data-table .nowrap{white-space:nowrap}
+    .table-foot{margin:0;padding:11px 16px;font-size:12px;color:var(--muted);background:#fbfcfe;border-top:1px solid var(--line);line-height:1.62}
+    .table-foot strong{color:var(--navy-800)}
+
+    /* 색상 칩 */
+    .swatch{display:inline-flex;align-items:center;gap:6px;font-weight:800;color:var(--navy-900);white-space:nowrap}
+    .swatch i{display:inline-block;width:14px;height:14px;border-radius:4px;border:1px solid rgba(15,30,61,.25);flex:none}
+    .sw-brown{background:#8b5a2b}
+    .sw-black{background:#1b1f27}
+    .sw-gray{background:#9aa3b2}
+    .sw-blue{background:#1f5fbf}
+    .sw-gy{background:linear-gradient(135deg,#1f9d55 0 50%,#f5d90a 50% 100%)}
+
+    /* 팁 박스 · 콜아웃 */
+    .tip-box{margin-top:14px;padding:18px 18px 16px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+    .tip-box h3{margin:0 0 10px;font-size:16px;font-weight:800;color:var(--navy-900);display:flex;align-items:center;gap:8px}
+    .tip-box h3 .dot{width:9px;height:9px;border-radius:50%;background:var(--amber-500);flex:none;box-shadow:0 0 0 3px var(--amber-100)}
+    .tip-list{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+    .tip-list li,.rule-list li{position:relative;padding-left:18px;font-size:14px;color:#33415c;line-height:1.62}
+    .tip-list li::before,.rule-list li::before{content:"";position:absolute;left:2px;top:.64em;width:6px;height:6px;border-radius:50%;background:var(--amber-500)}
+    .rule-list{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+    .tip-list strong,.rule-list strong{color:var(--navy-900);font-weight:800}
+
+    .callout{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;padding:11px 13px;border-radius:11px;background:var(--amber-50);border:1px solid #f3dfb2;font-size:13.5px;color:#4a3a1c;line-height:1.62}
+    .callout strong{color:var(--navy-900);font-weight:800;flex:none}
+    .callout.navy{background:var(--navy-50);border-color:var(--line);color:#33415c}
+
+    /* 미니 카드 2열 */
+    .two-col{display:grid;grid-template-columns:1fr;gap:12px;margin-top:12px}
+    .mini-card{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:16px}
+    .mini-card h3{margin:0 0 8px;font-size:15px;font-weight:800;color:var(--navy-900)}
+    .mini-card ul{margin:0;padding:0;list-style:none;display:grid;gap:6px;font-size:13.5px;color:#33415c;line-height:1.6}
+    .mini-card li{position:relative;padding-left:16px}
+    .mini-card li::before{content:"";position:absolute;left:2px;top:.64em;width:5px;height:5px;border-radius:50%;background:var(--navy-600)}
+    .mini-card strong{color:var(--navy-900)}
+
+    /* 출처 박스 */
+    .source-box{margin-top:14px;padding:16px 18px;background:var(--navy-50);border:1px solid var(--line);border-radius:14px;font-size:13px;color:#33415c}
+    .source-box .source-title{margin:0 0 8px;font-size:12.5px;font-weight:800;letter-spacing:.04em;color:var(--navy-800)}
+    .source-box ul{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+    .source-box li{position:relative;padding-left:16px;line-height:1.55}
+    .source-box li::before{content:"";position:absolute;left:2px;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--navy-600)}
+    .source-box a{color:var(--navy-700);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+    .source-box a:hover{color:var(--navy-900)}
+    .source-note{margin:8px 0 0;font-size:12px;color:var(--muted);line-height:1.55}
+
+    /* FAQ */
+    .faq-list{display:grid;gap:10px}
+    .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+    .faq-item summary{cursor:pointer;list-style:none;display:flex;align-items:flex-start;gap:10px;padding:15px 16px;font-size:14.5px;font-weight:800;color:var(--navy-900);line-height:1.5}
+    .faq-item summary::-webkit-details-marker{display:none}
+    .faq-item summary::after{content:"+";margin-left:auto;flex:none;font-size:20px;font-weight:600;color:var(--navy-600);line-height:1.2}
+    .faq-item[open] summary::after{content:"−"}
+    .faq-item summary .q{color:var(--amber-600);font-weight:800;flex:none}
+    .faq-answer{padding:0 16px 16px 16px;font-size:14px;color:#33415c;line-height:1.7}
+    .faq-answer p{margin:0;padding-top:12px;border-top:1px solid var(--line)}
+
+    /* CTA 카드 */
+    .cta-card{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--navy-950),var(--navy-800) 60%,var(--navy-700));color:#fff;border-radius:22px;padding:26px 22px;box-shadow:var(--shadow)}
+    .cta-card::after{content:"";position:absolute;right:-60px;bottom:-80px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle at 30% 30%, rgba(251,191,36,.28), rgba(251,191,36,0) 65%);pointer-events:none}
+    .cta-label{display:inline-block;margin-bottom:8px;padding:3px 10px;border:1px solid rgba(251,191,36,.45);border-radius:999px;background:rgba(251,191,36,.14);color:var(--amber-400);font-size:11.5px;font-weight:800;letter-spacing:.05em}
+    .cta-card h2{margin:0 0 8px;font-size:clamp(20px,3.4vw,25px);font-weight:800;line-height:1.35;color:#fff}
+    .cta-card p{margin:0 0 16px;font-size:14px;color:#d7e1f2;max-width:620px}
+    .cta-card .btn{position:relative;z-index:1}
+    .inline-cta-wrap{margin-top:18px;text-align:center}
+    .inline-cta{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:14.5px;font-weight:800;color:var(--navy-900);background:#fff;border:2px solid var(--navy-900);border-radius:12px;padding:12px 18px;line-height:1.35;box-shadow:0 4px 12px rgba(15,30,61,.1)}
+    .inline-cta:hover{background:var(--navy-900);color:#fff}
+    .text-link{color:var(--navy-700);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+    .text-link:hover{color:var(--navy-900)}
+
+    /* 관련 페이지 카드 */
+    .rel-grid{display:grid;grid-template-columns:1fr;gap:12px}
+    .rel-card{display:flex;flex-direction:column;gap:5px;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:16px 16px 14px;border-left:5px solid var(--navy-700)}
+    .rel-card:hover{border-color:var(--navy-600);border-left-color:var(--amber-500);background:#fbfcfe}
+    .rel-card .rel-tag{font-size:11px;font-weight:800;letter-spacing:.05em;color:var(--amber-600)}
+    .rel-card h3{margin:0;font-size:15.5px;font-weight:800;color:var(--navy-900);line-height:1.4}
+    .rel-card p{margin:0;font-size:13px;color:var(--muted);line-height:1.55}
+    .rel-card .rel-go{margin-top:4px;font-size:12.5px;font-weight:800;color:var(--navy-700)}
+
+    /* 쿠팡 파트너스 */
+    .coupang-box{margin-top:32px;border:1px solid #f0dcae;border-radius:18px;background:linear-gradient(180deg,#fffaf0,#fff 60%);padding:18px 16px;box-shadow:var(--shadow);text-align:center}
+    .cp-kicker{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.06em;color:#8a4a00;background:var(--amber-100);border-radius:999px;padding:3px 10px;margin-bottom:8px}
+    .coupang-box h2{margin:0 0 10px;font-size:16px;font-weight:800;color:var(--navy-900)}
+    .coupang-banner-wrap{text-align:center;overflow-x:auto}
+    .coupang-banner-wrap a{display:inline-block;max-width:100%}
+    .coupang-banner-wrap img{max-width:100%;height:auto;display:block;margin:0 auto;border-radius:6px}
+    .cp-disclosure{margin:12px 0 0;font-size:12.5px;font-weight:600;color:#4a3a1c;background:var(--amber-50);border:1px solid #f3dfb2;border-radius:9px;padding:9px 12px;text-align:center;line-height:1.55}
+
+    /* 푸터 */
+    .site-footer{margin-top:40px;border-top:1px solid var(--line);background:#fff;padding:24px 16px 32px;color:var(--muted);font-size:12.5px}
+    .footer-inner{max-width:920px;margin:0 auto;display:flex;flex-direction:column;gap:8px;align-items:center;text-align:center}
+    .footer-inner p{margin:0;line-height:1.65}
+    .footer-links{display:flex;gap:8px 16px;flex-wrap:wrap;justify-content:center}
+    .footer-links a{color:var(--navy-700);text-decoration:none;font-weight:700}
+    .footer-links a:hover{text-decoration:underline}
+    .footer-inner a{color:var(--navy-700)}
+    .footer-disclaimer{font-size:11.5px;color:var(--muted);max-width:760px}
+
+    @media (max-width:640px){
+      .brand-sub{display:none}
+      .header-link{padding:8px 10px;font-size:12.5px}
+      .hero{padding:24px 18px}
+      .container{padding:16px 12px 48px}
+      .scroll-hint{display:block}
+    }
+    @media (max-width:380px){
+      .brand-name{font-size:15px}
+      .header-link{padding:7px 8px;font-size:12px}
+      .xlinks{grid-template-columns:1fr}
+    }
+    @media (min-width:720px){
+      .header-inner{padding:12px 20px}
+      .container{padding:26px 20px 64px}
+      .hero{padding:34px 32px}
+      .two-col{grid-template-columns:1fr 1fr}
+      .rel-grid{grid-template-columns:repeat(2,1fr)}
+      .xlinks{grid-template-columns:repeat(4,1fr)}
+      .xlink.wide{grid-column:auto}
+      .cta-card{padding:32px 30px}
+      .coupang-box{padding:22px 24px}
+    }
+    @media (prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      *,*::before,*::after{transition:none !important;animation:none !important}
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./" aria-label="글틈 홈으로 이동">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M13.5 2 5 13.5h5.2L9 22l9-12.2h-5.3L13.5 2Z" fill="#fbbf24"/></svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">전기기능사 CBT</span>
+          <span class="brand-sub">KEC 정리 · 전기설비 기준</span>
+        </span>
+      </a>
+      <nav class="header-links" aria-label="바로가기">
+        <a class="header-link" href="./">글틈 홈</a>
+        <a class="header-link is-primary" href="exam_elec.html">모의고사 풀기</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+
+    <!-- 히어로 -->
+    <header class="hero">
+      <span class="hero-eyebrow">STUDY NOTE · 한국전기설비규정(KEC) · 전기설비</span>
+      <h1>전기기능사 KEC 정리<br><span class="accent">전압 구분 · 전선 색상 · 접지 · 절연저항 · 누전차단기</span></h1>
+      <p>2026년 1월 5일 시행 한국전기설비규정(기후에너지환경부 공고 제2025-227호) 기준으로, 전기기능사 필기 전기설비 과목에 자주 나오는 숫자 기준을 표로 정리했습니다.</p>
+      <div class="hero-actions">
+        <a class="btn btn-amber btn-lg" href="exam_elec.html">전기기능사 필기 CBT 모의고사 바로 풀기 →</a>
+        <a class="btn btn-light" href="#voltage">KEC 전압 구분 보기 ↓</a>
+      </div>
+      <p class="hero-meta">기준: 한국전기설비규정(기후에너지환경부 공고 제2025-227호, 2026.1.5. 시행) · 전기설비기술기준(기후에너지환경부 고시 제2025-18호, 2025.10.1. 시행) · 최종 확인 2026.12.31</p>
+    </header>
+
+    <!-- 5개 페이지 상호 연결 -->
+    <nav class="xnav" aria-label="전기기능사 학습 페이지 바로가기">
+      <p class="xnav-title">전기기능사 학습 페이지 바로가기</p>
+      <div class="xlinks">
+        <a class="xlink" href="./"><b>글틈 홈</b><span>독서·글쓰기 기록 앱 글틈</span></a>
+        <a class="xlink" href="exam_elec.html"><b>CBT 모의고사</b><span>60문항 CBT 모의고사 풀기</span></a>
+        <a class="xlink" href="exam_elec_2027_schedule.html"><b>2027 시험일정</b><span>원서접수·시험일·공부법</span></a>
+        <a class="xlink" href="exam_elec_formulas.html"><b>공식 정리</b><span>전기이론·전기기기 핵심 공식</span></a>
+        <div class="xlink is-current wide" aria-current="page"><b>KEC 정리</b><span>전선 색상·전압 구분·접지·절연저항·누전차단기</span></div>
+      </div>
+    </nav>
+
+    <!-- 목차 -->
+    <nav class="jump" aria-label="페이지 목차">
+      <a href="#voltage">전압 구분</a>
+      <a href="#color">전선 색상</a>
+      <a href="#wire">전선 굵기</a>
+      <a href="#rcd">누전차단기</a>
+      <a href="#trip">자동차단 시간</a>
+      <a href="#ground">접지</a>
+      <a href="#insul">절연저항</a>
+      <a href="#overcurrent">과전류 보호</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <!-- =========================================================
+         1. 전압의 구분
+         ========================================================= -->
+    <section id="voltage" class="sec" aria-labelledby="voltage-title">
+      <div class="sec-head">
+        <p class="sec-eyebrow">01 · KEC 전압 구분</p>
+        <h2 id="voltage-title">전압의 구분 — 저압·고압·특고압</h2>
+        <p class="sec-lead">KEC 111.1(전기설비기술기준 제3조)의 전압 구분입니다. 시험에서는 <strong>경계값의 "이하/초과"</strong>를 바꿔서 출제합니다.</p>
+      </div>
+
+      <div class="card table-card">
+        <div class="table-scroll">
+          <table class="data-table">
+            <caption class="sr-only">KEC 111.1 전압의 구분 (교류·직류)</caption>
+            <thead>
+              <tr><th scope="col">구분</th><th scope="col">교류</th><th scope="col">직류</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">저압</th><td><strong>1 kV 이하</strong></td><td><strong>1.5 kV 이하</strong></td></tr>
+              <tr><th scope="row">고압</th><td>1 kV 초과 ~ <strong>7 kV 이하</strong></td><td>1.5 kV 초과 ~ <strong>7 kV 이하</strong></td></tr>
+              <tr><th scope="row">특고압</th><td><strong>7 kV 초과</strong></td><td><strong>7 kV 초과</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-foot">근거: 전기설비기술기준 제3조 · KEC 111.1 — 기후에너지환경부 공고 제2025-227호(2026.1.5. 시행) 기준. 2021년 KEC 시행 전의 저압 기준(교류 600 V 이하·직류 750 V 이하)은 폐지되었습니다. <strong>고압의 상한은 7 kV 이하, 특고압은 7 kV 초과</strong>입니다.</p>
+      </div>
+
+      <div class="callout navy"><strong>암기</strong><span>저압은 교류 1 kV·직류 1.5 kV까지, 고압·특고압은 둘 다 7 kV가 경계. 690 V 공장 설비도 교류 1 kV 이하이므로 저압 설비로 다룹니다.</span></div>
+    </section>
+
+    <!-- =========================================================
+         2. 전선의 색상 식별
+         ========================================================= -->
+    <section id="color" class="sec" aria-labelledby="color-title">
+      <div class="sec-head">
+        <p class="sec-eyebrow">02 · KEC 전선 색상</p>
+        <h2 id="color-title">전선의 색상 식별 (KEC 121.2 표 121.2-1)</h2>
+        <p class="sec-lead">현행 KEC 색상과 2021년 KEC 시행 전 옛 내선규정 색상을 나란히 비교했습니다. 특히 <strong>청색</strong>의 의미가 T상에서 중성선으로 바뀌었습니다.</p>
+      </div>
+
+      <div class="card table-card">
+        <p class="scroll-hint">← 표가 넓어 좌우로 밀어서 볼 수 있어요.</p>
+        <div class="table-scroll">
+          <table class="data-table">
+            <caption class="sr-only">KEC 121.2 전선 색상과 옛 내선규정 비교</caption>
+            <thead>
+              <tr><th scope="col">구분</th><th scope="col">상(문자)</th><th scope="col">현행 색상 (KEC)</th><th scope="col">옛 내선규정 (참고)</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">1상</th><td>L1</td><td><span class="swatch"><i class="sw-brown" aria-hidden="true"></i>갈색</span></td><td>R상 · 흑색</td></tr>
+              <tr><th scope="row">2상</th><td>L2</td><td><span class="swatch"><i class="sw-black" aria-hidden="true"></i>흑색</span></td><td>S상 · 적색</td></tr>
+              <tr><th scope="row">3상</th><td>L3</td><td><span class="swatch"><i class="sw-gray" aria-hidden="true"></i>회색</span></td><td>T상 · 청색</td></tr>
+              <tr><th scope="row">중성선</th><td>N</td><td><span class="swatch"><i class="sw-blue" aria-hidden="true"></i>청색</span></td><td>백색(또는 회색)</td></tr>
+              <tr><th scope="row">보호도체</th><td>PE</td><td><span class="swatch"><i class="sw-gy" aria-hidden="true"></i>녹색-노란색</span></td><td>녹색</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-foot">색상 식별이 종단 및 연결 지점에서만 이루어지는 나도체 등은 종단부에 도색·밴드·색 테이프 등으로 표시합니다(KEC 121.2 제2항). 표에 없는 전선(직류 회로의 L+ 적색·L− 백색, PEN 도체 등)은 KS C IEC 60445에 따릅니다(제3항).</p>
+      </div>
+
+      <div class="callout"><strong>암기</strong><span>"갈 · 흑 · 회 · 청, 보호도체는 녹황". 옛 기준의 청색(T상)과 현행 청색(중성선 N)을 섞지 않도록 주의하세요.</span></div>
+    </section>
+
+    <!-- =========================================================
+         3. 전선의 최소 굵기와 옥내배선
+         ========================================================= -->
+    <section id="wire" class="sec" aria-labelledby="wire-title">
+      <div class="sec-head">
+        <p class="sec-eyebrow">03 · KEC 저압 옥내배선</p>
+        <h2 id="wire-title">저압 옥내배선 전선의 최소 굵기 (KEC 231.3)</h2>
+        <p class="sec-lead">저압 옥내배선의 전선은 원칙적으로 <strong>2.5 mm² 이상의 연동선</strong>입니다. 예외 세 가지와 중성선·나전선 기준을 함께 기억하세요.</p>
+      </div>
+
+      <ul class="rule-list">
+        <li><strong>원칙 (231.3.1):</strong> 저압 옥내배선의 전선은 단면적 <strong>2.5 mm² 이상의 연동선</strong>(또는 이와 동등 이상의 강도·굵기)을 사용합니다.</li>
+        <li><strong>예외 1 — 1.5 mm²:</strong> 사용전압 <strong>400 V 이하</strong>의 옥내배선에서 전광표시장치·제어회로 등에 1.5 mm² 이상의 연동선을 사용하고, 합성수지관·금속관·금속몰드·금속덕트·플로어덕트·셀룰러덕트 공사로 시설하는 경우.</li>
+        <li><strong>예외 2 — 0.75 mm²:</strong> 같은 장치·제어회로 등에 0.75 mm² 이상의 다심케이블·다심 캡타이어케이블을 사용하고, 과전류가 생겼을 때 자동으로 전로를 차단하는 장치를 시설하는 경우.</li>
+        <li><strong>그 밖의 0.75 mm²:</strong> KEC 234.8·234.11.5에 따라 코드·캡타이어케이블을 쓰는 경우, 242.11에 따라 리프트 케이블을 쓰는 경우.</li>
+        <li><strong>중성선 단면적 (231.3.2):</strong> 2선식 단상회로, 선도체가 구리 16 mm²(알루미늄 25 mm²) 이하인 다상회로, 제3고조파 왜형률이 15~33 %인 3상회로에서는 중성선을 선도체 단면적 이상으로 합니다.</li>
+        <li><strong>나전선 (231.4):</strong> 옥내 저압전선에는 원칙적으로 사용할 수 없습니다. 다만 애자공사에 의한 전기로용 전선·부식하는 장소·출입 제한 장소, 버스덕트공사, 라이팅덕트공사, 접촉전선 등은 예외입니다.</li>
+      </ul>
+    </section>
+
+    <!-- =========================================================
+         4. 누전차단기
+         ========================================================= -->
+    <section id="rcd" class="sec" aria-labelledby="rcd-title">
+      <div class="sec-head">
+        <p class="sec-eyebrow">04 · KEC 누전차단기 정격</p>
+        <h2 id="rcd-title">누전차단기 설치 대상과 정격 (KEC 211.2.4 · 211.6.1 · 234.5.1)</h2>
+        <p class="sec-lead">누전차단기는 <strong>설치 대상 → 정격감도전류·동작시간</strong> 순서로 묶어서 외우면 헷갈리지 않습니다.</p>
+      </div>
+
+      <div class="tip-box">
+        <h3><span class="dot" aria-hidden="true"></span>설치 대상 (KEC 211.2.4)</h3>
+        <ul class="tip-list">
+          <li><strong>가. 금속제 외함 기계기구:</strong> 금속제 외함을 가지는 사용전압 <strong>50 V 초과</strong> 저압 기계기구로서 사람이 쉽게 접촉할 우려가 있는 곳에 시설하는 것에 전기를 공급하는 전로. 다만 발전소·변전소·개폐소 등, 건조한 곳, 대지전압 150 V 이하이고 물기 없는 곳, 이중절연구조, 전원측 절연변압기(2차 300 V 이하) 부하측 비접지, 고무·합성수지 피복, 유도전동기 2차측 전로 등은 적용하지 않습니다.</li>
+          <li><strong>나. 주택의 인입구 등</strong> 이 규정에서 누전차단기 설치를 요구하는 전로.</li>
+          <li><strong>다. 400 V 초과 저압전로:</strong> 특고압·고압전로 또는 변압기로 결합되는 사용전압 400 V 초과의 저압전로(발전기 공급 400 V 초과 저압전로 포함).</li>
+          <li><strong>추가적 보호 (211.2.3의 4):</strong> 일반인이 사용하는 정격전류 <strong>20 A 이하 콘센트</strong>와 옥외의 정격전류 <strong>32 A 이하 이동용 전기기기</strong>는 211.6.1의 누전차단기(정격감도전류 30 mA 이하)로 추가 보호합니다. 누전차단기는 <strong>단독 보호대책이 아니며</strong>, 보호접지·자동차단·이중절연 등과 함께 적용합니다(211.6.1 제2항).</li>
+        </ul>
+      </div>
+
+      <div class="card table-card">
+        <div class="table-scroll">
+          <table class="data-table">
+            <caption class="sr-only">누전차단기 정격감도전류와 동작시간 기준</caption>
+            <thead>
+              <tr><th scope="col">구분</th><th scope="col">정격감도전류</th><th scope="col">동작시간</th><th scope="col">근거</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">인체감전보호용 누전차단기</th><td><strong>30 mA 이하</strong></td><td><strong>0.03초 이하</strong></td><td>전류동작형 · 산업안전보건기준 제304조</td></tr>
+              <tr><th scope="row">예외: 정격전부하전류 50 A 이상 기기</th><td>200 mA 이하</td><td>0.1초 이내</td><td>산업안전보건기준 제304조</td></tr>
+              <tr><th scope="row">욕조·샤워시설이 있는 욕실·화장실 콘센트</th><td><strong>15 mA 이하</strong></td><td><strong>0.03초 이하</strong></td><td>KEC 234.5.1 (전류동작형)</td></tr>
+              <tr><th scope="row">추가적 보호용 누전차단기</th><td>30 mA 이하</td><td>KEC 211.6.1은 정하지 않음</td><td>KEC 211.6.1 · 단독 보호대책 아님</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-foot">인체감전보호용 기준은 KEC 211.6.1(정격감도전류 30 mA 이하)과 산업안전보건기준에 관한 규칙 제304조(30 mA 이하·0.03초 이내, 50 A 이상은 200 mA·0.1초 이내 가능)에 따른 것입니다. 욕실·화장실 콘센트는 3 kVA 이하 절연변압기로 보호하는 방법으로 대체할 수 있습니다.</p>
+      </div>
+
+      <div class="callout navy"><strong>시험 포인트</strong><span>30 mA·0.03초는 "인체감전보호용", 15 mA·0.03초는 "욕실·화장실 콘센트", 30 mA만 적은 211.6.1은 "추가적 보호용"으로 구분해 두세요.</span></div>
+    </section>
+
+    <!-- =========================================================
+         5. 자동차단 최대 차단시간
+         ========================================================= -->
+    <section id="trip" class="sec" aria-labelledby="trip-title">
+      <div class="sec-head">
+        <p class="sec-eyebrow">05 · KEC 자동차단</p>
+        <h2 id="trip-title">자동차단 최대 차단시간 (KEC 표 211.2-1, 32 A 이하 분기회로 · 교류)</h2>
+        <p class="sec-lead">대지전압 U₀가 높을수록 더 빨리 차단해야 합니다. 표의 값은 <strong>32 A 이하 분기회로·교류</strong> 기준입니다.</p>
+      </div>
+
+      <div class="card table-card">
+        <div class="table-scroll">
+          <table class="data-table">
+            <caption class="sr-only">KEC 표 211.2-1 32 A 이하 분기회로의 최대 차단시간</caption>
+            <thead>
+              <tr><th scope="col">대지전압 U₀</th><th scope="col">TN 계통</th><th scope="col">TT 계통</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">50 V &lt; U₀ ≤ 120 V</th><td>0.8초</td><td>0.3초</td></tr>
+              <tr><th scope="row">120 V &lt; U₀ ≤ 230 V</th><td><strong>0.4초</strong></td><td><strong>0.2초</strong></td></tr>
+              <tr><th scope="row">230 V &lt; U₀ ≤ 400 V</th><td>0.2초</td><td>0.07초</td></tr>
+              <tr><th scope="row">U₀ &gt; 400 V</th><td>0.1초</td><td>0.04초</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-foot">배전회로(간선)와 32 A를 초과하는 분기회로는 TN 계통 <strong>5초 이하</strong>, TT 계통 <strong>1초 이하</strong>입니다(KEC 211.2.3). U₀는 대지에서의 공칭 교류전압입니다. 220 V 가 들어가는 칸은 "120 V &lt; U₀ ≤ 230 V"로, TN 0.4초·TT 0.2초입니다.</p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. 접지
+         ========================================================= -->
+    <section id="ground" class="sec" aria-labelledby="ground-title">
+      <div class="sec-head">
+        <p class="sec-eyebrow">06 · KEC 접지</p>
+        <h2 id="ground-title">접지시스템 · 접지도체 · 접지저항 (KEC 140 · 141 · 142)</h2>
+        <p class="sec-lead">2021년 KEC 시행으로 옛 <strong>종별접지(제1종 10 Ω·제3종 100 Ω 등)는 폐지</strong>되었습니다. 지금은 목적별 구분과 접지도체·접지저항 기준으로 정리됩니다.</p>
+      </div>
+
+      <div class="two-col">
+        <div class="mini-card">
+          <h3>접지시스템의 구분 (KEC 141)</h3>
+          <ul>
+            <li><strong>목적별:</strong> 계통접지 · 보호접지 · 피뢰시스템 접지</li>
+            <li><strong>시설 방식:</strong> 단독접지 · 공통접지 · 통합접지</li>
+            <li>옛 제1종(10 Ω)·제2종·제3종(100 Ω)·특별제3종(10 Ω) 종별접지는 폐지</li>
+          </ul>
+        </div>
+        <div class="mini-card">
+          <h3>접지도체 최소 단면적 (KEC 142.3.1)</h3>
+          <ul>
+            <li>큰 고장전류가 흐르지 않을 경우: 구리 <strong>6 mm² 이상</strong>, 철제 <strong>50 mm² 이상</strong></li>
+            <li>피뢰시스템이 접속되는 경우: 구리 <strong>16 mm² 이상</strong>(철 50 mm² 이상)</li>
+            <li>변압기 중성점 접지도체: 공칭단면적 16 mm² 이상 (7 kV 이하 전로 등은 6 mm² 이상)</li>
+          </ul>
+        </div>
+      </div>
+
+      <ul class="rule-list">
+        <li><strong>변압기 중성점 접지저항 (KEC 142.5):</strong> 고압·특고압측 1선 지락전류로 <strong>150을 나눈 값</strong> 이하 [Ω]. 1초 초과~2초 이내 자동 차단 장치가 있으면 300/I, 1초 이내 자동 차단 장치가 있으면 600/I 이하로 할 수 있습니다.</li>
+        <li><strong>TT 계통의 누전차단기 보호 (KEC 211.2.6):</strong> R<sub>A</sub> × I<sub>Δn</sub> ≤ 50 V를 만족해야 하며, 노출도전부의 접지극 저항 값은 <strong>100 Ω 이하</strong>이어야 합니다.</li>
+        <li><strong>접지극 매설 깊이 (KEC 142.2):</strong> 고압 이상의 전기설비와 변압기 중성점 접지용 접지극은 지표면에서 <strong>0.75 m 이상</strong> 깊이로 매설합니다.</li>
+        <li><strong>기계기구 철대·금속제 외함의 접지 (KEC 142.7):</strong> 2025년 12월 30일 개정으로 <strong>접지 생략 조항이 삭제</strong>되어, 현행 기준에서는 건조한 곳·대지전압 150 V 이하·이중절연 등의 사유로 외함 접지를 생략할 수 없습니다. 이 사유들은 누전차단기 설치를 적용하지 않는 경우(KEC 211.2.4)로만 남아 있으니 구분해 두세요.</li>
+      </ul>
+
+      <div class="callout"><strong>암기</strong><span>접지도체 "구리 6 mm² · 철 50 mm²", 피뢰시스템 접속 시 "구리 16 mm²", 중성점 접지저항 "150/I" — 세 숫자가 시험에 자주 나옵니다.</span></div>
+    </section>
+
+    <!-- =========================================================
+         7. 절연저항
+         ========================================================= -->
+    <section id="insul" class="sec" aria-labelledby="insul-title">
+      <div class="sec-head">
+        <p class="sec-eyebrow">07 · KEC 접지 절연저항</p>
+        <h2 id="insul-title">저압전로의 절연저항 (전기설비기술기준 제52조 · KEC 130)</h2>
+        <p class="sec-lead">2021년 1월 1일 이후 신규로 시설하는 저압전로의 기준입니다. 2020년 12월 31일 이전 설치된 전로의 옛 기준(0.1·0.2·0.3·0.4 MΩ)과 구분하세요.</p>
+      </div>
+
+      <div class="card table-card">
+        <div class="table-scroll">
+          <table class="data-table">
+            <caption class="sr-only">저압전로의 사용전압별 DC 시험전압과 절연저항 기준</caption>
+            <thead>
+              <tr><th scope="col">전로의 사용전압</th><th scope="col">DC 시험전압</th><th scope="col">절연저항</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">SELV · PELV</th><td>250 V</td><td><strong>0.5 MΩ 이상</strong></td></tr>
+              <tr><th scope="row">FELV, 500 V 이하</th><td>500 V</td><td><strong>1.0 MΩ 이상</strong></td></tr>
+              <tr><th scope="row">500 V 초과</th><td>1,000 V</td><td><strong>1.0 MΩ 이상</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-foot">2020. 12. 31. 이전 설치된 저압전로의 옛 기준: 대지전압 150 V 이하 0.1 MΩ, 150 V 초과 300 V 이하 0.2 MΩ, 300 V 초과 400 V 미만 0.3 MΩ, 400 V 이상 0.4 MΩ. 정전이 어려워 절연저항 측정이 곤란한 경우 저항 성분의 누설전류가 <strong>1 mA 이하</strong>이면 절연성능이 적합한 것으로 봅니다(KEC 132). SPD 등 분리가 곤란한 기기가 있으면 시험전압을 250 V DC로 낮춰 측정할 수 있지만 절연저항은 1 MΩ 이상이어야 합니다.</p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. 과전류 보호
+         ========================================================= -->
+    <section id="overcurrent" class="sec" aria-labelledby="overcurrent-title">
+      <div class="sec-head">
+        <p class="sec-eyebrow">08 · KEC 과전류 보호</p>
+        <h2 id="overcurrent-title">과전류 보호 기초 — 과부하 협조와 차단기·퓨즈 특성 (KEC 212)</h2>
+        <p class="sec-lead">과부하 보호는 "보호장치 정격전류가 설계전류와 전선 허용전류 사이에 있어야 한다"는 협조 조건이 핵심입니다.</p>
+      </div>
+
+      <ul class="rule-list">
+        <li><strong>과부하 보호 협조 조건 (KEC 212.4.1):</strong> I<sub>B</sub> ≤ I<sub>n</sub> ≤ I<sub>Z</sub> 이고, I₂ ≤ 1.45 × I<sub>Z</sub> 입니다. (I<sub>B</sub> 설계전류 · I<sub>n</sub> 보호장치 정격전류 · I<sub>Z</sub> 전선 허용전류 · I₂는 규약시간 안에 동작을 보장하는 전류)</li>
+        <li><strong>배선차단기 동작 특성 (표 212.3-2·212.3-4):</strong> 산업용은 63 A 이하 60분·63 A 초과 120분 기준으로 부동작 1.05배·동작 1.3배, 주택용은 부동작 1.13배·동작 1.45배입니다. 일반인이 접촉할 우려가 있는 세대 내 분전반 등에는 주택용 배선차단기를 시설하고, 세로 부착 시 위쪽이 켜짐(on)입니다.</li>
+        <li><strong>주택용 배선차단기 순시트립 구분 (표 212.3-3):</strong> B형 3I<sub>n</sub> 초과~5I<sub>n</sub> 이하, C형 5I<sub>n</sub> 초과~10I<sub>n</sub> 이하, D형 10I<sub>n</sub> 초과~20I<sub>n</sub> 이하.</li>
+        <li><strong>고압·특고압 전로 퓨즈 (KEC 341.10):</strong> 포장 퓨즈는 정격전류의 1.3배에 견디고 2배 전류로 120분 안에 용단, 비포장 퓨즈는 1.25배에 견디고 2배 전류로 2분 안에 용단되는 것이어야 합니다.</li>
+        <li><strong>과전류차단기 시설 제한 (KEC 341.11):</strong> 접지공사의 접지도체, 다선식 전로의 중성선, 저압 가공전선로의 접지측 전선에는 과전류차단기를 시설하여서는 안 됩니다(동시 차단 등의 단서 제외).</li>
+      </ul>
+
+      <div class="card table-card">
+        <div class="table-scroll">
+          <table class="data-table">
+            <caption class="sr-only">KEC 표 212.3-1 범용 퓨즈(gG)의 용단 특성</caption>
+            <thead>
+              <tr><th scope="col">정격전류의 구분</th><th scope="col">시간</th><th scope="col">불용단전류</th><th scope="col">용단전류</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">4 A 이하</th><td>60분</td><td>1.5배</td><td>2.1배</td></tr>
+              <tr><th scope="row">4 A 초과 16 A 미만</th><td>60분</td><td>1.5배</td><td>1.9배</td></tr>
+              <tr><th scope="row">16 A 이상 63 A 이하</th><td>60분</td><td>1.25배</td><td>1.6배</td></tr>
+              <tr><th scope="row">63 A 초과 160 A 이하</th><td>120분</td><td>1.25배</td><td>1.6배</td></tr>
+              <tr><th scope="row">160 A 초과 400 A 이하</th><td>180분</td><td>1.25배</td><td>1.6배</td></tr>
+              <tr><th scope="row">400 A 초과</th><td>240분</td><td>1.25배</td><td>1.6배</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-foot">KEC 표 212.3-1 — 저압전로에 사용하는 범용 퓨즈(gG)의 용단특성입니다. 16 A 이상 구간은 모두 불용단 1.25배·용단 1.6배입니다.</p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         9. FAQ
+         ========================================================= -->
+    <section id="faq" class="sec" aria-labelledby="faq-title">
+      <div class="sec-head">
+        <p class="sec-eyebrow">09 · FAQ</p>
+        <h2 id="faq-title">전기기능사 KEC 자주 묻는 질문</h2>
+        <p class="sec-lead">전선 색상·전압 구분·누전차단기·절연저항·접지에서 가장 많이 묻는 질문을 모았습니다.</p>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary><span class="q">Q.</span>KEC 전선 색상에서 L1·L2·L3·N은 각각 무슨 색인가요?</summary>
+          <div class="faq-answer"><p>KEC 121.2 표 121.2-1에 따라 L1은 갈색, L2는 흑색, L3는 회색, 중성선 N은 청색, 보호도체 PE는 녹색-노란색입니다. 옛 내선규정의 R상 흑색·S상 적색·T상 청색과 헷갈리지 않도록 주의하세요.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary><span class="q">Q.</span>KEC에서 저압·고압·특고압은 어떻게 구분하나요?</summary>
+          <div class="faq-answer"><p>전기설비기술기준 제3조와 KEC 111.1에 따라 교류는 1 kV 이하, 직류는 1.5 kV 이하가 저압입니다. 고압은 교류 1 kV 초과·직류 1.5 kV 초과이면서 7 kV 이하이고, 특고압은 7 kV 초과입니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary><span class="q">Q.</span>누전차단기의 정격감도전류와 동작시간 기준은?</summary>
+          <div class="faq-answer"><p>인체감전보호용 누전차단기는 정격감도전류 30 mA 이하, 동작시간 0.03초 이하의 전류동작형입니다. 욕실·화장실 콘센트는 15 mA 이하·0.03초 이하(KEC 234.5.1)이고, 정격전부하전류 50 A 이상인 기기는 산업안전보건기준에 따라 200 mA 이하·0.1초 이내로 할 수 있습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary><span class="q">Q.</span>저압전로의 절연저항 기준값은 얼마인가요?</summary>
+          <div class="faq-answer"><p>전기설비기술기준 제52조에 따라 SELV·PELV는 DC 250 V 시험전압으로 0.5 MΩ 이상, FELV와 500 V 이하는 DC 500 V로 1.0 MΩ 이상, 500 V 초과는 DC 1,000 V로 1.0 MΩ 이상이어야 합니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary><span class="q">Q.</span>접지도체의 최소 단면적은 얼마인가요?</summary>
+          <div class="faq-answer"><p>큰 고장전류가 흐르지 않는 경우 접지도체 최소 단면적은 구리 6 mm² 이상, 철제 50 mm² 이상입니다(KEC 142.3.1). 피뢰시스템이 접속되는 경우 구리 16 mm² 이상이며, 변압기 중성점 접지도체는 공칭단면적 16 mm² 이상(7 kV 이하 전로 등은 6 mm² 이상)입니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary><span class="q">Q.</span>건조한 곳에 시설하는 기계기구는 지금도 외함 접지를 생략할 수 있나요?</summary>
+          <div class="faq-answer"><p>아닙니다. 2025년 12월 30일 개정으로 KEC 142.7의 기계기구 철대·금속제 외함 접지 생략 조항이 삭제되어, 현행 2026년 1월 5일 시행본에서는 건조한 곳·대지전압 150 V 이하·이중절연 등의 사유로 접지를 생략할 수 없습니다. 다만 이런 사유는 KEC 211.2.4 누전차단기 설치를 적용하지 않는 경우로는 남아 있으므로 혼동하지 않아야 합니다.</p></div>
+        </details>
+      </div>
+
+      <div class="inline-cta-wrap">
+        <a class="inline-cta" href="exam_elec.html">KEC 문제로 실력 확인 — CBT 모의고사 풀기 →</a>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         10. 출처 · 함께 보면 좋은 페이지
+         ========================================================= -->
+    <section id="links" class="sec" aria-labelledby="links-title">
+      <div class="sec-head">
+        <p class="sec-eyebrow">10 · 출처와 함께 보면 좋은 페이지</p>
+        <h2 id="links-title">기준 출처와 전기기능사 학습 페이지</h2>
+        <p class="sec-lead">KEC 기준은 최신 공고 원문으로 다시 확인하고, 공식·모의고사·시험일정까지 이어서 정리해 보세요.</p>
+      </div>
+
+      <div class="source-box">
+        <p class="source-title">공식 출처 · 확인 방법</p>
+        <ul>
+          <li><a href="https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000270772" target="_blank" rel="noopener noreferrer">국가법령정보센터 — 한국전기설비규정(기후에너지환경부 공고 제2025-227호, 2026. 1. 5. 시행)</a></li>
+          <li><a href="https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000267908" target="_blank" rel="noopener noreferrer">국가법령정보센터 — 전기설비기술기준(기후에너지환경부 고시 제2025-18호, 2025. 10. 1. 시행)</a></li>
+          <li><a href="https://kec.kea.kr/sub_tech/regulation_all.php" target="_blank" rel="noopener noreferrer">대한전기협회 전기설비기술기준 — 한국전기설비규정(KEC) 공고 목록</a></li>
+        </ul>
+        <p class="source-note">최종 확인 2026. 12. 31. · KEC는 공고로 수시 개정되므로 시험 전 최신 원문을 다시 확인하세요. 이 페이지는 학습용 요약이며 법적 효력은 공식 원문에 있습니다.</p>
+      </div>
+
+      <div class="rel-grid" style="margin-top:14px;">
+        <a class="rel-card" href="exam_elec.html">
+          <span class="rel-tag">모의고사</span>
+          <h3>전기기능사 필기 CBT 모의고사</h3>
+          <p>60문항·60분 실전처럼 풀고 단계별 해설로 오답을 정리합니다.</p>
+          <span class="rel-go">모의고사 바로 풀기 →</span>
+        </a>
+        <a class="rel-card" href="exam_elec_formulas.html">
+          <span class="rel-tag">공식 정리</span>
+          <h3>전기기능사 공식 정리 — 전기이론·전기기기 핵심 공식</h3>
+          <p>한눈에 보는 공식, 단위, 1줄 미니 계산 예제로 정리했습니다.</p>
+          <span class="rel-go">공식 정리 보기 →</span>
+        </a>
+        <a class="rel-card" href="exam_elec_2027_schedule.html">
+          <span class="rel-tag">시험일정</span>
+          <h3>2027 전기기능사 시험일정·원서접수·4주 합격 공부법</h3>
+          <p>정기 1~4회 필기·실기 일정과 시험 구조, 공부법을 확인하세요.</p>
+          <span class="rel-go">2027 시험일정 보기 →</span>
+        </a>
+        <a class="rel-card" href="./">
+          <span class="rel-tag">글틈 홈</span>
+          <h3>글틈 — 독서·글쓰기 기록 앱</h3>
+          <p>읽은 책을 기록하고 글을 쓸 때 그 책의 글귀를 바로 인용하는 앱입니다.</p>
+          <span class="rel-go">글틈 홈으로 가기 →</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- CTA 카드 -->
+    <section class="sec" aria-label="CBT 모의고사 안내">
+      <div class="cta-card">
+        <span class="cta-label">무료 학습 도구</span>
+        <h2>KEC 숫자 기준은 CBT 문제로 한 번 더 확인하세요</h2>
+        <p>60문항·60분 실전처럼 연습하고, 단계별 해설과 핵심 공식으로 오답을 정리하세요. 설치·로그인 없이 무료로 바로 풀 수 있습니다.</p>
+        <a class="btn btn-amber btn-lg" href="exam_elec.html">전기기능사 필기 CBT 모의고사 바로 풀기 →</a>
+      </div>
+    </section>
+
+    <!-- 쿠팡 파트너스 배너 -->
+    <section class="coupang-box" aria-label="쿠팡 파트너스 추천 배너">
+      <span class="cp-kicker">쿠팡 파트너스</span>
+      <h2>전기기능사 준비에 필요한 학습 도구</h2>
+      <div class="coupang-banner-wrap">
+        <a href="https://link.coupang.com/a/jU7ZY69Cyi" target="_blank" referrerpolicy="unsafe-url"><img src="https://ads-partners.coupang.com/banners/1026371?trackingCode=AF8819453&subId=&traceId=V0-301-879dd1202e5c73b2-I1026371&w=728&h=90" alt="쿠팡 파트너스 추천 배너"></a>
+      </div>
+      <p class="cp-disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <nav class="footer-links" aria-label="푸터 링크">
+        <a href="./">글틈 홈</a>
+        <a href="exam_elec.html">전기기능사 CBT 모의고사</a>
+        <a href="exam_elec_2027_schedule.html">2027 시험일정</a>
+        <a href="exam_elec_formulas.html">공식 정리</a>
+        <a href="exam_elec_kec.html">KEC 정리</a>
+        <a href="mailto:hansunok@gmail.com">문의: hansunok@gmail.com</a>
+      </nav>
+      <p class="footer-disclaimer">본 페이지는 개인이 운영하는 정보 페이지로 한국산업인력공단(큐넷)·고용노동부 및 한국전기설비규정(KEC) 제정 기관과 무관합니다. KEC와 전기설비기술기준은 개정될 수 있으므로 시공·시험 전 최신 공고 원문을 반드시 확인하세요.</p>
+      <p>© 2026 전기기능사 CBT · 글틈</p>
+    </div>
+  </footer>
+</body>
+</html>

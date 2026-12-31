@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>전기기능사 공식 정리 | 전기이론·전기기기 핵심 공식 모음 + 미니 계산 예제</title>
+  <meta name="description" content="전기기능사 공식 정리를 전기이론·전기기기로 나눠 한눈에 보는 공식, 단위, 1줄 미니 계산 예제와 함께 정리했습니다. 옴의 법칙·전력·저항 접속·콘덴서·RLC·3상 전력부터 변압기·유도전동기 슬립·동기발전기까지 시험 직전 복습용으로 모았습니다.">
+  <meta name="keywords" content="전기기능사 공식 정리, 전기이론 공식 모음, 전기기기 핵심 공식, 전기기능사 계산 문제, 옴의 법칙, 3상 전력 공식, 변압기 공식, 유도전동기 슬립, 동기속도, RLC 임피던스, 역률, 전기기능사 필기">
+  <meta name="author" content="전기기능사 CBT">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0f1e3d">
+
+  <!-- canonical: 실제 배포 주소 (GitHub Pages) -->
+  <link rel="canonical" href="https://hansunok.github.io/exam_elec_formulas.html">
+
+  <!-- Open Graph (SNS 공유 미리보기) -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="전기기능사 CBT">
+  <meta property="og:title" content="전기기능사 공식 정리 — 전기이론·전기기기 핵심 공식 모음">
+  <meta property="og:description" content="옴의 법칙부터 변압기·유도전동기 슬립까지, 전기기능사 필기 계산 문제에 반복 출제되는 핵심 공식을 단위와 1줄 미니 계산 예제로 정리했습니다.">
+  <meta property="og:url" content="https://hansunok.github.io/exam_elec_formulas.html">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary">
+
+  <!-- 파비콘: 외부 파일 없이 인라인 SVG(data URI)로 표시 -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1e3d'/%3E%3Cpath d='M36 8 16 37h13l-3 19 22-30H34l2-18z' fill='%23fbbf24'/%3E%3C/svg%3E">
+
+  <!-- Google AdSense 자동 광고(Auto Ads) 스크립트 (게시자 ID: ca-pub-9185416760411328) -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9185416760411328" crossorigin="anonymous"></script>
+
+  <!-- 구조화 데이터 (Article) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "전기기능사 공식 정리 — 전기이론·전기기기 핵심 공식 모음",
+    "description": "전기기능사 공식 정리를 전기이론·전기기기로 나눠 한눈에 보는 공식, 단위, 1줄 미니 계산 예제와 함께 정리했습니다. 옴의 법칙·전력·저항 접속·콘덴서·RLC·3상 전력부터 변압기·유도전동기 슬립·동기발전기까지 시험 직전 복습용으로 모았습니다.",
+    "inLanguage": "ko",
+    "datePublished": "2026-12-31",
+    "dateModified": "2026-12-31",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://hansunok.github.io/exam_elec_formulas.html"
+    },
+    "url": "https://hansunok.github.io/exam_elec_formulas.html",
+    "author": {
+      "@type": "Organization",
+      "name": "전기기능사 CBT",
+      "url": "https://hansunok.github.io/exam_elec.html"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "전기기능사 CBT",
+      "url": "https://hansunok.github.io/exam_elec.html"
+    },
+    "about": [
+      { "@type": "Thing", "name": "전기기능사 전기이론 공식" },
+      { "@type": "Thing", "name": "전기기능사 전기기기 공식" },
+      { "@type": "Thing", "name": "전기기능사 필기 계산 문제" }
+    ],
+    "keywords": "전기기능사 공식 정리, 전기이론 공식 모음, 전기기기 핵심 공식, 전기기능사 계산 문제"
+  }
+  </script>
+
+  <!-- 구조화 데이터 (FAQPage) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "전기기능사 필기 계산 문제는 공식을 전부 외워야 하나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "전부 외울 필요는 없습니다. 전기이론·전기기기 계산 문제는 옴의 법칙·전력, 저항 접속, 콘덴서, RLC 임피던스, 3상 전력, 변압기, 유도전동기 슬립처럼 같은 공식이 반복해서 출제됩니다. 이 페이지의 핵심 공식을 손으로 한 번씩 써 보고, 숫자만 바꿔 대입하는 연습을 하면 대부분의 계산 문제에 대응할 수 있습니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "전력 공식 P = VI, P = I²R, P = V²/R 중 어떤 것을 쓰나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "문제에서 주어진 값에 따라 고르면 됩니다. 전압과 전류를 알면 P = VI, 전류와 저항을 알면 P = I²R, 전압과 저항을 알면 P = V²/R을 씁니다. 세 식은 옴의 법칙 V = IR로 서로 바꿀 수 있어 결과는 모두 같습니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "저항 두 개를 병렬 연결하면 합성저항은 어떻게 구하나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "두 저항 R₁, R₂가 병렬이면 R = R₁R₂ / (R₁ + R₂)입니다. 예를 들어 4 Ω과 12 Ω을 병렬로 연결하면 4×12 ÷ (4+12) = 3 Ω입니다. 합성저항은 항상 가장 작은 저항보다 작아집니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "유도전동기의 슬립과 회전수는 어떻게 계산하나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "동기속도 Ns = 120f / P [rpm]로 구하고(P는 극수), 슬립 s = (Ns − N) / Ns입니다. 회전수 N은 (1 − s)Ns이므로, 60 Hz·4극 전동기(Ns = 1,800 rpm)가 1,746 rpm으로 돌면 슬립은 (1,800 − 1,746) ÷ 1,800 = 0.03, 즉 3 %입니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "변압기의 최대효율 조건과 그때의 부하율은?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "철손(무부하손)과 동손(부하손)이 같을 때 효율이 최대입니다. 이때 부하율 α = √(철손 ÷ 전부하 동손)입니다. 예를 들어 철손 400 W, 전부하 동손 900 W이면 α = √(400/900) = 0.667, 즉 66.7 % 부하에서 최대효율이 됩니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "시험장에 계산기를 가져가도 되나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "가능합니다. 사칙연산만 되는 일반계산기는 기종 제한 없이 쓸 수 있고, 공학용 계산기는 큐넷 허용 기종만 초기화(리셋)한 뒤 사용할 수 있습니다. 지참 준비물과 2027년 시험일정은 2027 전기기능사 시험일정 페이지에서 확인하세요."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- 구조화 데이터 (BreadcrumbList) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "글틈 홈", "item": "https://hansunok.github.io/" },
+      { "@type": "ListItem", "position": 2, "name": "전기기능사 CBT 모의고사", "item": "https://hansunok.github.io/exam_elec.html" },
+      { "@type": "ListItem", "position": 3, "name": "전기기능사 공식 정리", "item": "https://hansunok.github.io/exam_elec_formulas.html" }
+    ]
+  }
+  </script>
+
+  <style>
+    /* =========================================================
+       디자인 토큰 (네이비 · 앰버 · 화이트) — exam_elec.html과 동일 계열
+       ========================================================= */
+    :root{
+      --navy-950:#0b1730;
+      --navy-900:#0f1e3d;
+      --navy-800:#162b52;
+      --navy-700:#1f3b6e;
+      --navy-600:#2a4f8f;
+      --navy-100:#e9eff9;
+      --navy-50:#f3f6fb;
+      --amber-600:#b86e00;
+      --amber-500:#f59e0b;
+      --amber-400:#fbbf24;
+      --amber-100:#fff1d6;
+      --amber-50:#fffaef;
+      --bg:#f2f5fa;
+      --card:#ffffff;
+      --text:#172033;
+      --muted:#5d6b82;
+      --line:#dde4ef;
+      --ok:#127a3d;
+      --radius:16px;
+      --shadow:0 1px 2px rgba(15,30,61,.04), 0 8px 24px rgba(15,30,61,.06);
+      --font:"Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+    body{margin:0;font-family:var(--font);background:var(--bg);color:var(--text);font-size:16px;line-height:1.68;word-break:keep-all;overflow-wrap:anywhere}
+    a{color:inherit}
+    img,svg{max-width:100%}
+    :focus-visible{outline:3px solid var(--amber-400);outline-offset:2px}
+
+    .skip-link{position:absolute;left:-9999px;top:0;background:var(--navy-900);color:#fff;padding:10px 16px;border-radius:0 0 10px 0;z-index:200;font-weight:700;font-size:13px;text-decoration:none}
+    .skip-link:focus{left:0}
+
+    /* 헤더 */
+    .site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+    .header-inner{max-width:920px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy-900);min-width:0}
+    .brand-mark{width:36px;height:36px;border-radius:11px;background:var(--navy-900);display:grid;place-items:center;flex:none;box-shadow:0 4px 10px rgba(15,30,61,.22)}
+    .brand-mark svg{width:20px;height:20px;display:block}
+    .brand-text{display:flex;flex-direction:column;min-width:0}
+    .brand-name{font-weight:800;font-size:16.5px;letter-spacing:-.02em;line-height:1.2;white-space:nowrap}
+    .brand-sub{font-size:11px;font-weight:600;color:var(--muted);margin-top:2px;white-space:nowrap}
+    .header-links{display:flex;align-items:center;gap:6px;flex:none}
+    .header-link{display:inline-flex;align-items:center;gap:5px;text-decoration:none;font-size:13px;font-weight:700;padding:8px 12px;border-radius:10px;color:var(--navy-800);background:var(--navy-50);border:1px solid var(--line);white-space:nowrap}
+    .header-link:hover{background:var(--navy-100)}
+    .header-link.is-primary{background:var(--navy-900);border-color:var(--navy-900);color:#fff}
+    .header-link.is-primary:hover{background:var(--navy-800)}
+
+    /* 레이아웃 · 공통 */
+    .container{max-width:920px;margin:0 auto;padding:20px 16px 56px}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+    section[id]{scroll-margin-top:74px}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px}
+
+    .pill{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:800;padding:4px 11px;border-radius:999px;white-space:nowrap;line-height:1.4}
+    .pill-navy{background:var(--navy-900);color:#fff}
+    .pill-amber{background:var(--amber-100);color:var(--amber-600)}
+
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid transparent;border-radius:12px;font:inherit;font-weight:700;font-size:15px;padding:11px 18px;cursor:pointer;text-decoration:none;line-height:1.3;transition:transform .08s, background .15s}
+    .btn:active{transform:translateY(1px)}
+    .btn-amber{background:linear-gradient(180deg,#fbbf24,#f59e0b);color:#3b2500;box-shadow:0 4px 12px rgba(245,158,11,.28)}
+    .btn-amber:hover{filter:brightness(1.03)}
+    .btn-light{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.28)}
+    .btn-light:hover{background:rgba(255,255,255,.2)}
+    .btn-lg{padding:14px 22px;font-size:16px;border-radius:13px}
+
+    /* 히어로 */
+    .hero{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--navy-950),var(--navy-800) 60%,var(--navy-700));color:#fff;border-radius:22px;padding:26px 20px;box-shadow:var(--shadow)}
+    .hero::after{content:"";position:absolute;right:-70px;top:-90px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle at 30% 30%, rgba(251,191,36,.30), rgba(251,191,36,0) 65%);pointer-events:none}
+    .hero-eyebrow{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;letter-spacing:.05em;color:var(--amber-400)}
+    .hero h1{font-size:clamp(24px,5vw,35px);line-height:1.28;margin:8px 0 10px;font-weight:800;letter-spacing:-.02em}
+    .hero h1 .accent{color:var(--amber-400)}
+    .hero p{color:#d7e1f2;max-width:700px;margin:0 0 16px;font-size:15px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:8px;position:relative;z-index:1}
+    .hero-meta{margin:14px 0 0;font-size:12px;color:#a9bcd7;line-height:1.55}
+
+    /* 상호 연결 배너(5개 페이지) */
+    .xnav{margin-top:16px}
+    .xnav-title{margin:0 0 8px;font-size:12px;font-weight:800;letter-spacing:.05em;color:var(--navy-700)}
+    .xlinks{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    .xlink{display:flex;flex-direction:column;gap:2px;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;box-shadow:var(--shadow);line-height:1.35}
+    .xlink:hover{border-color:var(--navy-600);background:var(--navy-50)}
+    .xlink b{font-size:13.5px;font-weight:800;color:var(--navy-900)}
+    .xlink b::after{content:" →";color:var(--navy-600)}
+    .xlink span{font-size:11.5px;color:var(--muted)}
+    .xlink.is-current{background:var(--navy-900);border-color:var(--navy-900);box-shadow:none}
+    .xlink.is-current b,.xlink.is-current span{color:#fff}
+    .xlink.is-current span{color:#c5d3ea}
+    .xlink.is-current b::after{content:" · 현재 페이지";color:var(--amber-400);font-size:11px;font-weight:700}
+    .xlink.wide{grid-column:1/-1}
+
+    /* 목차 점프 */
+    .jump{display:flex;gap:6px;overflow-x:auto;padding:12px 2px 4px;margin:0 -2px;scrollbar-width:thin}
+    .jump a{flex:none;text-decoration:none;font-size:13px;font-weight:700;color:var(--navy-700);background:#fff;border:1px solid var(--line);padding:7px 12px;border-radius:999px;white-space:nowrap}
+    .jump a:hover{background:var(--navy-50);border-color:var(--navy-600)}
+
+    /* 섹션 */
+    .sec{margin-top:40px}
+    .sec-head{margin:0 0 14px}
+    .sec-eyebrow{margin:0 0 4px;font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--amber-600)}
+    .sec h2{margin:0;font-size:clamp(21px,3.6vw,27px);font-weight:800;line-height:1.3;letter-spacing:-.02em;color:var(--navy-900)}
+    .sec-lead{margin:8px 0 0;font-size:14.5px;color:var(--muted);line-height:1.65}
+    .subhead{margin:24px 0 10px;padding-left:11px;border-left:4px solid var(--amber-500);font-size:16.5px;font-weight:800;color:var(--navy-900);line-height:1.4}
+    .subhead small{display:block;font-size:12px;font-weight:600;color:var(--muted);margin-top:2px}
+
+    /* 공식 카드 */
+    .formula-grid{display:grid;grid-template-columns:1fr;gap:12px}
+    .f-card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--navy-900);border-radius:14px;box-shadow:var(--shadow);padding:16px 16px 14px}
+    .f-card.machine{border-top-color:var(--amber-500)}
+    .f-card h3{margin:0 0 9px;font-size:15.5px;font-weight:800;color:var(--navy-900);display:flex;align-items:flex-start;gap:8px;line-height:1.42}
+    .f-num{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:7px;background:var(--navy-900);color:#fff;font-size:11.5px;font-weight:800;flex:none;padding:0 5px;margin-top:1px}
+    .f-card.machine .f-num{background:var(--amber-500);color:#3b2500}
+    .f-eq{background:var(--navy-50);border:1px solid var(--line);border-radius:11px;padding:10px 12px;display:grid;gap:4px}
+    .eq-line{display:block;font-size:15px;font-weight:700;color:var(--navy-900);line-height:1.55;letter-spacing:.005em}
+    .f-units{margin:8px 0 0;font-size:12.5px;color:var(--muted);line-height:1.58}
+    .f-units strong{display:inline-block;font-size:11px;font-weight:800;color:var(--navy-700);background:var(--navy-100);border-radius:999px;padding:1px 8px;margin-right:5px;vertical-align:1px}
+    .f-ex{margin:8px 0 0;padding:9px 12px;background:var(--amber-50);border:1px solid #f3dfb2;border-radius:10px;font-size:13px;color:#4a3a1c;line-height:1.62}
+    .f-ex .ex-tag{display:inline-block;font-size:11px;font-weight:800;color:#8a4a00;background:var(--amber-100);border-radius:999px;padding:1px 8px;margin-right:5px;vertical-align:1px}
+
+    /* 표 */
+    .table-card{padding:0;overflow:hidden;margin-top:12px}
+    .table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+    .data-table{width:100%;min-width:520px;border-collapse:collapse;font-size:13.5px;line-height:1.55}
+    .data-table th,.data-table td{padding:10px 11px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+    .data-table thead th{background:var(--navy-900);color:#fff;font-size:12.5px;font-weight:700;white-space:nowrap;border-bottom:0}
+    .data-table tbody th{background:var(--navy-50);color:var(--navy-900);font-weight:800;white-space:nowrap;border-right:1px solid var(--line)}
+    .data-table tbody tr:last-child th,.data-table tbody tr:last-child td{border-bottom:0}
+    .data-table tbody tr:nth-child(even) td{background:#fbfcfe}
+    .data-table strong{color:var(--navy-900)}
+    .table-foot{margin:0;padding:10px 14px;font-size:12px;color:var(--muted);background:#fbfcfe;border-top:1px solid var(--line);line-height:1.6}
+
+    /* 팁 박스 · 콜아웃 */
+    .tip-box{margin-top:14px;padding:18px 18px 16px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+    .tip-box h3{margin:0 0 10px;font-size:16px;font-weight:800;color:var(--navy-900);display:flex;align-items:center;gap:8px}
+    .tip-box h3 .dot{width:9px;height:9px;border-radius:50%;background:var(--amber-500);flex:none;box-shadow:0 0 0 3px var(--amber-100)}
+    .tip-list{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+    .tip-list li,.rule-list li{position:relative;padding-left:18px;font-size:14px;color:#33415c;line-height:1.62}
+    .tip-list li::before,.rule-list li::before{content:"";position:absolute;left:2px;top:.64em;width:6px;height:6px;border-radius:50%;background:var(--amber-500)}
+    .rule-list{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+    .tip-list strong,.rule-list strong{color:var(--navy-900);font-weight:800}
+
+    .callout{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;padding:11px 13px;border-radius:11px;background:var(--amber-50);border:1px solid #f3dfb2;font-size:13.5px;color:#4a3a1c;line-height:1.62}
+    .callout strong{color:var(--navy-900);font-weight:800;flex:none}
+    .callout.navy{background:var(--navy-50);border-color:var(--line);color:#33415c}
+
+    /* FAQ */
+    .faq-list{display:grid;gap:10px}
+    .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+    .faq-item summary{cursor:pointer;list-style:none;display:flex;align-items:flex-start;gap:10px;padding:15px 16px;font-size:14.5px;font-weight:800;color:var(--navy-900);line-height:1.5}
+    .faq-item summary::-webkit-details-marker{display:none}
+    .faq-item summary::after{content:"+";margin-left:auto;flex:none;font-size:20px;font-weight:600;color:var(--navy-600);line-height:1.2}
+    .faq-item[open] summary::after{content:"−"}
+    .faq-item summary .q{color:var(--amber-600);font-weight:800;flex:none}
+    .faq-answer{padding:0 16px 16px 16px;font-size:14px;color:#33415c;line-height:1.7}
+    .faq-answer p{margin:0;padding-top:12px;border-top:1px solid var(--line)}
+
+    /* CTA 카드 */
+    .cta-card{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--navy-950),var(--navy-800) 60%,var(--navy-700));color:#fff;border-radius:22px;padding:26px 22px;box-shadow:var(--shadow)}
+    .cta-card::after{content:"";position:absolute;right:-60px;bottom:-80px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle at 30% 30%, rgba(251,191,36,.28), rgba(251,191,36,0) 65%);pointer-events:none}
+    .cta-label{display:inline-block;margin-bottom:8px;padding:3px 10px;border:1px solid rgba(251,191,36,.45);border-radius:999px;background:rgba(251,191,36,.14);color:var(--amber-400);font-size:11.5px;font-weight:800;letter-spacing:.05em}
+    .cta-card h2{margin:0 0 8px;font-size:clamp(20px,3.4vw,25px);font-weight:800;line-height:1.35;color:#fff}
+    .cta-card p{margin:0 0 16px;font-size:14px;color:#d7e1f2;max-width:620px}
+    .cta-card .btn{position:relative;z-index:1}
+    .inline-cta-wrap{margin-top:18px;text-align:center}
+    .inline-cta{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:14.5px;font-weight:800;color:var(--navy-900);background:#fff;border:2px solid var(--navy-900);border-radius:12px;padding:12px 18px;line-height:1.35;box-shadow:0 4px 12px rgba(15,30,61,.1)}
+    .inline-cta:hover{background:var(--navy-900);color:#fff}
+    .text-link{color:var(--navy-700);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+    .text-link:hover{color:var(--navy-900)}
+
+    /* 관련 페이지 카드 */
+    .rel-grid{display:grid;grid-template-columns:1fr;gap:12px}
+    .rel-card{display:flex;flex-direction:column;gap:5px;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:16px 16px 14px;border-left:5px solid var(--navy-700)}
+    .rel-card:hover{border-color:var(--navy-600);border-left-color:var(--amber-500);background:#fbfcfe}
+    .rel-card .rel-tag{font-size:11px;font-weight:800;letter-spacing:.05em;color:var(--amber-600)}
+    .rel-card h3{margin:0;font-size:15.5px;font-weight:800;color:var(--navy-900);line-height:1.4}
+    .rel-card p{margin:0;font-size:13px;color:var(--muted);line-height:1.55}
+    .rel-card .rel-go{margin-top:4px;font-size:12.5px;font-weight:800;color:var(--navy-700)}
+
+    /* 쿠팡 파트너스 */
+    .coupang-box{margin-top:32px;border:1px solid #f0dcae;border-radius:18px;background:linear-gradient(180deg,#fffaf0,#fff 60%);padding:18px 16px;box-shadow:var(--shadow);text-align:center}
+    .cp-kicker{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.06em;color:#8a4a00;background:var(--amber-100);border-radius:999px;padding:3px 10px;margin-bottom:8px}
+    .coupang-box h2{margin:0 0 10px;font-size:16px;font-weight:800;color:var(--navy-900)}
+    .coupang-banner-wrap{text-align:center;overflow-x:auto}
+    .coupang-banner-wrap a{display:inline-block;max-width:100%}
+    .coupang-banner-wrap img{max-width:100%;height:auto;display:block;margin:0 auto;border-radius:6px}
+    .cp-disclosure{margin:12px 0 0;font-size:12.5px;font-weight:600;color:#4a3a1c;background:var(--amber-50);border:1px solid #f3dfb2;border-radius:9px;padding:9px 12px;text-align:center;line-height:1.55}
+
+    /* 푸터 */
+    .site-footer{margin-top:40px;border-top:1px solid var(--line);background:#fff;padding:24px 16px 32px;color:var(--muted);font-size:12.5px}
+    .footer-inner{max-width:920px;margin:0 auto;display:flex;flex-direction:column;gap:8px;align-items:center;text-align:center}
+    .footer-inner p{margin:0;line-height:1.65}
+    .footer-links{display:flex;gap:8px 16px;flex-wrap:wrap;justify-content:center}
+    .footer-links a{color:var(--navy-700);text-decoration:none;font-weight:700}
+    .footer-links a:hover{text-decoration:underline}
+    .footer-inner a{color:var(--navy-700)}
+    .footer-disclaimer{font-size:11.5px;color:var(--muted);max-width:760px}
+
+    @media (max-width:640px){
+      .brand-sub{display:none}
+      .header-link{padding:8px 10px;font-size:12.5px}
+      .hero{padding:24px 18px}
+      .container{padding:16px 12px 48px}
+      .eq-line{font-size:14px}
+    }
+    @media (max-width:380px){
+      .brand-name{font-size:15px}
+      .header-link{padding:7px 8px;font-size:12px}
+      .xlinks{grid-template-columns:1fr}
+    }
+    @media (min-width:720px){
+      .header-inner{padding:12px 20px}
+      .container{padding:26px 20px 64px}
+      .hero{padding:34px 32px}
+      .formula-grid{grid-template-columns:1fr 1fr}
+      .rel-grid{grid-template-columns:repeat(2,1fr)}
+      .xlinks{grid-template-columns:repeat(4,1fr)}
+      .xlink.wide{grid-column:auto}
+      .cta-card{padding:32px 30px}
+      .coupang-box{padding:22px 24px}
+    }
+    @media (prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      *,*::before,*::after{transition:none !important;animation:none !important}
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./" aria-label="글틈 홈으로 이동">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M13.5 2 5 13.5h5.2L9 22l9-12.2h-5.3L13.5 2Z" fill="#fbbf24"/></svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">전기기능사 CBT</span>
+          <span class="brand-sub">공식 정리 · 전기이론 · 전기기기</span>
+        </span>
+      </a>
+      <nav class="header-links" aria-label="바로가기">
+        <a class="header-link" href="./">글틈 홈</a>
+        <a class="header-link is-primary" href="exam_elec.html">모의고사 풀기</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+
+    <!-- 히어로 -->
+    <header class="hero">
+      <span class="hero-eyebrow">STUDY NOTE · 전기이론 · 전기기기</span>
+      <h1>전기기능사 공식 정리<br><span class="accent">핵심 공식 + 단위 + 미니 계산 예제</span></h1>
+      <p>전기이론 필수 공식과 전기기기 핵심 공식을 한눈에 보는 공식, 단위, 1줄 미니 계산 예제로 정리했습니다. 시험 직전 10분 훑어보기와 계산 문제 풀이 감각 잡기에 활용해 보세요.</p>
+      <div class="hero-actions">
+        <a class="btn btn-amber btn-lg" href="exam_elec.html">전기기능사 필기 CBT 모의고사 바로 풀기 →</a>
+        <a class="btn btn-light" href="#theory">전기이론 공식 보기 ↓</a>
+      </div>
+      <p class="hero-meta">기준: 전기기능사 출제기준(전기이론·전기기기) · 최종 확인 2026.12.31</p>
+    </header>
+
+    <!-- 5개 페이지 상호 연결 -->
+    <nav class="xnav" aria-label="전기기능사 학습 페이지 바로가기">
+      <p class="xnav-title">전기기능사 학습 페이지 바로가기</p>
+      <div class="xlinks">
+        <a class="xlink" href="./"><b>글틈 홈</b><span>독서·글쓰기 기록 앱 글틈</span></a>
+        <a class="xlink" href="exam_elec.html"><b>CBT 모의고사</b><span>60문항 CBT 모의고사 풀기</span></a>
+        <a class="xlink" href="exam_elec_2027_schedule.html"><b>2027 시험일정</b><span>원서접수·시험일·공부법</span></a>
+        <div class="xlink is-current" aria-current="page"><b>공식 정리</b><span>전기이론·전기기기 핵심 공식</span></div>
+        <a class="xlink wide" href="exam_elec_kec.html"><b>KEC 정리</b><span>전선 색상·전압 구분·접지·절연저항·누전차단기</span></a>
+      </div>
+    </nav>
+
+    <!-- 목차 -->
+    <nav class="jump" aria-label="페이지 목차">
+      <a href="#theory">전기이론 공식</a>
+      <a href="#machine">전기기기 공식</a>
+      <a href="#calc">계산 문제 팁</a>
+      <a href="#faq">자주 묻는 질문</a>
+      <a href="#links">함께 보면 좋은 페이지</a>
+    </nav>
+
+    <!-- =========================================================
+         1. 전기이론 필수 공식
+         ========================================================= -->
+    <section id="theory" class="sec" aria-labelledby="theory-title">
+      <div class="sec-head">
+        <p class="sec-eyebrow">01 · 전기이론 공식 모음</p>
+        <h2 id="theory-title">전기이론 필수 공식 13선</h2>
+        <p class="sec-lead">옴의 법칙부터 3상 전력까지, 전기기능사 필기 계산 문제에 반복 출제되는 공식입니다. 각 카드의 <strong>공식 → 단위 → 미니 예제</strong> 순서로 숫자만 바꿔 대입해 보세요.</p>
+      </div>
+
+      <div class="formula-grid">
+
+        <article class="f-card">
+          <h3><span class="f-num">01</span>옴의 법칙과 전력</h3>
+          <div class="f-eq">
+            <span class="eq-line">V = I R [V]</span>
+            <span class="eq-line">P = V I = I² R = V² / R [W]</span>
+          </div>
+          <p class="f-units"><strong>단위</strong> V[V] · I[A] · R[Ω] · P[W]. 전력량 W = P t [J], 1 kWh = 3.6×10⁶ J</p>
+          <p class="f-ex"><span class="ex-tag">예제</span>100 V에 5 A가 흐르면 R = 100 ÷ 5 = 20 Ω, P = 100 × 5 = 500 W</p>
+        </article>
+
+        <article class="f-card">
+          <h3><span class="f-num">02</span>전력량과 줄의 법칙</h3>
+          <div class="f-eq">
+            <span class="eq-line">W = P t [J] = 0.24 P t [cal]</span>
+            <span class="eq-line">H = I² R t [J] = 0.24 I² R t [cal]</span>
+          </div>
+          <p class="f-units"><strong>단위</strong> t[s](분은 초로 바꾸기) · 1 J ≈ 0.24 cal · 1 kWh = 3.6×10⁶ J</p>
+          <p class="f-ex"><span class="ex-tag">예제</span>10 Ω에 2 A를 5분(300 s) 흘리면 H = 2² × 10 × 300 = 12,000 J ≈ 2,880 cal</p>
+        </article>
+
+        <article class="f-card">
+          <h3><span class="f-num">03</span>저항의 접속 (직렬·병렬)</h3>
+          <div class="f-eq">
+            <span class="eq-line">직렬: R = R₁ + R₂ + R₃ + ⋯</span>
+            <span class="eq-line">병렬: 1/R = 1/R₁ + 1/R₂ + ⋯</span>
+            <span class="eq-line">두 개 병렬: R = R₁R₂ / (R₁ + R₂)</span>
+          </div>
+          <p class="f-units"><strong>단위</strong> Ω. 합성저항은 직렬에서 가장 큰 저항보다 크고, 병렬에서 가장 작은 저항보다 작음</p>
+          <p class="f-ex"><span class="ex-tag">예제</span>4 Ω과 12 Ω을 병렬 연결하면 R = (4 × 12) ÷ (4 + 12) = 3 Ω</p>
+        </article>
+
+        <article class="f-card">
+          <h3><span class="f-num">04</span>고유저항과 전선의 저항</h3>
+          <div class="f-eq">
+            <span class="eq-line">R = ρ · l / A [Ω]</span>
+            <span class="eq-line">연동선 ρ = 1/58 ≈ 0.0172 [Ω·mm²/m]</span>
+          </div>
+          <p class="f-units"><strong>단위</strong> l[m] · A[mm²] · ρ[Ω·mm²/m]. 길이 2배 → 저항 2배, 단면적 2배 → 저항 1/2</p>
+          <p class="f-ex"><span class="ex-tag">예제</span>단면적 2.5 mm², 길이 100 m인 연동선의 저항 = 0.0172 × 100 ÷ 2.5 ≈ 0.69 Ω</p>
+        </article>
+
+        <article class="f-card">
+          <h3><span class="f-num">05</span>콘덴서의 접속과 에너지</h3>
+          <div class="f-eq">
+            <span class="eq-line">직렬: 1/C = 1/C₁ + 1/C₂ + ⋯</span>
+            <span class="eq-line">병렬: C = C₁ + C₂ + ⋯</span>
+            <span class="eq-line">Q = C V [C],　W = ½ C V² [J]</span>
+          </div>
+          <p class="f-units"><strong>단위</strong> C[F](μF은 10⁻⁶ F) · Q[C] · W[J]. 직렬 공식은 저항의 병렬 공식과 같은 꼴</p>
+          <p class="f-ex"><span class="ex-tag">예제</span>2 μF·3 μF 직렬 → C = (2×3)/(2+3) = 1.2 μF, 100 V를 걸면 W = ½ × 1.2×10⁻⁶ × 100² = 6 mJ</p>
+        </article>
+
+        <article class="f-card">
+          <h3><span class="f-num">06</span>쿨롱의 법칙과 전기장</h3>
+          <div class="f-eq">
+            <span class="eq-line">F = 9×10⁹ × Q₁Q₂ / (ε_r r²) [N]</span>
+            <span class="eq-line">E = F / Q = V / d [V/m]</span>
+          </div>
+          <p class="f-units"><strong>단위</strong> Q[C] · r[m] · ε_r는 비유전율(진공·공기 ≈ 1) · E[V/m]</p>
+          <p class="f-ex"><span class="ex-tag">예제</span>공기 중 2 μC과 3 μC이 0.1 m 떨어져 있으면 F = 9×10⁹ × 6×10⁻¹² ÷ 0.01 = 5.4 N</p>
+        </article>
+
+        <article class="f-card">
+          <h3><span class="f-num">07</span>자기회로와 전자력</h3>
+          <div class="f-eq">
+            <span class="eq-line">기자력 F<sub>m</sub> = N I [AT]</span>
+            <span class="eq-line">Φ = N I / R<sub>m</sub> [Wb],　R<sub>m</sub> = l / (μA) [AT/Wb]</span>
+            <span class="eq-line">B = Φ / A [T],　F = B I l sinθ [N]</span>
+          </div>
+          <p class="f-units"><strong>단위</strong> N[회] · I[A] · Φ[Wb] · B[T] · μ = μ₀μ<sub>r</sub>, μ₀ = 4π×10⁻⁷ H/m</p>
+          <p class="f-ex"><span class="ex-tag">예제</span>200회 코일에 2 A → 기자력 400 AT, 자기저항 8×10⁴ AT/Wb → Φ = 400 ÷ (8×10⁴) = 5×10⁻³ Wb</p>
+        </article>
+
+        <article class="f-card">
+          <h3><span class="f-num">08</span>전자기 유도와 인덕턴스</h3>
+          <div class="f-eq">
+            <span class="eq-line">e = −N ΔΦ / Δt [V],　e = B l v sinθ [V]</span>
+            <span class="eq-line">L = μ N² A / l [H]</span>
+            <span class="eq-line">M = k √(L₁ L₂) [H]</span>
+          </div>
+          <p class="f-units"><strong>단위</strong> L·M[H] · k는 결합계수(0 ≤ k ≤ 1). 같은 방향 직렬 L = L₁ + L₂ + 2M, 반대 방향 L = L₁ + L₂ − 2M</p>
+          <p class="f-ex"><span class="ex-tag">예제</span>100회 코일의 자속이 0.01 s 동안 0.02 Wb 줄면 e = 100 × 0.02 ÷ 0.01 = 200 V</p>
+        </article>
+
+        <article class="f-card">
+          <h3><span class="f-num">09</span>교류 RLC 직렬회로</h3>
+          <div class="f-eq">
+            <span class="eq-line">X<sub>L</sub> = 2πfL [Ω],　X<sub>C</sub> = 1 / (2πfC) [Ω]</span>
+            <span class="eq-line">Z = √(R² + (X<sub>L</sub> − X<sub>C</sub>)²) [Ω],　I = V / Z</span>
+            <span class="eq-line">역률 cosθ = R / Z,　공진 f = 1 / (2π√(LC))</span>
+          </div>
+          <p class="f-units"><strong>단위</strong> f[Hz] · L[H] · C[F] · Z[Ω]. 공진 시 Z = R(최소)·전류 최대·역률 1. X<sub>L</sub> &gt; X<sub>C</sub>면 유도성(전류가 전압보다 뒤짐)</p>
+          <p class="f-ex"><span class="ex-tag">예제</span>R = 30 Ω, X<sub>L</sub> = 50 Ω, X<sub>C</sub> = 10 Ω → Z = √(30² + 40²) = 50 Ω, 100 V를 걸면 I = 2 A, 역률 30/50 = 60 %</p>
+        </article>
+
+        <article class="f-card">
+          <h3><span class="f-num">10</span>교류 전력과 역률</h3>
+          <div class="f-eq">
+            <span class="eq-line">P = V I cosθ [W] (유효전력)</span>
+            <span class="eq-line">Q = V I sinθ [var] (무효전력)</span>
+            <span class="eq-line">S = V I [VA],　S = √(P² + Q²)</span>
+          </div>
+          <p class="f-units"><strong>단위</strong> P[W] · Q[var] · S[VA] · 역률 = P / S × 100 [%]</p>
+          <p class="f-ex"><span class="ex-tag">예제</span>200 V·10 A·역률 0.8 → P = 1,600 W, S = 2,000 VA, Q = √(2000² − 1600²) = 1,200 var</p>
+        </article>
+
+        <article class="f-card">
+          <h3><span class="f-num">11</span>3상 교류회로</h3>
+          <div class="f-eq">
+            <span class="eq-line">Y결선: V<sub>L</sub> = √3 V<sub>p</sub>,　I<sub>L</sub> = I<sub>p</sub></span>
+            <span class="eq-line">Δ결선: V<sub>L</sub> = V<sub>p</sub>,　I<sub>L</sub> = √3 I<sub>p</sub></span>
+            <span class="eq-line">P = √3 V<sub>L</sub> I<sub>L</sub> cosθ [W]</span>
+          </div>
+          <p class="f-units"><strong>단위</strong> V<sub>L</sub>·I<sub>L</sub>은 선간전압·선전류. 2전력계법의 3상 전력은 P = P₁ + P₂</p>
+          <p class="f-ex"><span class="ex-tag">예제</span>3상 200 V, 선전류 20 A, 역률 0.8 → P = √3 × 200 × 20 × 0.8 ≈ 5,543 W(약 5.54 kW)</p>
+        </article>
+
+        <article class="f-card">
+          <h3><span class="f-num">12</span>계기의 배율기와 분류기</h3>
+          <div class="f-eq">
+            <span class="eq-line">배율기(전압계): R<sub>m</sub> = (m − 1) R<sub>g</sub> [Ω]</span>
+            <span class="eq-line">분류기(전류계): R<sub>s</sub> = R<sub>g</sub> / (m − 1) [Ω]</span>
+          </div>
+          <p class="f-units"><strong>단위</strong> m은 측정 범위를 늘리는 배율. 배율기는 전압계에 직렬, 분류기는 전류계에 병렬로 접속</p>
+          <p class="f-ex"><span class="ex-tag">예제</span>내부저항 1 kΩ 전압계로 측정 범위를 10배(m = 10)로 → R<sub>m</sub> = (10 − 1) × 1 kΩ = 9 kΩ</p>
+        </article>
+
+        <article class="f-card">
+          <h3><span class="f-num">13</span>전류의 화학작용 (전기분해)</h3>
+          <div class="f-eq">
+            <span class="eq-line">Q = I t [C],　1 F = 96,500 C</span>
+            <span class="eq-line">m = Q × (M / z) / 96,500 [g]</span>
+          </div>
+          <p class="f-units"><strong>단위</strong> M은 원자량, z는 원자가. 전기화학당량 = 원자량 / (원자가 × 96,500) [g/C]</p>
+          <p class="f-ex"><span class="ex-tag">예제</span>2 A를 965초 흘리면 Q = 1,930 C, 은이온(Ag⁺, M = 108, z = 1) 석출량 = 1,930 × 108 ÷ 96,500 = 2.16 g</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2. 전기기기 필수 공식
+         ========================================================= -->
+    <section id="machine" class="sec" aria-labelledby="machine-title">
+      <div class="sec-head">
+        <p class="sec-eyebrow">02 · 전기기기 핵심 공식</p>
+        <h2 id="machine-title">전기기기 필수 공식 10선</h2>
+        <p class="sec-lead">변압기·직류기·유도전동기·동기발전기·정류회로의 핵심 공식입니다. 공식 오른쪽 <strong>단위</strong>를 함께 기억하면 문제의 단위 함정에 안 걸립니다.</p>
+      </div>
+
+      <div class="formula-grid">
+
+        <article class="f-card machine">
+          <h3><span class="f-num">01</span>변압기의 권수비와 전압·전류</h3>
+          <div class="f-eq">
+            <span class="eq-line">a = N₁ / N₂ = V₁ / V₂ = I₂ / I₁</span>
+            <span class="eq-line">V₁ I₁ = V₂ I₂ (이상변압기),　Z₁ = a² Z₂</span>
+          </div>
+          <p class="f-units"><strong>단위</strong> a는 권수비(무차원). a &gt; 1이면 강압(전압 ↓, 전류 ↑), a &lt; 1이면 승압</p>
+          <p class="f-ex"><span class="ex-tag">예제</span>N₁ = 1,000회, N₂ = 200회 → a = 5, 1차 2,200 V면 2차는 440 V, 2차 전류 10 A면 1차 전류는 2 A</p>
+        </article>
+
+        <article class="f-card machine">
+          <h3><span class="f-num">02</span>변압기 유도기전력과 V-V 결선</h3>
+          <div class="f-eq">
+            <span class="eq-line">E = 4.44 f N Φ [V]</span>
+            <span class="eq-line">V-V 결선 이용률 = √3 / 2 ≈ 86.6 %</span>
+          </div>
+          <p class="f-units"><strong>단위</strong> f[Hz] · N[회] · Φ는 최대 자속[Wb]. V-V 결선 출력비는 Δ-Δ의 1/√3 ≈ 57.7 %</p>
+          <p class="f-ex"><span class="ex-tag">예제</span>f = 60 Hz, N = 100회, Φ = 0.01 Wb → E = 4.44 × 60 × 100 × 0.01 = 266.4 V</p>
+        </article>
+
+        <article class="f-card machine">
+          <h3><span class="f-num">03</span>변압기의 효율과 최대효율</h3>
+          <div class="f-eq">
+            <span class="eq-line">η = P₂ / (P₂ + P<sub>i</sub> + P<sub>c</sub>) × 100 [%]</span>
+            <span class="eq-line">최대효율: P<sub>i</sub> = α² P<sub>c</sub> → α = √(P<sub>i</sub> / P<sub>c</sub>)</span>
+          </div>
+          <p class="f-units"><strong>단위</strong> P₂ 출력[W] · P<sub>i</sub> 철손(부하 무관) · P<sub>c</sub> 전부하 동손(부하율 α의 제곱에 비례)</p>
+          <p class="f-ex"><span class="ex-tag">예제</span>철손 400 W, 전부하 동손 900 W → 최대효율 부하율 α = √(400/900) ≈ 66.7 %. 출력 10 kW, 철손 200 W, 동손 300 W면 η = 10,000 ÷ 10,500 × 100 ≈ 95.2 %</p>
+        </article>
+
+        <article class="f-card machine">
+          <h3><span class="f-num">04</span>전압변동률</h3>
+          <div class="f-eq">
+            <span class="eq-line">ε = p cosθ + q sinθ [%]</span>
+            <span class="eq-line">p = %저항강하,　q = %리액턴스강하</span>
+          </div>
+          <p class="f-units"><strong>단위</strong> % · θ는 부하의 역률각. 지상 부하는 +, 앞선(용량성) 부하는 −로 계산</p>
+          <p class="f-ex"><span class="ex-tag">예제</span>p = 2 %, q = 3 %, 역률 0.8(지상) → ε = 2 × 0.8 + 3 × 0.6 = 3.4 %</p>
+        </article>
+
+        <article class="f-card machine">
+          <h3><span class="f-num">05</span>직류기의 유도기전력과 토크</h3>
+          <div class="f-eq">
+            <span class="eq-line">E = p Z Φ N / (60 a) [V]</span>
+            <span class="eq-line">T = 9.55 P / N [N·m] = 0.974 P / N [kg·m]</span>
+          </div>
+          <p class="f-units"><strong>단위</strong> N[rpm] · P는 출력[W] · 중권은 a = p, 파권은 a = 2</p>
+          <p class="f-ex"><span class="ex-tag">예제</span>P = 10 kW, N = 1,200 rpm → T = 9.55 × 10,000 ÷ 1,200 ≈ 79.6 N·m</p>
+        </article>
+
+        <article class="f-card machine">
+          <h3><span class="f-num">06</span>직류전동기의 회전수와 효율</h3>
+          <div class="f-eq">
+            <span class="eq-line">N ∝ (V − I<sub>a</sub> R<sub>a</sub>) / Φ</span>
+            <span class="eq-line">η = 출력 / 입력 × 100 [%]</span>
+          </div>
+          <p class="f-units"><strong>단위</strong> V[V] · I<sub>a</sub>[A] · R<sub>a</sub>[Ω]. 최대효율 조건은 불변손(기계손 + 철손) = 가변손(전기자동손)</p>
+          <p class="f-ex"><span class="ex-tag">예제</span>입력 5,000 W, 출력 4,250 W → η = 4,250 ÷ 5,000 × 100 = 85 %</p>
+        </article>
+
+        <article class="f-card machine">
+          <h3><span class="f-num">07</span>유도전동기의 동기속도와 슬립</h3>
+          <div class="f-eq">
+            <span class="eq-line">N<sub>s</sub> = 120 f / P [rpm]</span>
+            <span class="eq-line">s = (N<sub>s</sub> − N) / N<sub>s</sub>,　N = (1 − s) N<sub>s</sub></span>
+            <span class="eq-line">회전자 주파수 f₂ = s f [Hz],　2차 동손 P<sub>c2</sub> = s P₂</span>
+          </div>
+          <p class="f-units"><strong>단위</strong> P는 극수 · f[Hz] · N[rpm] · s는 슬립(무차원). 정지(기동) 시 s = 1, 동기속도이면 s = 0</p>
+          <p class="f-ex"><span class="ex-tag">예제</span>60 Hz·4극 → N<sub>s</sub> = 120 × 60 ÷ 4 = 1,800 rpm, 실제 1,746 rpm이면 s = 54 ÷ 1,800 = 0.03(3 %)</p>
+        </article>
+
+        <article class="f-card machine">
+          <h3><span class="f-num">08</span>유도전동기의 기동과 속도제어</h3>
+          <div class="f-eq">
+            <span class="eq-line">Y-Δ 기동: 기동전류·기동토크 1/3</span>
+            <span class="eq-line">리액터 기동: 전압비 k → 전류·토크 k²</span>
+            <span class="eq-line">최대토크 슬립: s = R₂ / X₂</span>
+          </div>
+          <p class="f-units"><strong>단위</strong> k는 탭 전압비(무차원). 2차 저항을 키우면 최대토크는 그대로, 슬립·기동토크는 커짐(비례추이)</p>
+          <p class="f-ex"><span class="ex-tag">예제</span>직입기동 전류가 120 A인 전동기를 Y-Δ로 기동하면 120 ÷ 3 = 40 A</p>
+        </article>
+
+        <article class="f-card machine">
+          <h3><span class="f-num">09</span>동기발전기</h3>
+          <div class="f-eq">
+            <span class="eq-line">f = P N / 120 [Hz]</span>
+            <span class="eq-line">E = 4.44 f k<sub>w</sub> N Φ [V]</span>
+          </div>
+          <p class="f-units"><strong>단위</strong> P는 극수 · N[rpm] · k<sub>w</sub>는 권선계수. 단락비 K = 무부하 정격전압 / 3상 단락전류로, 클수록 전압변동률이 작고 안정</p>
+          <p class="f-ex"><span class="ex-tag">예제</span>60 Hz·4극 동기발전기의 회전수 N = 120 × 60 ÷ 4 = 1,800 rpm</p>
+        </article>
+
+        <article class="f-card machine">
+          <h3><span class="f-num">10</span>정류회로</h3>
+          <div class="f-eq">
+            <span class="eq-line">단상 반파: V<sub>dc</sub> = V<sub>m</sub> / π ≈ 0.318 V<sub>m</sub></span>
+            <span class="eq-line">단상 전파: V<sub>dc</sub> = 2 V<sub>m</sub> / π ≈ 0.636 V<sub>m</sub></span>
+          </div>
+          <p class="f-units"><strong>단위</strong> V<sub>m</sub> = √2 V(최대값). 맥동률은 단상 반파 121 %, 단상 전파 48.2 %</p>
+          <p class="f-ex"><span class="ex-tag">예제</span>V<sub>m</sub> = 100 V → 단상 반파 평균 31.8 V, 단상 전파 평균 63.6 V</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. 계산 문제 팁
+         ========================================================= -->
+    <section id="calc" class="sec" aria-labelledby="calc-title">
+      <div class="sec-head">
+        <p class="sec-eyebrow">03 · 전기기능사 계산 문제</p>
+        <h2 id="calc-title">계산 문제 풀이 팁 — 단위부터 맞추면 절반은 맞힙니다</h2>
+        <p class="sec-lead">계산 문제는 공식보다 <strong>단위 환산</strong>에서 많이 틀립니다. 자주 나오는 접두어와 실수 포인트를 먼저 확인하세요.</p>
+      </div>
+
+      <div class="card table-card">
+        <div class="table-scroll">
+          <table class="data-table">
+            <caption class="sr-only">계산 문제에 자주 나오는 SI 접두어와 환산 예</caption>
+            <thead>
+              <tr><th scope="col">접두어</th><th scope="col">기호</th><th scope="col">배수</th><th scope="col">환산 예</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">킬로(k)</th><td>k</td><td>10³</td><td>1 kW = 1,000 W · 1 kHz = 1,000 Hz</td></tr>
+              <tr><th scope="row">메가(M)</th><td>M</td><td>10⁶</td><td>1 MΩ = 10⁶ Ω · 1 MWh = 1,000 kWh</td></tr>
+              <tr><th scope="row">밀리(m)</th><td>m</td><td>10⁻³</td><td>5 mA = 5×10⁻³ A · 50 mH = 0.05 H</td></tr>
+              <tr><th scope="row">마이크로(μ)</th><td>μ</td><td>10⁻⁶</td><td>2 μF = 2×10⁻⁶ F · 100 μA = 10⁻⁴ A</td></tr>
+              <tr><th scope="row">나노(n)</th><td>n</td><td>10⁻⁹</td><td>1 nF = 10⁻⁹ F</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-foot">SI 접두어는 단위 앞에 붙으며, 계산할 때는 모두 기본 단위(V·A·Ω·W·Hz·F·H·s·m)로 바꾼 뒤 대입합니다.</p>
+      </div>
+
+      <div class="tip-box">
+        <h3><span class="dot" aria-hidden="true"></span>시험장에서 자주 틀리는 5가지</h3>
+        <ul class="tip-list">
+          <li><strong>분(min)을 초(s)로</strong> — 전력량·줄의 법칙·전기량은 반드시 초 단위로 바꿉니다. 5분 = 300 s.</li>
+          <li><strong>μF·mH를 기본 단위로</strong> — 콘덴서·코일 값은 μF → F, mH → H로 바꿔야 계산이 맞습니다.</li>
+          <li><strong>극수와 극수 쌍</strong> — 동기속도·동기발전기 공식의 P는 <strong>극수</strong>입니다(2극·4극·6극).</li>
+          <li><strong>선간전압과 상전압</strong> — 3상 전력 P = √3 V<sub>L</sub> I<sub>L</sub> cosθ에는 <strong>선간전압·선전류</strong>를 넣습니다. Y결선은 √3 배 차이를 놓치기 쉽습니다.</li>
+          <li><strong>효율·역률은 %로</strong> — 문제에서 80 %로 주면 0.8로 바꿔 대입하고, 답은 % 단위로 다시 맞춥니다.</li>
+        </ul>
+      </div>
+
+      <div class="callout navy"><strong>연습 팁</strong><span>공식을 외웠는지 확인하는 가장 빠른 방법은 숫자만 바꿔 <a class="text-link" href="exam_elec.html">CBT 모의고사</a>의 계산 문제를 풀어 보는 것입니다. 틀린 문제는 이 페이지에서 해당 공식을 다시 찾아 대입해 보세요.</span></div>
+
+      <div class="inline-cta-wrap">
+        <a class="inline-cta" href="exam_elec.html">계산 문제로 실력 확인 — CBT 모의고사 풀기 →</a>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. 자주 묻는 질문 (FAQ)
+         ========================================================= -->
+    <section id="faq" class="sec" aria-labelledby="faq-title">
+      <div class="sec-head">
+        <p class="sec-eyebrow">04 · FAQ</p>
+        <h2 id="faq-title">전기기능사 공식 · 계산 문제 자주 묻는 질문</h2>
+        <p class="sec-lead">공식을 어디까지 외워야 하는지, 헷갈리는 공식의 선택 기준을 모았습니다.</p>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary><span class="q">Q.</span>전기기능사 필기 계산 문제는 공식을 전부 외워야 하나요?</summary>
+          <div class="faq-answer"><p>전부 외울 필요는 없습니다. 전기이론·전기기기 계산 문제는 옴의 법칙·전력, 저항 접속, 콘덴서, RLC 임피던스, 3상 전력, 변압기, 유도전동기 슬립처럼 같은 공식이 반복해서 출제됩니다. 이 페이지의 핵심 공식을 손으로 한 번씩 써 보고, 숫자만 바꿔 대입하는 연습을 하면 대부분의 계산 문제에 대응할 수 있습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary><span class="q">Q.</span>전력 공식 P = VI, P = I²R, P = V²/R 중 어떤 것을 쓰나요?</summary>
+          <div class="faq-answer"><p>문제에서 주어진 값에 따라 고르면 됩니다. 전압과 전류를 알면 P = VI, 전류와 저항을 알면 P = I²R, 전압과 저항을 알면 P = V²/R을 씁니다. 세 식은 옴의 법칙 V = IR로 서로 바꿀 수 있어 결과는 모두 같습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary><span class="q">Q.</span>저항 두 개를 병렬 연결하면 합성저항은 어떻게 구하나요?</summary>
+          <div class="faq-answer"><p>두 저항 R₁, R₂가 병렬이면 R = R₁R₂ / (R₁ + R₂)입니다. 예를 들어 4 Ω과 12 Ω을 병렬로 연결하면 4×12 ÷ (4+12) = 3 Ω입니다. 합성저항은 항상 가장 작은 저항보다 작아집니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary><span class="q">Q.</span>유도전동기의 슬립과 회전수는 어떻게 계산하나요?</summary>
+          <div class="faq-answer"><p>동기속도 Ns = 120f / P [rpm]로 구하고(P는 극수), 슬립 s = (Ns − N) / Ns입니다. 회전수 N은 (1 − s)Ns이므로, 60 Hz·4극 전동기(Ns = 1,800 rpm)가 1,746 rpm으로 돌면 슬립은 (1,800 − 1,746) ÷ 1,800 = 0.03, 즉 3 %입니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary><span class="q">Q.</span>변압기의 최대효율 조건과 그때의 부하율은?</summary>
+          <div class="faq-answer"><p>철손(무부하손)과 동손(부하손)이 같을 때 효율이 최대입니다. 이때 부하율 α = √(철손 ÷ 전부하 동손)입니다. 예를 들어 철손 400 W, 전부하 동손 900 W이면 α = √(400/900) = 0.667, 즉 66.7 % 부하에서 최대효율이 됩니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary><span class="q">Q.</span>시험장에 계산기를 가져가도 되나요?</summary>
+          <div class="faq-answer"><p>가능합니다. 사칙연산만 되는 일반계산기는 기종 제한 없이 쓸 수 있고, 공학용 계산기는 큐넷 허용 기종만 초기화(리셋)한 뒤 사용할 수 있습니다. 지참 준비물과 2027년 시험일정은 <a class="text-link" href="exam_elec_2027_schedule.html">2027 전기기능사 시험일정 페이지</a>에서 확인하세요.</p></div>
+        </details>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. 함께 보면 좋은 페이지
+         ========================================================= -->
+    <section id="links" class="sec" aria-labelledby="links-title">
+      <div class="sec-head">
+        <p class="sec-eyebrow">05 · 함께 보면 좋은 페이지</p>
+        <h2 id="links-title">전기기능사 학습 페이지 한 번에 이어 보기</h2>
+        <p class="sec-lead">공식을 외웠다면 모의고사로 확인하고, KEC 기준과 2027년 시험일정까지 이어서 정리해 보세요.</p>
+      </div>
+
+      <div class="rel-grid">
+        <a class="rel-card" href="exam_elec.html">
+          <span class="rel-tag">모의고사</span>
+          <h3>전기기능사 필기 CBT 모의고사</h3>
+          <p>60문항·60분 실전처럼 풀고 단계별 해설로 오답을 정리합니다.</p>
+          <span class="rel-go">모의고사 바로 풀기 →</span>
+        </a>
+        <a class="rel-card" href="exam_elec_kec.html">
+          <span class="rel-tag">KEC 정리</span>
+          <h3>전기기능사 KEC 정리 — 전선 색상·전압 구분·접지·절연저항·누전차단기</h3>
+          <p>2026년 시행 한국전기설비규정(KEC)의 숫자 기준을 표로 정리했습니다.</p>
+          <span class="rel-go">KEC 정리 보기 →</span>
+        </a>
+        <a class="rel-card" href="exam_elec_2027_schedule.html">
+          <span class="rel-tag">시험일정</span>
+          <h3>2027 전기기능사 시험일정·원서접수·4주 합격 공부법</h3>
+          <p>정기 1~4회 필기·실기 일정과 시험 구조, 공부법을 확인하세요.</p>
+          <span class="rel-go">2027 시험일정 보기 →</span>
+        </a>
+        <a class="rel-card" href="./">
+          <span class="rel-tag">글틈 홈</span>
+          <h3>글틈 — 독서·글쓰기 기록 앱</h3>
+          <p>읽은 책을 기록하고 글을 쓸 때 그 책의 글귀를 바로 인용하는 앱입니다.</p>
+          <span class="rel-go">글틈 홈으로 가기 →</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- CTA 카드 -->
+    <section class="sec" aria-label="CBT 모의고사 안내">
+      <div class="cta-card">
+        <span class="cta-label">무료 학습 도구</span>
+        <h2>공식만 외우지 말고 60문항 CBT로 확인하세요</h2>
+        <p>60문항·60분 실전처럼 연습하고, 단계별 해설과 핵심 공식으로 오답을 정리하세요. 설치·로그인 없이 무료로 바로 풀 수 있습니다.</p>
+        <a class="btn btn-amber btn-lg" href="exam_elec.html">전기기능사 필기 CBT 모의고사 바로 풀기 →</a>
+      </div>
+    </section>
+
+    <!-- 쿠팡 파트너스 배너 -->
+    <section class="coupang-box" aria-label="쿠팡 파트너스 추천 배너">
+      <span class="cp-kicker">쿠팡 파트너스</span>
+      <h2>전기기능사 준비에 필요한 학습 도구</h2>
+      <div class="coupang-banner-wrap">
+        <a href="https://link.coupang.com/a/jU7ZY69Cyi" target="_blank" referrerpolicy="unsafe-url"><img src="https://ads-partners.coupang.com/banners/1026371?trackingCode=AF8819453&subId=&traceId=V0-301-879dd1202e5c73b2-I1026371&w=728&h=90" alt="쿠팡 파트너스 추천 배너"></a>
+      </div>
+      <p class="cp-disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <nav class="footer-links" aria-label="푸터 링크">
+        <a href="./">글틈 홈</a>
+        <a href="exam_elec.html">전기기능사 CBT 모의고사</a>
+        <a href="exam_elec_2027_schedule.html">2027 시험일정</a>
+        <a href="exam_elec_formulas.html">공식 정리</a>
+        <a href="exam_elec_kec.html">KEC 정리</a>
+        <a href="mailto:hansunok@gmail.com">문의: hansunok@gmail.com</a>
+      </nav>
+      <p class="footer-disclaimer">본 페이지는 개인이 운영하는 정보 페이지로 한국산업인력공단(큐넷)·고용노동부 및 한국전기설비규정(KEC) 제정 기관과 무관합니다. 공식과 출제 범위는 변경될 수 있으므로 시험 전 큐넷(q-net.or.kr) 공고와 최신 출제기준을 반드시 확인하세요.</p>
+      <p>© 2026 전기기능사 CBT · 글틈</p>
+    </div>
+  </footer>
+</body>
+</html>
