@@ -1,0 +1,11 @@
+# ads.txt — Google AdSense 게시자 인증 파일
+#
+# 1) 게시자 ID: pub-5443604810834770 (AdSense 계정 정보의 'ca-pub-5443604810834770' 에서 'ca-'를 뺀 값)
+# 2) 파일은 사이트 최상위 주소에 그대로 두면 됩니다. 예: https://내도메인.com/ads.txt
+# 3) 배포 후 브라우저에서 https://내도메인.com/ads.txt 를 열어 내용이 보이는지 확인하세요.
+#    (AdSense > 사이트 > ads.txt 상태가 '승인됨'으로 바뀌기까지 며칠 걸릴 수 있습니다.)
+#
+# 형식: <광고 사업자 도메인>, <게시자 ID>, DIRECT | RESELLER, <인증기관(TA) ID>
+# 아래 f08c47fec0942fa0 은 Google의 TAG ID로 그대로 두면 됩니다.
+
+google.com, pub-5443604810834770, DIRECT, f08c47fec0942fa0
