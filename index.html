@@ -1,3559 +1,605 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>전기기능사 CBT | 필기 모의고사·핵심 공식·KEC 정리 (무료 연습)</title>
-  <meta name="description" content="전기기능사 필기 대비 무료 CBT 모의고사. 전기이론·전기기기·전기설비기술기준 60문항 실전 모의고사(60분), 과목별 20문항 집중 풀기, 단계별 풀이와 핵심 공식, 2026년 시행 KEC 기준 정리를 제공합니다.">
-  <meta name="keywords" content="전기기능사, 전기기능사 필기, 전기기능사 CBT, 모의고사, 전기이론, 전기기기, 전기설비기술기준, KEC, 한국전기설비규정, 핵심 공식">
-  <meta name="author" content="전기기능사 CBT">
-  <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#0f1e3d">
-
-  <!-- canonical: 실제 배포 주소 (GitHub Pages) -->
-  <link rel="canonical" href="https://hansunok.github.io/exam_elec.html">
-
-  <!-- Open Graph (SNS 공유 미리보기) -->
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="전기기능사 CBT">
-  <meta property="og:title" content="전기기능사 CBT | 필기 모의고사·핵심 공식·KEC 정리">
-  <meta property="og:description" content="전기이론·전기기기·전기설비기술기준 60문항 실전 모의고사(60분)와 단계별 풀이, 2026년 시행 KEC 핵심 정리를 무료로 연습하세요.">
-  <meta property="og:url" content="https://hansunok.github.io/exam_elec.html">
-  <meta property="og:locale" content="ko_KR">
-  <meta name="twitter:card" content="summary">
-
-  <!-- 파비콘: 외부 파일 없이 인라인 SVG(data URI)로 표시 -->
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1e3d'/%3E%3Cpath d='M36 8 16 37h13l-3 19 22-30H34l2-18z' fill='%23fbbf24'/%3E%3C/svg%3E">
-
-  <!-- =====================================================================
-       [Google AdSense 자동 광고(Auto Ads) 스크립트 — 활성화됨]
-       게시자 ID: ca-pub-9185416760411328
-       (ads.txt 의 게시자 ID pub-9185416760411328 과 동일합니다.)
-       ===================================================================== -->
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9185416760411328" crossorigin="anonymous"></script>
-
-  <!-- 구조화 데이터 (SEO) -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "전기기능사 CBT",
-    "url": "https://hansunok.github.io/exam_elec.html",
-    "description": "전기기능사 필기 대비 무료 CBT 모의고사와 핵심 공식, 2026년 시행 KEC 기준 정리",
-    "inLanguage": "ko"
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>글틈 — 읽고, 쓰고, 남기는 독서·글쓰기 기록 앱</title>
+<meta name="description" content="읽은 책을 저장하고, 글을 쓸 때 그 책의 글귀를 바로 인용하는 한국어 독서·글쓰기 기록 앱. 안드로이드(Android 7.0 이상), 무료.">
+<meta name="theme-color" content="#FAF9F5">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9185416760411328" crossorigin="anonymous"></script>
+<meta name="google-site-verification" content="YumSKSLjl8s_JHwQZDJdmnv7dxeNmlEodeIFq1TwoGI" />
+<meta name="naver-site-verification" content="76e9a6856e1770fde18cb8005f4bf6d81145b04b" />
+<style>
+  :root {
+    --paper: #FAF9F5;
+    --paper-soft: #FBFBF8;
+    --ink: #183D33;
+    --ink-soft: #46564F;
+    --muted: #6C7770;
+    --moss: #2E6C56;
+    --moss-dark: #235545;
+    --sage: #F2F7F4;
+    --sage-deep: #E2EFE8;
+    --line: #DFDDD4;
+    --line-cool: #D4E1DA;
+    --white: #FFFFFF;
+    --navy: #1E3450;
+    --navy-soft: #2B4767;
+    --amber: #F2B84B;
+    --amber-deep: #A66A12;
+    --serif: 'Nanum Myeongjo', 'Noto Serif KR', 'Apple SD Gothic Neo', Georgia, 'Times New Roman', serif;
+    --sans: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
   }
-  </script>
 
-  <style>
-    /* =========================================================
-       디자인 토큰 (네이비 · 앰버 · 화이트)
-       ========================================================= */
-    :root{
-      --navy-950:#0b1730;
-      --navy-900:#0f1e3d;
-      --navy-800:#162b52;
-      --navy-700:#1f3b6e;
-      --navy-600:#2a4f8f;
-      --navy-100:#e9eff9;
-      --navy-50:#f3f6fb;
-      --amber-600:#b86e00;
-      --amber-500:#f59e0b;
-      --amber-400:#fbbf24;
-      --amber-100:#fff1d6;
-      --amber-50:#fffaef;
-      --bg:#f2f5fa;
-      --card:#ffffff;
-      --text:#172033;
-      --muted:#5d6b82;
-      --line:#dde4ef;
-      --ok:#127a3d;
-      --ok-bg:#e8f7ee;
-      --ok-line:#b7e4c7;
-      --bad:#c62828;
-      --bad-bg:#fdecea;
-      --bad-line:#f5c2bd;
-      --radius:16px;
-      --shadow:0 1px 2px rgba(15,30,61,.04), 0 8px 24px rgba(15,30,61,.06);
-      --font:"Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      --mono:"SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
-    }
+  *, *::before, *::after { box-sizing: border-box; }
 
-    *,*::before,*::after{box-sizing:border-box}
-    html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-    body{margin:0;font-family:var(--font);background:var(--bg);color:var(--text);font-size:16px;line-height:1.65;word-break:keep-all;overflow-wrap:anywhere}
-    [hidden]{display:none !important}
-    a{color:inherit}
-    button{font-family:inherit}
-    img,svg{max-width:100%}
-    :focus-visible{outline:3px solid var(--amber-400);outline-offset:2px}
+  html { scroll-behavior: smooth; }
 
-    .skip-link{position:absolute;left:-9999px;top:0;background:var(--navy-900);color:#fff;padding:10px 16px;border-radius:0 0 10px 0;z-index:200;font-weight:700;font-size:13px;text-decoration:none}
-    .skip-link:focus{left:0}
+  body {
+    margin: 0;
+    background-color: var(--paper);
+    background-image: radial-gradient(1100px 520px at 50% -180px, #FFFFFF 0%, rgba(255,255,255,0) 70%);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
 
-    /* =========================================================
-       헤더 · 탭 내비게이션
-       ========================================================= */
-    .site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
-    .header-inner{max-width:1180px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-    .brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--navy-900);min-width:0}
-    .brand-mark{width:38px;height:38px;border-radius:11px;background:var(--navy-900);display:grid;place-items:center;flex:none;box-shadow:0 4px 10px rgba(15,30,61,.22)}
-    .brand-mark svg{width:22px;height:22px;display:block}
-    .brand-text{display:flex;flex-direction:column;min-width:0}
-    .brand-name{font-weight:800;font-size:18px;letter-spacing:-.02em;line-height:1.2;white-space:nowrap}
-    .brand-sub{font-size:11.5px;font-weight:600;color:var(--muted);margin-top:2px;white-space:nowrap}
-    .tab-nav{display:flex;gap:4px;background:var(--navy-50);padding:4px;border-radius:12px;border:1px solid var(--line)}
-    .tab-btn{border:0;background:transparent;font:inherit;font-weight:700;font-size:14.5px;color:var(--muted);padding:8px 14px;border-radius:9px;cursor:pointer;white-space:nowrap;transition:background .15s, color .15s}
-    .tab-btn:hover{color:var(--navy-800)}
-    .tab-btn.is-active{background:var(--navy-900);color:#fff;box-shadow:0 3px 8px rgba(15,30,61,.18)}
+  a { color: var(--moss); }
+  a:focus-visible, button:focus-visible {
+    outline: 2px solid var(--moss);
+    outline-offset: 3px;
+    border-radius: 8px;
+  }
 
-    /* =========================================================
-       공통 레이아웃 · 카드 · 버튼
-       ========================================================= */
-    .container{max-width:1180px;margin:0 auto;padding:24px 20px 64px}
-    .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px}
-    .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid transparent;border-radius:12px;font:inherit;font-weight:700;font-size:15px;padding:11px 18px;cursor:pointer;transition:transform .08s, background .15s, box-shadow .15s;text-decoration:none;line-height:1.3}
-    .btn:active{transform:translateY(1px)}
-    .btn:disabled{opacity:.42;cursor:not-allowed}
-    .btn-primary{background:var(--navy-900);color:#fff;box-shadow:0 4px 12px rgba(15,30,61,.2)}
-    .btn-primary:hover:not(:disabled){background:var(--navy-800)}
-    .btn-amber{background:linear-gradient(180deg,#fbbf24,#f59e0b);color:#3b2500;box-shadow:0 4px 12px rgba(245,158,11,.28)}
-    .btn-amber:hover:not(:disabled){filter:brightness(1.03)}
-    .btn-outline{background:#fff;color:var(--navy-900);border-color:var(--line)}
-    .btn-outline:hover:not(:disabled){border-color:var(--navy-600);background:var(--navy-50)}
-    .btn-ghost{background:transparent;color:var(--navy-700)}
-    .btn-ghost:hover:not(:disabled){background:var(--navy-50)}
-    .btn-block{width:100%}
-    .btn-lg{padding:14px 22px;font-size:16px;border-radius:13px}
-    .link-btn{border:0;background:none;font:inherit;font-size:13px;font-weight:600;color:var(--muted);text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:4px}
-    .link-btn:hover{color:var(--navy-800)}
+  .wrap {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 22px;
+  }
 
-    .pill{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:800;padding:4px 11px;border-radius:999px;white-space:nowrap}
-    .pill-navy{background:var(--navy-900);color:#fff}
-    .pill-amber{background:var(--amber-100);color:var(--amber-600)}
-    .pill-soft{background:var(--navy-50);color:var(--navy-700);border:1px solid var(--line)}
+  .sr-only {
+    position: absolute;
+    width: 1px; height: 1px;
+    padding: 0; margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+  }
 
-    .subject-badge{display:inline-flex;align-items:center;font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px;letter-spacing:.01em;white-space:nowrap}
-    .subject-badge.subject-theory{background:#e7eefb;color:#1b3d7d}
-    .subject-badge.subject-machine{background:#e7f5f1;color:#0d5b50}
-    .subject-badge.subject-facility{background:#fff1d8;color:#8a4a00}
+  /* ── Hero ───────────────────────────────── */
+  .hero {
+    padding: 56px 0 12px;
+  }
 
-    /* =========================================================
-       히어로 (모의고사 탭 상단)
-       ========================================================= */
-    .hero{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--navy-950),var(--navy-800) 60%,var(--navy-700));color:#fff;border-radius:22px;padding:30px 32px;margin-bottom:22px;box-shadow:var(--shadow)}
-    .hero::after{content:"";position:absolute;right:-70px;top:-80px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle at 30% 30%, rgba(251,191,36,.30), rgba(251,191,36,0) 65%);pointer-events:none}
-    .hero-eyebrow{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;letter-spacing:.06em;color:var(--amber-400)}
-    .hero h1{font-size:clamp(24px,3.4vw,34px);line-height:1.3;margin:8px 0 10px;font-weight:800;letter-spacing:-.02em}
-    .hero p{color:#d7e1f2;max-width:740px;margin:0 0 16px;font-size:15px}
-    .hero-chips{display:flex;flex-wrap:wrap;gap:8px}
-    .hero-chip{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:5px 11px;border-radius:999px;font-size:12.5px;font-weight:600;color:#eaf0fa}
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 22px;
+    padding: 6px 14px;
+    border: 1px solid var(--line-cool);
+    border-radius: 999px;
+    background: var(--sage);
+    color: var(--moss);
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    line-height: 1.4;
+  }
+  .badge::before {
+    content: "";
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--moss);
+    flex: none;
+  }
 
-    /* =========================================================
-       함께 보면 좋은 페이지 (사이트 내부 링크)
-       ========================================================= */
-    .site-links{margin:22px 0 0;padding:20px 22px}
-    .site-links h2{margin:0 0 4px;font-size:17px;letter-spacing:-.01em;color:var(--navy-900)}
-    .site-links p{margin:0 0 12px;font-size:13px;color:var(--muted)}
-    .site-link-row{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-    .site-link{display:flex;flex-direction:column;gap:3px;background:var(--navy-50);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;transition:border-color .15s, background .15s}
-    .site-link:hover{border-color:var(--navy-600);background:#fff}
-    .site-link strong{font-size:13.8px;font-weight:800;color:var(--navy-900);line-height:1.4}
-    .site-link span{font-size:12px;color:var(--muted);font-weight:600;line-height:1.45}
-    .site-link.is-home{background:var(--navy-900);border-color:var(--navy-900)}
-    .site-link.is-home strong{color:#fff}
-    .site-link.is-home span{color:#cbd7ec}
-    .site-link.is-home:hover{background:var(--navy-800)}
-    .tab-panel.is-playing .hero{display:none}
+  .wordmark {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: clamp(52px, 12vw, 78px);
+    font-weight: 700;
+    line-height: 1.04;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+  .wordmark .dot { color: var(--moss); }
 
-    /* =========================================================
-       모의고사 시작 화면
-       ========================================================= */
-    .mode-grid{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:16px;margin-bottom:16px}
-    .mode-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px;display:flex;flex-direction:column;gap:10px}
-    .mode-card.mode-wide{grid-column:1 / -1;flex-direction:row;align-items:center;flex-wrap:wrap;gap:12px 20px;padding:18px 22px}
-    .mode-wide-main{flex:1;min-width:220px;display:flex;flex-direction:column;gap:4px}
-    .mode-wide-main h2{font-size:17px}
-    .mode-wide-main p{font-size:13.5px}
-    .mode-card.mode-wide .btn{margin-top:0;flex:none}
-    .mode-card.mode-featured{border:2px solid var(--navy-900);background:linear-gradient(180deg,#ffffff 0%,#f6f9ff 100%)}
-    .mode-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
-    .mode-badge{display:inline-block;background:var(--navy-900);color:#fff;font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px}
-    .mode-badge.badge-soft{background:var(--navy-100);color:var(--navy-800)}
-    .mode-badge.badge-amber{background:var(--amber-100);color:var(--amber-600)}
-    .mode-time{font-size:12.5px;font-weight:700;color:var(--muted);white-space:nowrap}
-    .mode-card h2{font-size:19px;margin:0;letter-spacing:-.01em}
-    .mode-card p{margin:0;color:var(--muted);font-size:14px}
-    .mode-list{list-style:none;padding:0;margin:2px 0 6px;display:grid;gap:5px}
-    .mode-list li{font-size:13.5px;color:#33415c;padding-left:20px;position:relative}
-    .mode-list li::before{content:"";position:absolute;left:2px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--amber-400);box-shadow:0 0 0 3px var(--amber-100)}
-    .mode-card .btn{margin-top:auto}
-    .subject-btns{display:grid;gap:8px;margin-top:4px}
-    .subject-btn{display:flex;align-items:center;gap:10px;border:1px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;font:inherit;font-weight:700;font-size:14px;color:var(--text);cursor:pointer;transition:border-color .15s, background .15s;text-align:left;width:100%}
-    .subject-btn:hover{border-color:var(--navy-600);background:var(--navy-50)}
-    .subject-btn.subject-theory{border-left:4px solid #3d68b3}
-    .subject-btn.subject-machine{border-left:4px solid #2c8b7c}
-    .subject-btn.subject-facility{border-left:4px solid #e09a1f}
-    .subject-btn-sub{font-size:12px;font-weight:600;color:var(--muted);margin-left:auto;white-space:nowrap}
-    .subject-btn .arrow{margin-left:4px;color:var(--muted);font-weight:800}
-    .wrong-chips{display:flex;flex-wrap:wrap;gap:6px}
-    .chip{font-size:12.5px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--amber-50);border:1px solid #f7dfa8;color:#7a4a00}
-    .empty-note{font-size:13px;color:var(--muted);background:var(--navy-50);border:1px dashed var(--line);border-radius:10px;padding:10px 12px;margin:0}
+  .hero-sub {
+    max-width: 540px;
+    margin: 18px 0 0;
+    font-size: 17px;
+    line-height: 1.8;
+    color: var(--ink-soft);
+  }
 
-    .grade-mode{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 20px;margin-bottom:16px;flex-wrap:wrap}
-    .grade-mode-text{display:flex;flex-direction:column;gap:2px}
-    .grade-mode-text strong{font-size:15px}
-    .grade-mode-text span{font-size:13px;color:var(--muted)}
-    .segmented{display:inline-flex;background:var(--navy-50);border:1px solid var(--line);border-radius:12px;padding:4px;gap:4px}
-    .seg-option{position:relative;display:inline-flex;align-items:center;cursor:pointer}
-    .seg-option input{position:absolute;opacity:0;pointer-events:none}
-    .seg-option span{padding:8px 16px;border-radius:9px;font-size:14px;font-weight:700;color:var(--muted);transition:background .15s, color .15s;white-space:nowrap}
-    .seg-option.is-checked span{background:var(--navy-900);color:#fff;box-shadow:0 2px 6px rgba(15,30,61,.2)}
-    .seg-option input:focus-visible + span{outline:3px solid var(--amber-400);outline-offset:2px}
+  .cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-top: 30px;
+  }
 
-    .bank-preview{padding:0;margin-bottom:12px;overflow:hidden}
-    .bank-preview summary{cursor:pointer;padding:16px 20px;font-weight:700;font-size:15px;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:10px}
-    .bank-preview summary::-webkit-details-marker{display:none}
-    .bank-preview summary::after{content:"+";font-size:20px;color:var(--muted);font-weight:600;line-height:1}
-    .bank-preview[open] summary::after{content:"−"}
-    .bank-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:0 20px 20px}
-    .bank-cols h3{margin:0 0 8px;font-size:14px}
-    .bank-cols ol{margin:0;padding-left:20px;display:grid;gap:5px;font-size:13.5px;color:#33415c}
-    .start-footnote{font-size:12.5px;color:var(--muted);text-align:center;margin:4px 0 0;line-height:1.6}
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 26px;
+    border-radius: 999px;
+    background: var(--moss);
+    color: #FFFFFF;
+    font-size: 15.5px;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: -0.01em;
+    box-shadow: 0 10px 24px -14px rgba(24, 61, 51, 0.55);
+    transition: background-color 0.18s ease, transform 0.18s ease;
+  }
+  .btn-primary:hover { background: var(--moss-dark); transform: translateY(-1px); }
+  .btn-primary svg { width: 15px; height: 15px; flex: none; }
 
-    /* =========================================================
-       모의고사 풀이 화면
-       ========================================================= */
-    #quiz-root{scroll-margin-top:84px}
-    .quiz-layout{display:grid;grid-template-columns:minmax(0,1fr) 296px;gap:22px;align-items:start}
-    .quiz-main{min-width:0}
-    .quiz-topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;margin-bottom:14px;border-radius:14px;flex-wrap:wrap}
-    .quiz-topbar-left{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-    .timer{display:inline-flex;align-items:center;gap:7px;font-variant-numeric:tabular-nums;font-weight:800;font-size:19px;color:var(--navy-900);background:var(--navy-50);border:1px solid var(--line);padding:6px 14px;border-radius:999px;line-height:1.2}
-    .timer svg{width:17px;height:17px;flex:none}
-    .timer.is-low{background:var(--bad-bg);border-color:var(--bad-line);color:var(--bad);animation:pulse 1s infinite}
-    @keyframes pulse{50%{opacity:.62}}
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 13px 20px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--paper-soft);
+    color: var(--ink);
+    font-size: 14.5px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: border-color 0.18s ease, background-color 0.18s ease;
+  }
+  .btn-secondary:hover { border-color: var(--moss); background: var(--sage); }
+  .btn-secondary svg { width: 14px; height: 14px; flex: none; transition: transform 0.18s ease; }
+  .btn-secondary:hover svg { transform: translateY(2px); }
 
-    .omr-strip{display:none;gap:6px;overflow-x:auto;padding:2px 2px 10px;margin-bottom:8px;scrollbar-width:thin}
-    .omr-strip .omr-bubble{flex:none;width:34px;height:34px;font-size:13px;aspect-ratio:auto}
+  .hero-meta {
+    margin: 18px 0 0;
+    font-size: 13px;
+    color: var(--muted);
+    letter-spacing: 0.01em;
+  }
 
-    .quiz-card{padding:26px 28px}
-    .q-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
-    .q-count{font-size:13px;font-weight:700;color:var(--muted)}
-    .q-count strong{color:var(--navy-900);font-size:15px}
-    .q-type{margin-left:auto;font-size:12px;color:var(--muted);font-weight:600}
-    .q-text{font-size:19px;line-height:1.58;margin:0 0 16px;font-weight:700;letter-spacing:-.01em}
-    .q-figure{margin:0 0 18px;background:var(--navy-50);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;justify-content:center}
-    .circuit-svg{width:100%;max-width:470px;height:auto}
-    .svg-label{font:700 15px var(--font);fill:#172033}
-    .svg-plus,.svg-minus{font-size:14px;fill:#1f3b6e}
+  /* ── Quote ribbon ───────────────────────── */
+  .quote-card {
+    position: relative;
+    margin: 44px 0 0;
+    padding: 26px 26px 24px 30px;
+    border-left: 3px solid var(--moss);
+    border-radius: 0 18px 18px 0;
+    background: var(--sage);
+  }
+  .quote-card .mark {
+    display: block;
+    margin-bottom: 2px;
+    font-family: var(--serif);
+    font-size: 40px;
+    line-height: 1;
+    color: var(--moss);
+    opacity: 0.55;
+  }
+  .quote-card blockquote {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: clamp(19px, 3.4vw, 23px);
+    font-weight: 700;
+    line-height: 1.65;
+    color: var(--ink);
+  }
+  .quote-card figcaption {
+    margin-top: 12px;
+    font-size: 13px;
+    color: var(--muted);
+  }
 
-    .options{display:grid;gap:9px}
-    .option{display:flex;align-items:flex-start;gap:10px;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:13px;padding:13px 15px;font:inherit;font-size:15.5px;font-weight:600;color:var(--text);cursor:pointer;transition:border-color .12s, background .12s, box-shadow .12s;line-height:1.5}
-    .option:hover:not(:disabled){border-color:var(--navy-600);background:var(--navy-50)}
-    .option:disabled{cursor:default}
-    .option .opt-num{flex:none;font-size:17px;line-height:1.4;color:var(--navy-600);font-weight:700}
-    .option .opt-text{flex:1;min-width:0}
-    .option.is-selected{border-color:var(--navy-900);background:var(--navy-50);box-shadow:inset 0 0 0 1px var(--navy-900)}
-    .option.is-selected .opt-num{color:var(--navy-900)}
-    .option.is-correct{border-color:var(--ok);background:var(--ok-bg)}
-    .option.is-correct .opt-num{color:var(--ok)}
-    .option.is-wrong{border-color:var(--bad);background:var(--bad-bg)}
-    .option.is-wrong .opt-num{color:var(--bad)}
-    .opt-tag{flex:none;font-size:11.5px;font-weight:800;padding:2px 8px;border-radius:999px;white-space:nowrap;margin-top:2px}
-    .opt-tag-correct{background:var(--ok);color:#fff}
-    .opt-tag-wrong{background:var(--bad);color:#fff}
+  /* ── Sections ───────────────────────────── */
+  section { scroll-margin-top: 24px; }
 
-    .q-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
-    .q-nav-center{font-size:12.5px;font-weight:600;color:var(--muted);text-align:center}
+  .section-head { margin: 64px 0 22px; }
+  .eyebrow {
+    margin: 0 0 8px;
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    color: var(--moss);
+  }
+  .section-title {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: clamp(26px, 4.6vw, 32px);
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+  }
+  .section-lead {
+    margin: 10px 0 0;
+    font-size: 15.5px;
+    color: var(--ink-soft);
+  }
 
-    .solution{margin-top:20px;border-top:1px dashed var(--line);padding-top:18px;display:grid;gap:14px}
-    .verdict{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:15px;padding:8px 14px;border-radius:11px;justify-self:start;line-height:1.4}
-    .verdict.ok{background:var(--ok-bg);color:var(--ok);border:1px solid var(--ok-line)}
-    .verdict.bad{background:var(--bad-bg);color:var(--bad);border:1px solid var(--bad-line)}
-    .explain-block h3,.formula-box h3{margin:0 0 8px;font-size:13.5px;letter-spacing:.02em;color:var(--navy-800);display:flex;align-items:center;gap:6px}
-    .explain-block .step{font-size:14.5px;color:#2a3550;margin:0 0 7px;line-height:1.72}
-    .explain-block .step:last-child{margin-bottom:0}
-    .formula-box{background:var(--amber-50);border:1px solid #f6dfa9;border-left:4px solid var(--amber-500);border-radius:12px;padding:14px 16px}
-    .formula-box h3{color:var(--amber-600)}
-    .formula-box ul{margin:0;padding:0;list-style:none;display:grid;gap:6px}
-    .formula-box li{font-size:14px;font-weight:700;color:#4a3305;background:#fff;border:1px solid #f3ddb0;border-radius:8px;padding:7px 11px;line-height:1.5;overflow-x:auto}
-    .tip{margin:0;font-size:13.5px;color:#33415c;background:var(--navy-50);border-radius:10px;padding:10px 14px;line-height:1.65}
-    .tip strong{color:var(--navy-800);margin-right:5px}
+  /* ── Features ───────────────────────────── */
+  .features {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
 
-    /* OMR 사이드바 (데스크톱) */
-    .omr-side{position:sticky;top:86px;padding:16px 14px 14px;max-height:calc(100vh - 100px);overflow-y:auto;overscroll-behavior:contain}
-    .omr-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
-    .omr-head h2{font-size:15px;margin:0;letter-spacing:-.01em}
-    .omr-count{font-size:12.5px;font-weight:800;color:var(--navy-700);background:var(--navy-50);border-radius:999px;padding:2px 9px}
-    .omr-progress{height:7px;background:var(--line);border-radius:99px;overflow:hidden;margin-bottom:14px}
-    .omr-progress span{display:block;height:100%;background:linear-gradient(90deg,var(--navy-700),var(--amber-500));border-radius:99px;transition:width .25s}
-    .omr-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;margin-bottom:12px}
-    .omr-bubble{width:100%;aspect-ratio:1/1;min-width:0;border-radius:50%;border:1.5px solid var(--line);background:#fff;font:inherit;font-weight:700;font-size:12.5px;color:var(--muted);cursor:pointer;display:grid;place-items:center;transition:background .12s, border-color .12s;padding:0;line-height:1}
-    .omr-subjects{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 10px}
-    .omr-subj{font-size:11px;font-weight:700;padding:2px 7px;border-radius:999px;background:var(--navy-50);border:1px solid var(--line);color:var(--navy-700);white-space:nowrap}
-    .omr-bubble:hover{border-color:var(--navy-600);color:var(--navy-800)}
-    .omr-bubble.is-answered{background:var(--navy-100);border-color:var(--navy-600);color:var(--navy-800)}
-    .omr-bubble.is-current{outline:3px solid var(--amber-500);outline-offset:2px;color:var(--navy-900);border-color:var(--navy-900)}
-    .omr-bubble.is-correct{background:var(--ok);border-color:var(--ok);color:#fff}
-    .omr-bubble.is-wrong{background:var(--bad);border-color:var(--bad);color:#fff}
-    .omr-legend{display:flex;flex-wrap:wrap;gap:8px 12px;margin-bottom:14px;font-size:11.5px;color:var(--muted);font-weight:600}
-    .omr-legend span{display:inline-flex;align-items:center;gap:5px}
-    .dot{width:10px;height:10px;border-radius:50%;display:inline-block;border:1.5px solid var(--line);background:#fff}
-    .dot-current{outline:2px solid var(--amber-500);outline-offset:1px}
-    .dot-answered{background:var(--navy-100);border-color:var(--navy-600)}
-    .dot-correct{background:var(--ok);border-color:var(--ok)}
-    .dot-wrong{background:var(--bad);border-color:var(--bad)}
-    .omr-side .btn{margin-bottom:8px}
-    .omr-side .link-btn{display:block;margin:0 auto}
+  .feature {
+    position: relative;
+    padding: 24px 24px 26px;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    background: var(--sage);
+    transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
+  }
+  .feature:hover {
+    border-color: #C4D8CE;
+    box-shadow: 0 18px 36px -26px rgba(24, 61, 51, 0.35);
+    transform: translateY(-2px);
+  }
 
-    /* =========================================================
-       채점 결과 · 문항별 해설
-       ========================================================= */
-    .result-card{padding:26px 28px;margin-bottom:18px}
-    .result-top{display:flex;gap:26px;align-items:center;flex-wrap:wrap}
-    .score-ring{--pct:0;width:138px;height:138px;border-radius:50%;background:conic-gradient(var(--amber-500) calc(var(--pct) * 1%), var(--navy-100) 0);display:grid;place-items:center;flex:none;box-shadow:inset 0 0 0 1px rgba(15,30,61,.05)}
-    .score-inner{width:106px;height:106px;border-radius:50%;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(15,30,61,.08)}
-    .score-inner strong{font-size:36px;line-height:1;font-weight:800;color:var(--navy-900);letter-spacing:-.03em}
-    .score-inner span{font-size:11.5px;font-weight:700;color:var(--muted);margin-top:4px}
-    .result-summary{flex:1;min-width:240px}
-    .result-summary h2{margin:8px 0 4px;font-size:23px;letter-spacing:-.02em}
-    .result-summary>p{margin:0;color:var(--muted);font-size:14.5px}
-    .stat-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
-    .stat{background:var(--navy-50);border:1px solid var(--line);border-radius:11px;padding:8px 14px;min-width:84px;display:flex;flex-direction:column;gap:1px}
-    .stat strong{font-size:18px;color:var(--navy-900);line-height:1.2;font-variant-numeric:tabular-nums}
-    .stat span{font-size:11.5px;color:var(--muted);font-weight:600}
-    .notice{margin:12px 0 0;font-size:13px;font-weight:600;padding:8px 12px;border-radius:9px}
-    .notice-amber{background:var(--amber-50);border:1px solid #f6dfa9;color:#7a4a00}
+  .feature-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+  }
+  .feature-icon {
+    display: grid;
+    place-items: center;
+    width: 44px; height: 44px;
+    border-radius: 13px;
+    background: var(--sage-deep);
+    color: var(--moss);
+  }
+  .feature-icon svg { width: 22px; height: 22px; }
+  .feature-num {
+    font-family: var(--serif);
+    font-size: 14px;
+    font-style: italic;
+    color: #93A79C;
+    letter-spacing: 0.04em;
+  }
 
-    .subject-bars{display:grid;gap:10px;margin:20px 0 4px;padding-top:18px;border-top:1px solid var(--line)}
-    .bar-row{display:grid;grid-template-columns:130px 1fr 116px;align-items:center;gap:10px;font-size:13px}
-    .bar-label{font-weight:700;color:#33415c;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-    .bar-track{height:10px;background:var(--navy-100);border-radius:99px;overflow:hidden}
-    .bar-fill{height:100%;border-radius:99px;background:linear-gradient(90deg,var(--navy-700),var(--navy-600));transition:width .5s}
-    .bar-fill.is-pass{background:linear-gradient(90deg,#e09a1f,var(--amber-500))}
-    .bar-fill.is-fail{background:linear-gradient(90deg,#d84343,#e57373)}
-    .bar-val{font-weight:700;color:var(--navy-800);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-    .result-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
-    .result-note{font-size:12px;color:var(--muted);margin:14px 0 0;line-height:1.6}
+  .feature h3 {
+    margin: 0 0 8px;
+    font-family: var(--serif);
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: var(--ink);
+  }
+  .feature p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.78;
+    color: #4E5D56;
+  }
 
-    .review{padding:0;margin-bottom:18px;overflow:hidden}
-    .review-head{padding:22px 26px 14px;border-bottom:1px solid var(--line)}
-    .review-head h2{margin:0 0 4px;font-size:19px;letter-spacing:-.01em}
-    .review-head p{margin:0;font-size:13px;color:var(--muted)}
-    .review-item{border-bottom:1px solid var(--line)}
-    .review-item:last-child{border-bottom:0}
-    .review-summary{display:flex;align-items:center;gap:9px;padding:14px 24px;cursor:pointer;list-style:none;flex-wrap:wrap;font-size:14px}
-    .review-summary::-webkit-details-marker{display:none}
-    .review-summary::after{content:"▾";margin-left:10px;color:var(--muted);font-size:14px;transition:transform .15s}
-    .review-item[open] .review-summary::after{transform:rotate(180deg)}
-    .review-summary:hover{background:var(--navy-50)}
-    .review-no{font-weight:800;color:var(--navy-900);font-size:13.5px}
-    .review-title{font-weight:700;color:#22304b}
-    .review-verdict{font-size:12px;font-weight:800;padding:2px 9px;border-radius:999px;white-space:nowrap}
-    .review-verdict.ok{background:var(--ok-bg);color:var(--ok)}
-    .review-verdict.bad{background:var(--bad-bg);color:var(--bad)}
-    .review-ans{font-size:12px;color:var(--muted);font-weight:600;margin-left:auto;white-space:nowrap}
-    .review-body{padding:4px 26px 24px;background:linear-gradient(180deg,#fbfcfe,#fff)}
-    .review-question{font-size:16px;font-weight:700;line-height:1.6;margin:10px 0 12px}
-    .review-options{list-style:none;margin:0 0 4px;padding:0;display:grid;gap:7px}
-    .review-options li{display:flex;align-items:flex-start;gap:9px;padding:10px 13px;border:1.5px solid var(--line);border-radius:11px;font-size:14.5px;font-weight:600;background:#fff;line-height:1.55}
-    .review-options li .opt-num{flex:none;font-weight:700;color:var(--navy-600)}
-    .review-options li .opt-text{flex:1;min-width:0}
-    .review-options li.is-correct{border-color:var(--ok);background:var(--ok-bg)}
-    .review-options li.is-correct .opt-num{color:var(--ok)}
-    .review-options li.is-wrong{border-color:var(--bad);background:var(--bad-bg)}
-    .review-options li.is-wrong .opt-num{color:var(--bad)}
-    .review-options li .opt-tag{margin-left:auto}
-    .review-item .solution{margin-top:16px}
+  /* ── Trust strip ────────────────────────── */
+  .trust {
+    margin-top: 56px;
+    padding: 26px 24px;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    background: var(--paper-soft);
+  }
+  .trust-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 16px;
+    padding: 0;
+    list-style: none;
+  }
+  .trust-pills li {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 13px;
+    border: 1px solid var(--line-cool);
+    border-radius: 999px;
+    background: var(--white);
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #2F4A40;
+    line-height: 1.4;
+  }
+  .trust-pills svg { width: 13px; height: 13px; flex: none; color: var(--moss); }
+  .trust-notes {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 14px;
+    color: var(--ink-soft);
+  }
+  .trust-notes li {
+    position: relative;
+    padding-left: 16px;
+    margin: 4px 0;
+  }
+  .trust-notes li::before {
+    content: "";
+    position: absolute;
+    left: 2px; top: 0.72em;
+    width: 5px; height: 5px;
+    border-radius: 50%;
+    background: var(--moss);
+    opacity: 0.65;
+  }
+  .trust-note-sub {
+    display: block;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
 
-    /* =========================================================
-       광고 자리 · 쿠팡 파트너스 추천 영역
-       ========================================================= */
-    .ad-slot{margin:18px 0;border:1.5px dashed #c6d0e0;border-radius:14px;background:repeating-linear-gradient(45deg,#f8fafd,#f8fafd 10px,#f3f6fb 10px,#f3f6fb 20px);padding:12px 14px;text-align:center}
-    .ad-label{font-size:10.5px;font-weight:800;letter-spacing:.12em;color:#8a97ad;margin-bottom:6px}
-    .ad-placeholder{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:14px 10px;min-height:78px}
-    .ad-placeholder strong{font-size:13.5px;color:var(--navy-700)}
-    .ad-placeholder span{font-size:12px;color:var(--muted)}
-    .ads-off .ad-slot{display:none}
+  /* ── Other web tool ─────────────────────── */
+  .tool-section { margin-top: 64px; }
 
-    .coupang-box{margin:18px 0 22px;border:1px solid #f0dcae;border-radius:18px;background:linear-gradient(180deg,#fffaf0,#fff 60%);padding:22px 24px;box-shadow:var(--shadow)}
-    .cp-head{margin-bottom:14px}
-    .cp-kicker{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.06em;color:#8a4a00;background:var(--amber-100);padding:3px 9px;border-radius:999px;margin-bottom:8px}
-    .cp-head h2{margin:0 0 4px;font-size:19px}
-    .cp-head p{margin:0;font-size:13.5px;color:var(--muted)}
-    .coupang-banner-wrap{text-align:center;overflow-x:auto}
-    .coupang-banner-wrap a{display:inline-block;max-width:100%}
-    .coupang-banner-wrap img{max-width:100%;height:auto;display:block;margin:0 auto;border-radius:6px}
-    .cp-items{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:12px;margin-top:16px}
-    .cp-item{flex:0 1 144px;max-width:100%;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:10px;background:#fff;border:1px solid #f0dcae;border-radius:14px;padding:12px 8px;box-shadow:0 1px 3px rgba(15,30,61,.05)}
-    .cp-item-title{margin:0;font-size:13.5px;font-weight:800;color:var(--navy-900);text-align:center;line-height:1.4}
-    .cp-item-frame{display:flex;justify-content:center;width:100%;overflow:hidden}
-    .cp-item-frame iframe{display:block;border:0;max-width:100%}
-    .cp-item-link{display:inline-block;width:100%;max-width:120px;text-align:center;font-size:12.5px;font-weight:800;color:#fff;background:var(--navy-900);border-radius:999px;padding:8px 10px;text-decoration:none;line-height:1.3}
-    .cp-item-link:hover{background:var(--navy-700)}
-    .cp-disclosure{margin:10px 0 0;font-size:12.5px;font-weight:600;color:#4a3a1c;background:var(--amber-50);border:1px solid #f3dfb2;border-radius:9px;padding:9px 12px;text-align:center}
+  .tool-card {
+    position: relative;
+    overflow: hidden;
+    padding: 28px 26px 30px;
+    border-radius: 22px;
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-soft) 100%);
+    color: #E8EFF5;
+    box-shadow: 0 24px 46px -30px rgba(18, 35, 56, 0.65);
+  }
+  .tool-card::after {
+    content: "";
+    position: absolute;
+    right: -70px; top: -70px;
+    width: 190px; height: 190px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(242, 184, 75, 0.30) 0%, rgba(242, 184, 75, 0) 68%);
+    pointer-events: none;
+  }
 
-    /* =========================================================
-       핵심 공식 정리 탭
-       ========================================================= */
-    .page-head{margin-bottom:22px}
-    .eyebrow{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.12em;color:var(--amber-600);margin-bottom:6px}
-    .page-head h1,.page-head h2.page-title{margin:0 0 8px;font-size:clamp(24px,3vw,30px);letter-spacing:-.02em;color:var(--navy-900);line-height:1.3}
-    .page-head p{margin:0 0 14px;color:var(--muted);max-width:840px;font-size:14.5px}
-    .jump-chips{display:flex;flex-wrap:wrap;gap:8px}
-    .jump-chips a{font-size:13px;font-weight:700;text-decoration:none;color:var(--navy-800);background:#fff;border:1px solid var(--line);padding:6px 13px;border-radius:999px}
-    .jump-chips a:hover{border-color:var(--navy-600);background:var(--navy-50)}
-    .study-section{margin-bottom:30px;scroll-margin-top:90px}
-    .section-head{display:flex;align-items:center;gap:10px;margin-bottom:14px;flex-wrap:wrap}
-    .section-num{font-size:12px;font-weight:800;color:#fff;background:var(--navy-900);width:30px;height:30px;border-radius:9px;display:grid;place-items:center;flex:none}
-    .section-head h2{margin:0;font-size:21px;letter-spacing:-.02em;color:var(--navy-900)}
-    .section-head .section-sub{font-size:13px;color:var(--muted);margin-left:4px}
-    .formula-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-    .f-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:0 1px 2px rgba(15,30,61,.03)}
-    .f-card h3{margin:0 0 9px;font-size:15px;color:var(--navy-900);display:flex;align-items:center;gap:7px}
-    .f-card h3::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--amber-500);flex:none;transform:rotate(45deg)}
-    .f-eq{background:var(--navy-50);border:1px solid #d8e2f2;border-radius:10px;padding:10px 13px;font-size:14.5px;font-weight:700;color:var(--navy-900);line-height:1.85;overflow-x:auto}
-    .f-eq .eq-line{display:block;white-space:nowrap}
-    .f-eq .eq-line + .eq-line{margin-top:2px}
-    .f-note{margin:9px 0 0;font-size:12.8px;color:var(--muted);line-height:1.68}
-    .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:0 1px 2px rgba(15,30,61,.03);margin-bottom:8px}
-    .data-table{width:100%;border-collapse:collapse;font-size:13.8px;min-width:540px}
-    .data-table th,.data-table td{padding:11px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-    .data-table thead th{background:var(--navy-900);color:#fff;font-size:12.5px;letter-spacing:.02em;font-weight:700;border-bottom:0;white-space:nowrap}
-    .data-table tbody th{background:var(--navy-50);font-weight:700;color:var(--navy-900);white-space:nowrap}
-    .data-table tbody tr:last-child th,.data-table tbody tr:last-child td{border-bottom:0}
-    .data-table td strong{color:var(--navy-900)}
-    .table-caption{font-size:12px;color:var(--muted);margin:0 0 16px;line-height:1.65}
-    .callout{display:flex;gap:10px;background:var(--amber-50);border:1px solid #f3dfb2;border-left:4px solid var(--amber-500);border-radius:12px;padding:12px 15px;font-size:13.5px;color:#4a3a1c;line-height:1.65;margin:0 0 14px}
-    .callout strong{white-space:nowrap}
-    .callout.navy{background:var(--navy-50);border-color:#d6e1f2;border-left-color:var(--navy-700);color:#22355a}
-    .rule-list{margin:0 0 14px;padding:0;list-style:none;display:grid;gap:8px}
-    .rule-list li{position:relative;background:#fff;border:1px solid var(--line);border-radius:11px;padding:11px 14px 11px 38px;font-size:13.8px;line-height:1.65}
-    .rule-list li::before{content:"✓";position:absolute;left:14px;top:11px;font-weight:800;color:var(--amber-600)}
-    .rule-list li strong{color:var(--navy-900)}
-    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
-    .mini-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
-    .mini-card h3{margin:0 0 8px;font-size:15px;color:var(--navy-900)}
-    .mini-card p,.mini-card li{font-size:13.5px;color:#33415c;line-height:1.65}
-    .mini-card p{margin:0}
-    .mini-card ul{margin:0;padding-left:18px;display:grid;gap:4px}
-    .study-updated{font-size:12px;color:var(--muted);text-align:right;margin:0 0 10px;line-height:1.6}
+  .tool-label {
+    display: inline-block;
+    margin-bottom: 12px;
+    padding: 4px 12px;
+    border: 1px solid rgba(242, 184, 75, 0.45);
+    border-radius: 999px;
+    background: rgba(242, 184, 75, 0.14);
+    color: #F5C46A;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    line-height: 1.5;
+  }
 
-    /* =========================================================
-       사이트 안내 · 개인정보처리방침 탭
-       ========================================================= */
-    .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:16px;margin-bottom:18px}
-    .policy-card{padding:24px 26px;margin-bottom:16px}
-    .policy-card h2{margin:0 0 12px;font-size:20px;letter-spacing:-.02em;color:var(--navy-900)}
-    .policy-card h3{margin:18px 0 6px;font-size:15px;color:var(--navy-800)}
-    .policy-card p,.policy-card li{font-size:14px;color:#33415c;line-height:1.78;margin:0}
-    .policy-card p + p{margin-top:8px}
-    .policy-card ul,.policy-card ol{margin:6px 0 0;padding-left:20px;display:grid;gap:4px}
-    .policy-card a{color:var(--navy-700)}
-    .policy-date{display:inline-block;font-size:12.5px;font-weight:700;color:var(--navy-700);background:var(--navy-50);border:1px solid var(--line);padding:4px 11px;border-radius:999px;margin-bottom:10px}
-    .meta-list{display:grid;gap:8px;margin:0;padding:0;list-style:none}
-    .meta-list li{display:flex;gap:10px;font-size:13.5px;padding:9px 12px;background:var(--navy-50);border-radius:10px;margin:0;line-height:1.6}
-    .meta-list li strong{flex:none;width:82px;color:var(--navy-800)}
-    .contact-box{background:linear-gradient(135deg,var(--navy-900),var(--navy-700));color:#fff;border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:6px;justify-content:center}
-    .contact-box h2{margin:0;font-size:18px;color:#fff}
-    .contact-box p{margin:0;font-size:13.5px;color:#d7e1f2;line-height:1.6}
-    .contact-box code{display:inline-block;margin-top:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:9px;padding:8px 12px;color:#ffd88a;font-family:var(--mono);font-size:13.5px;word-break:break-all}
-    .contact-box code a{color:inherit;text-decoration:none}
-    .contact-box code a:hover{text-decoration:underline}
-    .faq-item{padding:12px 0;border-bottom:1px solid var(--line)}
-    .faq-item:last-child{border-bottom:0}
-    .faq-item h3{margin:0 0 4px}
+  .tool-card h2 {
+    margin: 0 0 8px;
+    font-family: var(--serif);
+    font-size: clamp(22px, 4vw, 26px);
+    font-weight: 700;
+    line-height: 1.35;
+    color: #FFFFFF;
+  }
+  .tool-card p {
+    margin: 0 0 20px;
+    font-size: 14.5px;
+    color: #BDCEDD;
+  }
+  .tool-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 22px;
+    border-radius: 999px;
+    background: var(--amber);
+    color: #1B2E44;
+    font-size: 14.5px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.18s ease, transform 0.18s ease;
+  }
+  .tool-btn:hover { background: #F8C86C; transform: translateY(-1px); }
+  .tool-btn .arrow { transition: transform 0.18s ease; }
+  .tool-btn:hover .arrow { transform: translateX(3px); }
+  .tool-sub {
+    margin: 14px 0 0;
+    font-size: 13.5px;
+  }
+  .tool-sub a {
+    color: #BDCEDD;
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: rgba(189, 206, 221, 0.45);
+    text-underline-offset: 3px;
+    transition: color 0.18s ease;
+  }
+  .tool-sub a:hover { color: #F5C46A; }
 
-    /* =========================================================
-       토스트 · 푸터
-       ========================================================= */
-    .toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:var(--navy-900);color:#fff;font-size:13.5px;font-weight:600;padding:11px 18px;border-radius:999px;box-shadow:0 10px 30px rgba(15,30,61,.3);opacity:0;pointer-events:none;transition:opacity .25s, transform .25s;z-index:100;max-width:calc(100vw - 32px);text-align:center;line-height:1.5}
-    .toast.show{opacity:1;transform:translate(-50%,0)}
+  /* ── Footer ─────────────────────────────── */
+  .footer {
+    margin-top: 64px;
+    padding: 26px 0 44px;
+    border-top: 1px solid var(--line);
+    font-size: 13.5px;
+    color: var(--muted);
+  }
+  .footer-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 14px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .footer-links a {
+    color: var(--moss);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: rgba(46, 108, 86, 0.35);
+    text-underline-offset: 3px;
+  }
+  .footer-links a:hover { text-decoration-color: var(--moss); }
+  .footer-copy { margin: 4px 0 0; font-size: 12.5px; color: var(--muted); }
 
-    .site-footer{border-top:1px solid var(--line);background:#fff;padding:24px 20px 30px;color:var(--muted);font-size:12.5px}
-    .footer-inner{max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:8px;align-items:center;text-align:center}
-    .footer-inner p{margin:0;line-height:1.6}
-    .footer-links{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
-    .footer-links a{color:var(--navy-700);text-decoration:none;font-weight:700}
-    .footer-links a:hover{text-decoration:underline}
-    .footer-inner a{color:var(--navy-700)}
+  /* ── Responsive ─────────────────────────── */
+  @media (min-width: 640px) {
+    .wrap { padding: 0 28px; }
+    .hero { padding: 84px 0 16px; }
+    .quote-card { margin-top: 52px; padding: 32px 34px 30px 38px; }
+    .features { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .feature { padding: 26px 26px 28px; }
+    .trust { padding: 28px 28px; }
+    .tool-card { padding: 34px 34px 36px; }
+    .footer-inner { flex-direction: row; flex-wrap: wrap; justify-content: space-between; align-items: center; }
+    .footer-copy { margin: 0; }
+  }
 
-    /* =========================================================
-       반응형
-       ========================================================= */
-    @media (max-width:980px){
-      .quiz-layout{grid-template-columns:1fr}
-      .omr-side{display:none}
-      .omr-strip{display:flex}
-      .site-link-row{grid-template-columns:repeat(2,1fr)}
-      .mode-grid{grid-template-columns:1fr}
-      .formula-grid{grid-template-columns:1fr}
-      .about-grid{grid-template-columns:1fr}
-      .two-col{grid-template-columns:1fr}
-      .bank-cols{grid-template-columns:1fr}
-      .bar-row{grid-template-columns:104px 1fr 110px}
-    }
-    @media (max-width:860px){
-      .header-inner{flex-wrap:wrap;gap:8px;padding:8px 14px 10px}
-      .brand-sub{display:none}
-      .tab-nav{width:100%;overflow-x:auto;justify-content:space-between}
-      .tab-btn{flex:1;padding:8px 8px;font-size:13.5px;text-align:center}
-    }
-    @media (max-width:600px){
-      .container{padding:16px 12px 48px}
-      .hero{padding:22px 18px;border-radius:18px}
-      .card{padding:18px 16px}
-      .quiz-card{padding:20px 16px}
-      .q-text{font-size:17px}
-      .option{font-size:15px;padding:12px 13px}
-      .q-type{display:none}
-      .q-nav{gap:8px}
-      .q-nav .btn{padding:10px 12px;font-size:14px}
-      .q-nav-center{display:none}
-      .result-card{padding:20px 16px}
-      .result-top{gap:16px;justify-content:center}
-      .result-summary{text-align:center;display:flex;flex-direction:column;align-items:center;min-width:0}
-      .result-actions .btn{flex:1 1 100%}
-      .review-summary{padding:13px 16px}
-      .review-body{padding:4px 16px 20px}
-      .review-ans{margin-left:0;width:100%}
-      .stat{flex:1;min-width:72px}
-      .bar-row{grid-template-columns:1fr auto;gap:3px 8px}
-      .bar-track{grid-column:1 / -1;grid-row:2}
-      .bar-val{grid-column:2;grid-row:1}
-      .policy-card{padding:20px 16px}
-      .coupang-box{padding:18px 16px}
-      .site-links{padding:18px 14px}
-      .site-link-row{grid-template-columns:1fr}
-      .mode-card.mode-wide{padding:16px 16px}
-      .mode-card.mode-wide .btn{width:100%}
-      .meta-list li{flex-direction:column;gap:2px}
-      .meta-list li strong{width:auto}
-    }
-    @media (prefers-reduced-motion:reduce){
-      html{scroll-behavior:auto}
-      *,*::before,*::after{animation-duration:.01ms !important;transition-duration:.01ms !important}
-    }
-  </style>
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; }
+    .feature:hover, .btn-primary:hover, .tool-btn:hover { transform: none; }
+  }
+</style>
 </head>
 <body>
-  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
 
-  <!-- =========================================================
-       사이트 헤더 + 탭 내비게이션
-       ========================================================= -->
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="#quiz" data-action="switch-tab" data-tab="quiz" aria-label="전기기능사 CBT — 모의고사 풀기로 이동">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M13.5 2 5 13.5h5.2L9 22l9-12.2h-5.3L13.5 2Z" fill="#fbbf24"/></svg>
-        </span>
-        <span class="brand-text">
-          <span class="brand-name">전기기능사 CBT</span>
-          <span class="brand-sub">필기 실전 모의고사 · 핵심 공식 · KEC 정리</span>
-        </span>
-      </a>
-      <nav class="tab-nav" role="tablist" aria-label="주요 메뉴">
-        <button type="button" class="tab-btn is-active" id="tab-btn-quiz" role="tab" aria-selected="true" aria-controls="tab-quiz" data-action="switch-tab" data-tab="quiz">모의고사 풀기</button>
-        <button type="button" class="tab-btn" id="tab-btn-formulas" role="tab" aria-selected="false" aria-controls="tab-formulas" data-action="switch-tab" data-tab="formulas">핵심 공식 정리</button>
-        <button type="button" class="tab-btn" id="tab-btn-about" role="tab" aria-selected="false" aria-controls="tab-about" data-action="switch-tab" data-tab="about">사이트 안내 · 개인정보</button>
-      </nav>
-    </div>
-  </header>
+  <main class="wrap">
 
-  <main id="main" class="container">
+    <!-- Hero -->
+    <header class="hero">
+      <p class="badge">Android · 독서·글쓰기 기록 앱</p>
+      <h1 class="wordmark">글틈<span class="dot">.</span></h1>
+      <p class="hero-sub">읽은 책을 저장하고, 글을 쓸 때 그 책의 글귀를 바로 인용하고 싶어서 만든 한국어 독서·글쓰기 기록 앱.</p>
+      <div class="cta-row">
+        <a class="btn-primary" href="https://play.google.com/store/apps/details?id=com.geultteum.app" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.4v17.2a1 1 0 0 0 1.53.85l13.6-8.6a1 1 0 0 0 0-1.7L6.53 2.55A1 1 0 0 0 5 3.4Z"/></svg>
+          Google Play에서 받기
+        </a>
+        <a class="btn-secondary" href="#features">
+          기능 살펴보기
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </a>
+      </div>
+      <p class="hero-meta">Android 7.0 이상 · 무료</p>
+    </header>
 
-    <!-- =======================================================
-         탭 1 : 모의고사 풀기 (CBT)
-         ======================================================= -->
-    <section id="tab-quiz" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-quiz">
-      <div class="hero">
-        <span class="hero-eyebrow">⚡ 전기기능사 필기 · 무료 CBT 연습</span>
-        <h1>실전처럼 풀고, 해설로 마무리하는<br>전기기능사 필기 모의고사</h1>
-        <p>전기이론 · 전기기기 · 전기설비기술기준을 각 20문항씩 담은 <strong>60문항·60분 실전 모의고사</strong>입니다. 문항마다 단계별 풀이와 핵심 공식을 함께 확인하고, 틀린 문항은 이 브라우저에 저장해 다시 풀어 보세요.</p>
-        <div class="hero-chips">
-          <span class="hero-chip">3과목 · 60문항</span>
-          <span class="hero-chip">실전 60분 · 1문항당 1분</span>
-          <span class="hero-chip">과목별 20문항 · 미니 15문항</span>
-          <span class="hero-chip">2026년 시행 KEC 반영</span>
-          <span class="hero-chip">회원가입 없이 무료</span>
-        </div>
+    <!-- Story pull-quote -->
+    <figure class="quote-card">
+      <span class="mark" aria-hidden="true">&ldquo;</span>
+      <blockquote>읽은 책을 저장하고, 글을 쓸 때 그 책의 글귀를 바로 인용하고 싶었습니다.</blockquote>
+      <figcaption>— 글틈을 만들며</figcaption>
+    </figure>
+
+    <!-- Features -->
+    <section id="features" aria-labelledby="features-title">
+      <div class="section-head">
+        <p class="eyebrow">주요 기능</p>
+        <h2 class="section-title" id="features-title">읽고, 쓰고, 남기는 일을 한곳에서</h2>
+        <p class="section-lead">글쓰기부터 서재, 원고 내보내기까지.</p>
       </div>
 
-      <!-- 상태(시작 / 풀이 / 결과)에 따라 JS가 내용을 그립니다 -->
-      <div id="quiz-root">
-        <noscript>
-          <div class="card">
-            <h2>모의고사를 풀려면 JavaScript를 켜 주세요.</h2>
-            <p>이 사이트의 CBT 모의고사는 브라우저에서 바로 채점되도록 JavaScript로 동작합니다. 브라우저 설정에서 JavaScript를 허용한 뒤 새로고침해 주세요. 핵심 공식 정리와 사이트 안내는 JavaScript 없이도 아래 탭에서 볼 수 있습니다.</p>
+      <div class="features">
+        <article class="feature">
+          <div class="feature-top">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+            </span>
+            <span class="feature-num" aria-hidden="true">01</span>
           </div>
-        </noscript>
+          <h3>자유로운 글쓰기</h3>
+          <p>키보드뿐 아니라 사진, 사진 속 글자 인식, 손글씨, 음성 받아쓰기로 생각을 편하게 남기세요.</p>
+        </article>
+
+        <article class="feature">
+          <div class="feature-top">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </span>
+            <span class="feature-num" aria-hidden="true">02</span>
+          </div>
+          <h3>내 서재 &amp; 문장 인용</h3>
+          <p>책 표지를 찍으면 제목·저자·출판사가 입력되고, 인상 깊은 문장은 태그해 글쓰기 중 바로 인용할 수 있어요.</p>
+        </article>
+
+        <article class="feature">
+          <div class="feature-top">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            </span>
+            <span class="feature-num" aria-hidden="true">03</span>
+          </div>
+          <h3>홈 위젯 &amp; 목표 챌린지</h3>
+          <p>스치는 생각은 홈 위젯으로 바로 메모하고, 목표 챌린지로 기록 습관을 이어 가요.</p>
+        </article>
+
+        <article class="feature">
+          <div class="feature-top">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </span>
+            <span class="feature-num" aria-hidden="true">04</span>
+          </div>
+          <h3>A4 원고 내보내기 &amp; 백업</h3>
+          <p>표지와 작가의 말이 들어간 A4 원고(PDF·Word)로 내보내거나 백업 파일로 기기를 옮길 수 있어요.</p>
+        </article>
       </div>
     </section>
 
-    <!-- =======================================================
-         탭 2 : 핵심 공식 정리
-         ======================================================= -->
-    <section id="tab-formulas" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-formulas" hidden>
-      <div class="page-head">
-        <span class="eyebrow">STUDY NOTE</span>
-        <h2 class="page-title">핵심 공식 정리</h2>
-        <p>전기기능사 필기 계산 문제에 자주 쓰이는 전기이론·전기기기 공식과, 2026년 시행 한국전기설비규정(KEC)의 전압 구분·전선·보호·접지·절연 기준을 한 페이지에 정리했습니다. 시험 직전 10분 훑어보기용으로 활용해 보세요.</p>
-        <div class="jump-chips">
-          <a href="#f-theory">전기이론 공식</a>
-          <a href="#f-machine">전기기기 공식</a>
-          <a href="#f-kec-voltage">KEC 전압·전선·배선</a>
-          <a href="#f-kec-protect">KEC 보호·접지·절연</a>
-        </div>
-      </div>
-
-      <!-- 01 전기이론 -->
-      <section id="f-theory" class="study-section">
-        <div class="section-head">
-          <span class="section-num">01</span>
-          <h2>전기이론 핵심 공식</h2>
-          <span class="section-sub">옴의 법칙 · 회로 · 자계 · 교류 · 3상</span>
-        </div>
-        <div class="formula-grid">
-
-          <article class="f-card">
-            <h3>옴의 법칙과 전력</h3>
-            <div class="f-eq">
-              <span class="eq-line">V = I R [V]</span>
-              <span class="eq-line">P = V I = I² R = V² / R [W]</span>
-            </div>
-            <p class="f-note">전력량 W = P t [J], 1 kWh = 3.6×10⁶ J, 1 J ≈ 0.24 cal. 전압 V[V] · 전류 I[A] · 저항 R[Ω] · 전력 P[W].</p>
-          </article>
-
-          <article class="f-card">
-            <h3>저항의 접속</h3>
-            <div class="f-eq">
-              <span class="eq-line">직렬: R = R₁ + R₂ + R₃ + ⋯</span>
-              <span class="eq-line">병렬: 1/R = 1/R₁ + 1/R₂ + ⋯</span>
-              <span class="eq-line">두 개 병렬: R = R₁R₂ / (R₁ + R₂)</span>
-            </div>
-            <p class="f-note">합성저항은 직렬에서 가장 큰 저항보다 크고, 병렬에서 가장 작은 저항보다 작아집니다. 병렬에는 전류가 저항에 반비례해 나뉩니다.</p>
-          </article>
-
-          <article class="f-card">
-            <h3>고유저항과 전선의 저항</h3>
-            <div class="f-eq">
-              <span class="eq-line">R = ρ · l / A [Ω]</span>
-              <span class="eq-line">연동선 ρ = 1/58 ≈ 0.0172 [Ω·mm²/m]</span>
-            </div>
-            <p class="f-note">l은 길이[m], A는 단면적[mm²]. 전압강하는 단상 2선식 2IR, 3상 3선식 √3IR (R은 전선 1가닥의 저항)입니다. 전선의 굵기를 2배로 하면 저항은 1/2, 길이를 2배로 하면 저항은 2배가 됩니다.</p>
-          </article>
-
-          <article class="f-card">
-            <h3>콘덴서의 접속과 에너지</h3>
-            <div class="f-eq">
-              <span class="eq-line">직렬: 1/C = 1/C₁ + 1/C₂ + ⋯</span>
-              <span class="eq-line">병렬: C = C₁ + C₂ + ⋯</span>
-              <span class="eq-line">Q = C V [C],  W = ½ C V² [J]</span>
-            </div>
-            <p class="f-note">콘덴서의 직렬 공식은 저항의 병렬 공식과 같은 꼴입니다. 직렬이면 두 콘덴서의 전하 Q가 같고, 병렬이면 전압 V가 같습니다.</p>
-          </article>
-
-          <article class="f-card">
-            <h3>쿨롱의 법칙과 전기장</h3>
-            <div class="f-eq">
-              <span class="eq-line">F = 9×10⁹ × Q₁Q₂ / (ε_r r²) [N]</span>
-              <span class="eq-line">E = F / Q = V / d [V/m]</span>
-            </div>
-            <p class="f-note">ε_r는 비유전율(진공 1, 공기 ≈ 1). 전기장 E 안의 전하 Q가 받는 힘 F = QE [N]. 쿨롱의 힘은 두 전하량의 곱에 비례하고 거리의 제곱에 반비례합니다.</p>
-          </article>
-
-          <article class="f-card">
-            <h3>자기회로와 전자력</h3>
-            <div class="f-eq">
-              <span class="eq-line">기자력 F<sub>m</sub> = N I [AT],  Φ = N I / R<sub>m</sub> [Wb]</span>
-              <span class="eq-line">R<sub>m</sub> = l / (μA) [AT/Wb],  B = Φ / A [T]</span>
-              <span class="eq-line">전자력 F = B I l sinθ [N]</span>
-            </div>
-            <p class="f-note">μ = μ₀μ<sub>r</sub>, μ₀ = 4π×10⁻⁷ H/m. 유도기전력 e = −N ΔΦ/Δt [V], 도체가 자계를 자를 때 e = B l v sinθ [V]입니다.</p>
-          </article>
-
-          <article class="f-card">
-            <h3>인덕턴스와 상호인덕턴스</h3>
-            <div class="f-eq">
-              <span class="eq-line">L = μ N² A / l [H]</span>
-              <span class="eq-line">M = k √(L₁ L₂) [H]</span>
-            </div>
-            <p class="f-note">코일을 같은 방향으로 직렬 연결하면 L = L₁ + L₂ + 2M, 반대 방향이면 L = L₁ + L₂ − 2M입니다. k는 결합계수(0 ≤ k ≤ 1)입니다.</p>
-          </article>
-
-          <article class="f-card">
-            <h3>교류 RLC 직렬회로</h3>
-            <div class="f-eq">
-              <span class="eq-line">X<sub>L</sub> = 2πfL [Ω],  X<sub>C</sub> = 1/(2πfC) [Ω]</span>
-              <span class="eq-line">Z = √(R² + (X<sub>L</sub> − X<sub>C</sub>)²) [Ω],  I = V / Z</span>
-              <span class="eq-line">역률 cosθ = R / Z,  공진 f = 1/(2π√(LC))</span>
-            </div>
-            <p class="f-note">공진 시 Z = R(최소)·전류 최대·역률 1. X<sub>L</sub> &gt; X<sub>C</sub>이면 유도성(전류가 전압보다 뒤짐), X<sub>C</sub> &gt; X<sub>L</sub>이면 용량성(전류가 전압보다 앞섬)입니다.</p>
-          </article>
-
-          <article class="f-card">
-            <h3>교류 전력과 역률</h3>
-            <div class="f-eq">
-              <span class="eq-line">P = V I cosθ [W] (유효전력)</span>
-              <span class="eq-line">Q = V I sinθ [var] (무효전력)</span>
-              <span class="eq-line">S = V I [VA] (피상전력),  S = √(P² + Q²)</span>
-            </div>
-            <p class="f-note">역률 = P / S × 100 [%]. 역률이 낮으면 같은 유효전력에 더 큰 전류가 흘러 선로 손실과 전압강하가 커집니다.</p>
-          </article>
-
-          <article class="f-card">
-            <h3>3상 교류회로</h3>
-            <div class="f-eq">
-              <span class="eq-line">Y결선: V<sub>L</sub> = √3 V<sub>p</sub>,  I<sub>L</sub> = I<sub>p</sub></span>
-              <span class="eq-line">Δ결선: V<sub>L</sub> = V<sub>p</sub>,  I<sub>L</sub> = √3 I<sub>p</sub></span>
-              <span class="eq-line">P = √3 V<sub>L</sub> I<sub>L</sub> cosθ [W]</span>
-            </div>
-            <p class="f-note">V<sub>L</sub>·I<sub>L</sub>은 선간전압·선전류, V<sub>p</sub>·I<sub>p</sub>는 상전압·상전류입니다. 두 전력계로 3상 전력을 측정하는 2전력계법은 P = P₁ + P₂입니다.</p>
-          </article>
-
-          <article class="f-card">
-            <h3>전류의 열작용과 화학작용</h3>
-            <div class="f-eq">
-              <span class="eq-line">줄의 법칙: H = I² R t [J] = 0.24 I² R t [cal]</span>
-              <span class="eq-line">전기량 Q = I t [C],  1 F = 96,500 C</span>
-              <span class="eq-line">석출량 m = Q × (M / z) / 96,500 [g]</span>
-            </div>
-            <p class="f-note">M은 원자량, z는 원자가입니다. 전기화학당량 = 원자량 / (원자가 × 96,500) [g/C].</p>
-          </article>
-
-          <article class="f-card">
-            <h3>계기의 배율기와 분류기</h3>
-            <div class="f-eq">
-              <span class="eq-line">배율기(전압계): R<sub>m</sub> = (m − 1) R<sub>g</sub> [Ω]</span>
-              <span class="eq-line">분류기(전류계): R<sub>s</sub> = R<sub>g</sub> / (m − 1) [Ω]</span>
-            </div>
-            <p class="f-note">m은 측정 범위를 늘리는 배율입니다. 배율기는 전압계에 직렬, 분류기는 전류계에 병렬로 접속합니다.</p>
-          </article>
-
-        </div>
-      </section>
-
-      <!-- 02 전기기기 -->
-      <section id="f-machine" class="study-section">
-        <div class="section-head">
-          <span class="section-num">02</span>
-          <h2>전기기기 핵심 공식</h2>
-          <span class="section-sub">변압기 · 직류기 · 유도전동기 · 동기기 · 정류기</span>
-        </div>
-        <div class="formula-grid">
-
-          <article class="f-card">
-            <h3>변압기의 권수비와 전압·전류</h3>
-            <div class="f-eq">
-              <span class="eq-line">a = N₁ / N₂ = V₁ / V₂ = I₂ / I₁</span>
-              <span class="eq-line">V₁ I₁ = V₂ I₂ (이상변압기),  Z₁ = a² Z₂</span>
-            </div>
-            <p class="f-note">a &gt; 1이면 강압 변압기(전압 ↓, 전류 ↑), a &lt; 1이면 승압 변압기입니다. 전압은 권수에 비례하고 전류는 권수에 반비례합니다.</p>
-          </article>
-
-          <article class="f-card">
-            <h3>변압기 유도기전력과 V-V 결선</h3>
-            <div class="f-eq">
-              <span class="eq-line">E = 4.44 f N Φ [V]</span>
-              <span class="eq-line">V-V 결선 이용률 = √3/2 ≈ 86.6 %</span>
-            </div>
-            <p class="f-note">Φ는 최대 자속[Wb]입니다. V-V 결선은 단상변압기 2대로 3상 전력을 공급하며, 출력비는 Δ-Δ 결선의 1/√3 ≈ 57.7 %입니다.</p>
-          </article>
-
-          <article class="f-card">
-            <h3>변압기의 효율과 최대효율</h3>
-            <div class="f-eq">
-              <span class="eq-line">η = P₂ / (P₂ + P<sub>i</sub> + P<sub>c</sub>) × 100 [%]</span>
-              <span class="eq-line">최대효율: P<sub>i</sub> = α² P<sub>c</sub>,full  →  α = √(P<sub>i</sub> / P<sub>c</sub>,full)</span>
-            </div>
-            <p class="f-note">철손 P<sub>i</sub>(무부하손) = 히스테리시스손 + 와류손으로 부하와 무관하고, 동손 P<sub>c</sub>(부하손)는 부하율 α의 제곱에 비례합니다. 철손 = 동손일 때 효율이 최대입니다.</p>
-          </article>
-
-          <article class="f-card">
-            <h3>전압변동률과 병렬운전</h3>
-            <div class="f-eq">
-              <span class="eq-line">ε = p cosθ + q sinθ [%]</span>
-              <span class="eq-line">p = %저항강하,  q = %리액턴스강하</span>
-            </div>
-            <p class="f-note">병렬운전 조건: ① 극성 일치 ② 권수비(전압비) 동일 ③ 위상(각) 동일 ④ %임피던스 동일(부하는 용량비에 비례해 분담).</p>
-          </article>
-
-          <article class="f-card">
-            <h3>직류기의 유도기전력과 토크</h3>
-            <div class="f-eq">
-              <span class="eq-line">E = p Z Φ N / (60 a) [V]</span>
-              <span class="eq-line">T = 9.55 P / N [N·m] = 0.974 P / N [kg·m]</span>
-            </div>
-            <p class="f-note">중권은 a = p, 파권은 a = 2입니다. P는 출력[W], N은 회전수[rpm]. 직류전동기의 회전수 N ∝ (V − I<sub>a</sub> R<sub>a</sub>) / Φ입니다.</p>
-          </article>
-
-          <article class="f-card">
-            <h3>직류전동기의 특성과 최대효율</h3>
-            <div class="f-eq">
-              <span class="eq-line">효율 η = 출력 / 입력 × 100 [%]</span>
-              <span class="eq-line">최대효율 조건: 불변손 = 가변손</span>
-            </div>
-            <p class="f-note">직권전동기: 기동토크가 커서 전차·크레인용, 무부하 운전은 과속 위험. 분권전동기: 속도 변동이 작은 정속도용. 불변손 = 기계손 + 철손, 가변손 = 전기자동손입니다.</p>
-          </article>
-
-          <article class="f-card">
-            <h3>유도전동기의 동기속도와 슬립</h3>
-            <div class="f-eq">
-              <span class="eq-line">N<sub>s</sub> = 120 f / P [rpm]</span>
-              <span class="eq-line">s = (N<sub>s</sub> − N) / N<sub>s</sub>,  N = (1 − s) N<sub>s</sub></span>
-              <span class="eq-line">회전자 주파수 f₂ = s f [Hz]</span>
-            </div>
-            <p class="f-note">정지(기동) 시 s = 1, 동기속도이면 s = 0입니다. 2차 동손 P<sub>c2</sub> = s P₂ (P₂는 회전자 입력)입니다.</p>
-          </article>
-
-          <article class="f-card">
-            <h3>유도전동기의 기동과 속도제어</h3>
-            <div class="f-eq">
-              <span class="eq-line">Y-Δ 기동: 기동전류·기동토크 1/3</span>
-              <span class="eq-line">리액터 기동: 전압비 k → 전류·토크 k²</span>
-            </div>
-            <p class="f-note">속도제어: 극수 변환, 주파수 변조(VVVF), 2차 저항 제어. 최대토크가 나오는 슬립은 s = R₂ / X₂이며, 2차 저항을 키우면 최대토크는 그대로이고 슬립·기동토크가 커집니다(비례추이).</p>
-          </article>
-
-          <article class="f-card">
-            <h3>동기발전기</h3>
-            <div class="f-eq">
-              <span class="eq-line">f = P N / 120 [Hz]</span>
-              <span class="eq-line">E = 4.44 f k<sub>w</sub> N Φ [V]</span>
-            </div>
-            <p class="f-note">병렬운전 조건: 기전력의 크기·주파수·위상 일치, 상회전 방향 일치. 단락비 K = 무부하 정격전압 / 3상 단락전류 ≈ 1/%Z로, 클수록 전압변동률이 작고 안정합니다.</p>
-          </article>
-
-          <article class="f-card">
-            <h3>정류회로</h3>
-            <div class="f-eq">
-              <span class="eq-line">단상 반파: V<sub>dc</sub> = V<sub>m</sub> / π ≈ 0.318 V<sub>m</sub></span>
-              <span class="eq-line">단상 전파: V<sub>dc</sub> = 2 V<sub>m</sub> / π ≈ 0.636 V<sub>m</sub></span>
-            </div>
-            <p class="f-note">V<sub>m</sub> = √2 V(최대값)입니다. 맥동률은 단상 반파 121 %, 단상 전파 48.2 %이며, 정류 소자는 반파 1개·전파(브리지) 4개입니다.</p>
-          </article>
-
-        </div>
-      </section>
-
-      <!-- 광고 자리 : 핵심 공식 정리 중간 -->
-      <div class="ad-slot" role="complementary" aria-label="광고 영역">
-        <div class="ad-label">ADVERTISEMENT · 광고</div>
-        <div class="ad-placeholder">
-          <strong>Google AdSense 배너 자리 예시</strong>
-          <span>승인 후 이 영역에 AdSense 광고 단위 코드를 붙여넣으세요. (핵심 공식 정리 중간)</span>
-        </div>
-        <!-- 수동 배너 광고 단위: AdSense에서 광고 단위를 만든 뒤 data-ad-slot 에 실제 슬롯 ID를 채우고 아래 주석을 해제하세요.
-             (data-ad-client 는 게시자 ID로 이미 채워져 있습니다.)
-        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9185416760411328" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-        -->
-      </div>
-
-      <!-- 03 KEC 전압·전선·배선 -->
-      <section id="f-kec-voltage" class="study-section">
-        <div class="section-head">
-          <span class="section-num">03</span>
-          <h2>KEC 전압 구분 · 전선 · 배선</h2>
-          <span class="section-sub">2026년 1월 5일 시행 기준</span>
-        </div>
-
-        <h3 style="font-size:15px;margin:0 0 8px;color:var(--navy-800)">1) 전압의 구분</h3>
-        <div class="table-wrap">
-          <table class="data-table">
-            <thead>
-              <tr><th scope="col">구분</th><th scope="col">교류</th><th scope="col">직류</th></tr>
-            </thead>
-            <tbody>
-              <tr><th scope="row">저압</th><td><strong>1 kV 이하</strong></td><td><strong>1.5 kV 이하</strong></td></tr>
-              <tr><th scope="row">고압</th><td>1 kV 초과 ~ <strong>7 kV 이하</strong></td><td>1.5 kV 초과 ~ <strong>7 kV 이하</strong></td></tr>
-              <tr><th scope="row">특고압</th><td><strong>7 kV 초과</strong></td><td><strong>7 kV 초과</strong></td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="table-caption">근거: 전기설비기술기준 제3조 · 한국전기설비규정(KEC) 111.1 — 기후에너지환경부 공고 제2025-227호(2026. 1. 5. 시행) 기준. 2021년 KEC 시행 전의 저압 기준(교류 600 V 이하·직류 750 V 이하)은 폐지되었습니다. 고압의 상한은 7 kV <strong>이하</strong>, 특고압은 7 kV <strong>초과</strong>입니다.</p>
-
-        <h3 style="font-size:15px;margin:0 0 8px;color:var(--navy-800)">2) 전선의 색상 식별 (KEC 121.2 표 121.2-1)</h3>
-        <div class="table-wrap">
-          <table class="data-table">
-            <thead>
-              <tr><th scope="col">구분</th><th scope="col">상(문자)</th><th scope="col">현행 색상 (KEC)</th><th scope="col">옛 내선규정 (참고)</th></tr>
-            </thead>
-            <tbody>
-              <tr><th scope="row">1상</th><td>L1</td><td><strong>갈색</strong></td><td>R상 · 흑색</td></tr>
-              <tr><th scope="row">2상</th><td>L2</td><td><strong>흑색</strong></td><td>S상 · 적색</td></tr>
-              <tr><th scope="row">3상</th><td>L3</td><td><strong>회색</strong></td><td>T상 · 청색</td></tr>
-              <tr><th scope="row">중성선</th><td>N</td><td><strong>청색</strong></td><td>백색(또는 회색)</td></tr>
-              <tr><th scope="row">보호도체</th><td>PE</td><td><strong>녹색-노란색</strong></td><td>녹색</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="table-caption">색상 식별이 종단 및 연결 지점에서만 이루어지는 나도체 등은 종단부에 도색·밴드·색 테이프 등으로 표시합니다(KEC 121.2 제2항). 표에 없는 전선(직류 회로, PEN 도체 등)은 KS C IEC 60445에 따릅니다.</p>
-        <div class="callout navy"><strong>암기</strong><span>“갈 · 흑 · 회 · 청, 보호도체는 녹황”. 옛 기준의 청색(T상)과 현행 청색(중성선 N)을 섞지 않도록 주의하세요.</span></div>
-
-        <h3 style="font-size:15px;margin:0 0 8px;color:var(--navy-800)">3) 저압 옥내배선 전선과 나전선</h3>
-        <ul class="rule-list">
-          <li><strong>원칙:</strong> 저압 옥내배선의 전선은 단면적 <strong>2.5 mm² 이상의 연동선</strong>(또는 이와 동등 이상의 강도·굵기)을 사용합니다. (KEC 231.3.1)</li>
-          <li><strong>예외 1:</strong> 사용전압 400 V 미만의 옥내배선에서 전광표시장치·출퇴표시등·제어회로 등에 <strong>1.5 mm² 이상</strong>의 연동선을 사용하고, 합성수지관·금속관·금속몰드·금속덕트·플로어덕트·셀룰러덕트 공사로 시설하는 경우.</li>
-          <li><strong>예외 2:</strong> 위 장치·제어회로 등에 <strong>0.75 mm² 이상</strong>의 다심케이블·다심 캡타이어케이블을 사용하고, 과전류가 생겼을 때 자동으로 전로를 차단하는 장치를 시설하는 경우.</li>
-          <li><strong>중성선 단면적 (KEC 231.3.2):</strong> 2선식 단상회로, 선도체가 구리 16 mm²(알루미늄 25 mm²) 이하인 다상회로, 제3고조파 왜형률이 15~33 %인 3상회로에서는 선도체 단면적 이상으로 합니다.</li>
-          <li><strong>나전선 (KEC 231.4):</strong> 옥내 저압전선에는 원칙적으로 사용할 수 없습니다. 다만 애자공사에 의한 전기로용 전선·부식하는 장소·출입 제한 장소, 버스덕트공사, 라이팅덕트공사, 접촉전선 등은 예외입니다.</li>
-        </ul>
-      </section>
-
-      <!-- 04 KEC 보호·접지·절연 -->
-      <section id="f-kec-protect" class="study-section">
-        <div class="section-head">
-          <span class="section-num">04</span>
-          <h2>KEC 보호 · 접지 · 절연</h2>
-          <span class="section-sub">누전차단기 · 자동차단 · 접지 · 절연저항</span>
-        </div>
-
-        <h3 style="font-size:15px;margin:0 0 8px;color:var(--navy-800)">1) 누전차단기 설치 대상과 정격 (KEC 211.2.4 · 211.6.1)</h3>
-        <ul class="rule-list">
-          <li><strong>설치 대상:</strong> ① 금속제 외함을 가지는 사용전압 50 V 초과 저압 기계기구로서 사람이 쉽게 접촉할 우려가 있는 곳에 전기를 공급하는 전로(건조한 곳, 대지전압 150 V 이하이면서 물기가 없는 곳, 이중절연 기구 등은 예외) ② 주택의 인입구 등 ③ 특고압·고압전로 또는 변압기로 결합되는 사용전압 400 V 초과 저압전로.</li>
-          <li><strong>추가적 보호 (상용 교류):</strong> 일반인이 사용하는 정격전류 20 A 이하 콘센트와 옥외의 정격전류 32 A 이하 이동용 전기기기는 정격감도전류 30 mA 이하의 누전차단기로 추가 보호합니다. 누전차단기는 단독 보호대책이 아니며, 보호접지·자동차단·이중절연 등과 함께 적용합니다.</li>
-        </ul>
-        <div class="table-wrap">
-          <table class="data-table">
-            <thead>
-              <tr><th scope="col">구분</th><th scope="col">정격감도전류</th><th scope="col">동작시간</th></tr>
-            </thead>
-            <tbody>
-              <tr><th scope="row">인체감전보호용 누전차단기</th><td><strong>30 mA 이하</strong></td><td><strong>0.03초 이하</strong></td></tr>
-              <tr><th scope="row">예외: 정격전부하전류 50 A 이상 기기</th><td>200 mA 이하</td><td>0.1초 이내</td></tr>
-              <tr><th scope="row">욕조·샤워시설이 있는 욕실·화장실 콘센트</th><td>15 mA 이하</td><td>0.03초 이하</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="table-caption">인체감전보호용 기준은 KEC 211.6.1(정격감도전류 30 mA 이하)과 산업안전보건기준에 관한 규칙 제304조(30 mA 이하·0.03초 이내, 50 A 이상은 200 mA·0.1초 이내 가능)에 따른 것입니다. 욕실·화장실 콘센트는 KEC 234.5.1의 전류동작형 기준입니다.</p>
-
-        <h3 style="font-size:15px;margin:0 0 8px;color:var(--navy-800)">2) 자동차단 최대 차단시간 (KEC 표 211.2-1, 32 A 이하 분기회로 · 교류)</h3>
-        <div class="table-wrap">
-          <table class="data-table">
-            <thead>
-              <tr><th scope="col">대지전압 U₀</th><th scope="col">TN 계통</th><th scope="col">TT 계통</th></tr>
-            </thead>
-            <tbody>
-              <tr><th scope="row">50 V &lt; U₀ ≤ 120 V</th><td>0.8초</td><td>0.3초</td></tr>
-              <tr><th scope="row">120 V &lt; U₀ ≤ 230 V</th><td><strong>0.4초</strong></td><td><strong>0.2초</strong></td></tr>
-              <tr><th scope="row">230 V &lt; U₀ ≤ 400 V</th><td>0.2초</td><td>0.07초</td></tr>
-              <tr><th scope="row">U₀ &gt; 400 V</th><td>0.1초</td><td>0.04초</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="table-caption">배전회로(간선)와 32 A를 초과하는 분기회로는 TN 계통 5초 이하, TT 계통 1초 이하입니다(KEC 211.2.3). U₀는 대지에서의 공칭 교류전압입니다.</p>
-
-        <h3 style="font-size:15px;margin:0 0 8px;color:var(--navy-800)">3) 접지 (KEC 140 · 142 · 211.2.6)</h3>
-        <div class="two-col">
-          <div class="mini-card">
-            <h3>접지시스템의 구분</h3>
-            <ul>
-              <li><strong>목적별:</strong> 계통접지 · 보호접지 · 피뢰시스템 접지 (KEC 141)</li>
-              <li><strong>시설 방식:</strong> 단독접지 · 공통접지 · 통합접지</li>
-              <li>2021년 KEC 시행으로 제1종(10 Ω)·제2종·제3종(100 Ω)·특별제3종(10 Ω) <strong>종별접지는 폐지</strong>되었습니다.</li>
-            </ul>
-          </div>
-          <div class="mini-card">
-            <h3>접지도체 최소 단면적 (KEC 142.3.1)</h3>
-            <ul>
-              <li>큰 고장전류가 흐르지 않는 경우: 구리 <strong>6 mm² 이상</strong>, 철제 50 mm² 이상</li>
-              <li>피뢰시스템이 접속되는 경우: 구리 <strong>16 mm² 이상</strong></li>
-              <li>변압기 중성점 접지도체: 공칭단면적 16 mm² 이상 (7 kV 이하 전로 등은 6 mm² 이상)</li>
-            </ul>
-          </div>
-        </div>
-        <ul class="rule-list">
-          <li><strong>변압기 중성점 접지저항 (KEC 142.5):</strong> 고압·특고압측 1선 지락전류로 <strong>150을 나눈 값</strong> 이하 [Ω]. 1초 초과~2초 이내 자동 차단 장치가 있으면 300/I, 1초 이내 자동 차단 장치가 있으면 600/I 이하로 할 수 있습니다.</li>
-          <li><strong>TT 계통의 누전차단기 보호 (KEC 211.2.6):</strong> R<sub>A</sub> × I<sub>Δn</sub> ≤ 50 V를 만족해야 하며, 노출도전부의 접지극 저항 값은 <strong>100 Ω 이하</strong>이어야 합니다.</li>
-          <li><strong>접지극 매설 깊이 (KEC 142.2):</strong> 고압 이상의 전기설비와 변압기 중성점 접지용 접지극은 지표면에서 <strong>0.75 m 이상</strong> 깊이로 매설합니다.</li>
-        </ul>
-
-        <h3 style="font-size:15px;margin:0 0 8px;color:var(--navy-800)">4) 저압전로의 절연저항 (전기설비기술기준 제52조 · KEC 130)</h3>
-        <div class="table-wrap">
-          <table class="data-table">
-            <thead>
-              <tr><th scope="col">전로의 사용전압</th><th scope="col">DC 시험전압</th><th scope="col">절연저항</th></tr>
-            </thead>
-            <tbody>
-              <tr><th scope="row">SELV · PELV</th><td>250 V</td><td><strong>0.5 MΩ 이상</strong></td></tr>
-              <tr><th scope="row">FELV, 500 V 이하</th><td>500 V</td><td><strong>1.0 MΩ 이상</strong></td></tr>
-              <tr><th scope="row">500 V 초과</th><td>1,000 V</td><td><strong>1.0 MΩ 이상</strong></td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="table-caption">2021. 1. 1. 이후 신규로 시설하는 저압전로의 기준입니다. 2020. 12. 31. 이전 설치된 저압전로의 옛 기준(대지전압 150 V 이하 0.1 MΩ, 150 V 초과 300 V 이하 0.2 MΩ, 300 V 초과 400 V 미만 0.3 MΩ, 400 V 이상 0.4 MΩ)과 구분하세요. 정전이 어려워 절연저항 측정이 곤란한 경우 저항 성분의 누설전류가 1 mA 이하이면 절연성능이 적합한 것으로 봅니다(KEC 132).</p>
-        <div class="callout"><strong>시험 포인트</strong><span>전압 구분의 경계값(“이하/초과”), 고압 상한 7 kV, 누전차단기 30 mA·0.03초, 절연저항 0.5/1.0 MΩ을 최근 개정 기준으로 구분해 두면 전기설비기술기준 과목의 계산·암기 문제 대부분을 정리할 수 있습니다.</span></div>
-      </section>
-
-      <p class="study-updated">기준 확인: 전기설비기술기준(2025. 10. 1. 시행) · 한국전기설비규정(KEC, 기후에너지환경부 공고 제2025-227호, 2026. 1. 5. 시행) · 최종 확인 2026-12-29. 시험 전 최신 원문을 꼭 다시 확인하세요.</p>
-
-      <!-- 쿠팡 파트너스 추천 영역 (핵심 공식 정리 하단) -->
-      <section class="coupang-box" aria-label="쿠팡 파트너스 추천 배너">
-        <div class="cp-head">
-          <span class="cp-kicker">쿠팡 파트너스</span>
-          <h2>합격 준비물, 쿠팡에서 한 번에</h2>
-          <p>전기기능사 필기·실기 준비에 필요한 학습 도구를 쿠팡에서 찾아보세요.</p>
-        </div>
-        <div class="coupang-banner-wrap">
-          <a href="https://link.coupang.com/a/jU7ZY69Cyi" target="_blank" referrerpolicy="unsafe-url"><img src="https://ads-partners.coupang.com/banners/1026371?trackingCode=AF8819453&subId=&traceId=V0-301-879dd1202e5c73b2-I1026371&w=728&h=90" alt="쿠팡 파트너스 추천 배너"></a>
-        </div>
-        <div class="cp-items" aria-label="추천 상품">
-          <div class="cp-item">
-            <h3 class="cp-item-title">전기기능사 기본서</h3>
-            <div class="cp-item-frame">
-              <iframe src="https://coupa.ng/csl0Sy" width="120" height="240" frameborder="0" scrolling="no" referrerpolicy="unsafe-url"></iframe>
-            </div>
-            <a class="cp-item-link" href="https://link.coupang.com/a/jU76Pyyd7k" target="_blank" rel="noopener noreferrer" referrerpolicy="unsafe-url">쿠팡에서 보기</a>
-          </div>
-          <div class="cp-item">
-            <h3 class="cp-item-title">공구·공학용 계산기</h3>
-            <div class="cp-item-frame">
-              <iframe src="https://coupa.ng/csl07l" width="120" height="240" frameborder="0" scrolling="no" referrerpolicy="unsafe-url"></iframe>
-            </div>
-            <a class="cp-item-link" href="https://link.coupang.com/a/jU8iicKmhE" target="_blank" rel="noopener noreferrer" referrerpolicy="unsafe-url">쿠팡에서 보기</a>
-          </div>
-        </div>
-        <p class="cp-disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
-      </section>
+    <!-- Privacy & lightness strip -->
+    <section class="trust" aria-labelledby="trust-title">
+      <h2 class="sr-only" id="trust-title">가볍고 조용한 기록</h2>
+      <ul class="trust-pills">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>로그인 없음</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>기기 저장</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>수집 데이터 없음</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>백업 지원</li>
+      </ul>
+      <ul class="trust-notes">
+        <li>회원가입·로그인 없이 기기에 바로 저장</li>
+        <li>제3자 공유·수집 데이터 없음<span class="trust-note-sub">(스토어 표기 기준)</span></li>
+      </ul>
     </section>
 
-    <!-- =======================================================
-         탭 3 : 사이트 안내 & 개인정보처리방침
-         ======================================================= -->
-    <section id="tab-about" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-about" hidden>
-      <div class="page-head">
-        <span class="eyebrow">ABOUT &amp; PRIVACY</span>
-        <h2 class="page-title">사이트 안내 &amp; 개인정보처리방침</h2>
-        <p>전기기능사 CBT가 어떤 사이트인지, 문제와 기준을 어떻게 만들었는지, 개인정보와 광고·쿠키를 어떻게 다루는지 안내합니다.</p>
+    <!-- Other web tool -->
+    <section class="tool-section" aria-labelledby="tool-title">
+      <div class="section-head">
+        <p class="eyebrow">다른 웹 도구</p>
       </div>
-
-      <div class="about-grid">
-        <section class="policy-card card" aria-labelledby="about-title">
-          <h2 id="about-title">사이트 소개</h2>
-          <p><strong>전기기능사 CBT</strong>는 전기기능사 필기(전기이론 · 전기기기 · 전기설비기술기준)를 준비하는 수험생이 회원가입 없이 무료로 실전 감각을 익힐 수 있도록 만든 온라인 연습 사이트입니다.</p>
-          <h3>제공하는 기능</h3>
-          <ul>
-            <li><strong>모의고사 풀기</strong> — 3과목 60문항 실전 모의고사(제한시간 60분), 과목별 20문항 집중 풀기(각 20분), 미니 15문항 스피드 모드(15분), 오답만 다시 풀기</li>
-            <li><strong>채점 방식 선택</strong> — 문항마다 바로 해설을 확인하는 즉시 채점 또는 마지막에 한 번에 채점하는 최종 채점</li>
-            <li><strong>문항별 단계별 풀이와 핵심 공식</strong> — 정답·오답 여부와 관계없이 모든 문항의 풀이 과정과 공식을 제공</li>
-            <li><strong>핵심 공식 정리</strong> — 전기이론·전기기기 공식과 2026년 시행 KEC 전압·전선·보호·접지·절연 기준 요약</li>
-          </ul>
-          <h3>문제 제작 원칙</h3>
-          <p>이 사이트의 60문항은 한국산업인력공단 전기기능사 필기 출제기준(2024~2027년)의 주요 항목을 바탕으로 <strong>이 사이트를 위해 새로 작성한 창작 연습문제</strong>입니다. 실제 기출문제를 복제하거나 문제집·PDF의 내용을 그대로 옮기지 않았으며, 해설과 공식 정리도 직접 작성했습니다.</p>
-          <h3>기술 기준 시점</h3>
-          <p>전기설비기술기준과 한국전기설비규정(KEC)은 <strong>2026년 1월 5일 시행</strong>(기후에너지환경부 공고 제2025-227호) 기준을 반영했습니다. 법령과 기준은 바뀔 수 있으므로, 실제 응시 전에는 국가법령정보센터(법령·행정규칙)와 Q-net 공식 자료의 최신 원문을 확인해 주세요.</p>
-          <h3>면책 안내</h3>
-          <p>본 사이트는 <strong>한국산업인력공단(Q-net), 대한전기협회, 기후에너지환경부와 아무런 제휴·후원·인증 관계가 없는</strong> 개인 운영 학습 사이트입니다. 시험 일정·합격 기준·법령 해석은 반드시 공식 기관의 안내를 우선하세요. 학습 내용의 오류로 인한 불이익에 대해서는 책임을 지지 않습니다.</p>
-        </section>
-
-        <div style="display:flex;flex-direction:column;gap:16px">
-          <section class="card" aria-labelledby="exam-facts-title">
-            <h2 id="exam-facts-title" style="margin:0 0 10px;font-size:18px">전기기능사 필기 한눈에</h2>
-            <ul class="meta-list">
-              <li><strong>시험 과목</strong><span>전기이론 · 전기기기 · 전기설비(전기설비기술기준)</span></li>
-              <li><strong>문항 수</strong><span>객관식 4지 택일형 60문항</span></li>
-              <li><strong>시험 시간</strong><span>60분 (1문항당 1분)</span></li>
-              <li><strong>합격 기준</strong><span>100점 만점에 60점 이상</span></li>
-              <li><strong>이 사이트</strong><span>3과목 60문항 실전 모의고사(과목당 20문항) + 과목별 20문항 + 미니 15문항</span></li>
-            </ul>
-            <p style="font-size:12px;color:var(--muted);margin:10px 0 0;line-height:1.6">※ 시험 제도는 변경될 수 있으니 Q-net 공식 안내를 확인하세요.</p>
-          </section>
-
-          <section class="contact-box" aria-labelledby="contact-title">
-            <h2 id="contact-title">문의 · 오류 제보</h2>
-            <p>문제 풀이나 해설의 오류, 제휴·광고 문의는 아래 이메일로 보내 주세요.</p>
-            <code><a href="mailto:hansunok@gmail.com">hansunok@gmail.com</a></code>
-          </section>
-        </div>
+      <div class="tool-card">
+        <span class="tool-label">무료 학습 도구</span>
+        <h2 id="tool-title">전기기능사 필기 CBT 모의고사</h2>
+        <p>무료 연습문제·해설·핵심 공식 정리</p>
+        <a class="tool-btn" href="exam_elec.html">모의고사 풀어보기 <span class="arrow" aria-hidden="true">→</span></a>
+        <p class="tool-sub"><a href="exam_elec_2027_schedule.html">2027 시험일정·합격 공부법 보기 <span aria-hidden="true">→</span></a></p>
       </div>
-
-      <section class="policy-card card" id="privacy" aria-labelledby="privacy-title">
-        <h2 id="privacy-title">개인정보처리방침</h2>
-        <span class="policy-date">시행일: 2026년 12월 29일</span>
-        <p>전기기능사 CBT(이하 “사이트”)는 이용자의 개인정보를 소중히 여기며, 「개인정보 보호법」 등 관련 법령을 준수합니다. 본 방침은 사이트가 어떤 정보를 수집하고 어떻게 이용·보호하는지 안내합니다.</p>
-
-        <h3>1. 수집하는 개인정보 항목 및 수집 방법</h3>
-        <ul>
-          <li>사이트는 <strong>회원가입·로그인 기능이 없으며</strong>, 이름·이메일·전화번호 등 이용자를 직접 식별하는 개인정보를 수집하지 않습니다.</li>
-          <li><strong>학습 기록(오답 목록)</strong>은 이용자의 브라우저 저장소(localStorage)에만 저장되며, 서버로 전송되지 않습니다. 이 기록은 이용자가 브라우저 데이터를 삭제하면 함께 삭제됩니다.</li>
-          <li>이용자가 문의·오류 제보를 위해 이메일을 보내는 경우, 발신자 이메일 주소와 메일 내용이 문의 응대 목적으로만 수집·이용됩니다.</li>
-          <li>사이트는 접속 기록, IP 주소, 쿠키 등이 서버에 자동으로 저장되도록 하는 별도의 자체 회원·분석 시스템을 운영하지 않습니다. 다만 아래 제5항의 제3자 광고 사업자가 쿠키를 사용할 수 있습니다.</li>
-        </ul>
-
-        <h3>2. 개인정보의 이용 목적</h3>
-        <ul>
-          <li>모의고사 풀이·채점·해설 제공 등 사이트 기능 제공</li>
-          <li>문의 및 오류 제보에 대한 응대</li>
-          <li>광고 게재를 통한 사이트 운영</li>
-        </ul>
-
-        <h3>3. 개인정보의 보유 및 이용 기간</h3>
-        <ul>
-          <li>문의 이메일: 문의 처리 완료 후 지체 없이 파기합니다.</li>
-          <li>브라우저 저장소의 학습 기록: 이용자가 브라우저 데이터를 삭제할 때까지 이용자 기기에만 보관됩니다.</li>
-        </ul>
-
-        <h3>4. 개인정보의 제3자 제공</h3>
-        <p>사이트는 이용자의 개인정보를 제3자에게 판매하거나 제공하지 않습니다. 다만 법령에 따라 수사기관 등이 적법한 절차로 요구하는 경우에는 관련 법령에 따릅니다.</p>
-
-        <h3>5. 광고 및 쿠키 (제3자 공급업체)</h3>
-        <p>사이트는 운영 비용을 마련하기 위해 제3자 광고 및 제휴 프로그램을 이용할 수 있으며, 해당 사업자는 쿠키를 사용할 수 있습니다.</p>
-        <ul>
-          <li><strong>Google AdSense:</strong> 사이트는 Google AdSense를 통해 광고를 게재할 수 있습니다. 제3자 공급업체(Google 포함)는 이용자의 이전 방문 기록을 바탕으로 광고를 게재하기 위해 쿠키를 사용합니다. Google은 광고 쿠키를 사용하여 본 사이트 또는 다른 사이트의 방문 기록을 기반으로 광고를 제공합니다. 이용자는 <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener noreferrer">Google 광고 설정</a>에서 맞춤 광고를 해제할 수 있으며, <a href="https://www.aboutads.info" target="_blank" rel="noopener noreferrer">www.aboutads.info</a>에서 제3자 공급업체의 맞춤 광고용 쿠키 사용을 옵트아웃할 수 있습니다. 브라우저 설정에서 쿠키를 거부하거나 삭제할 수 있으며, 이 경우 일부 화면 표시에 제한이 있을 수 있습니다.</li>
-          <li><strong>쿠팡 파트너스:</strong> 사이트의 추천 링크를 통해 상품을 구매할 경우, 운영자는 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받을 수 있습니다. 해당 고지 문구는 추천 영역에 표시합니다.</li>
-          <li>향후 방문 통계 분석 도구(예: Google Analytics)를 도입하는 경우, 도입 전에 본 방침을 개정하여 안내합니다.</li>
-        </ul>
-
-        <h3>6. 이용자의 권리와 행사 방법</h3>
-        <ul>
-          <li>이용자는 브라우저 설정에서 쿠키 저장을 거부하거나, 브라우저 개발자 도구의 저장 공간(Local Storage) 또는 브라우저 방문 기록 삭제를 통해 학습 기록을 언제든지 삭제할 수 있습니다.</li>
-          <li>문의 이메일로 수집된 정보의 열람·정정·삭제를 요청할 수 있으며, 사이트는 지체 없이 조치합니다.</li>
-        </ul>
-
-        <h3>7. 아동의 개인정보</h3>
-        <p>사이트는 만 14세 미만 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
-
-        <h3>8. 개인정보 보호 문의처</h3>
-        <p>개인정보 처리에 관한 문의는 아래 연락처로 보내 주세요.</p>
-        <ul>
-          <li>운영자 이메일: <strong><a href="mailto:hansunok@gmail.com">hansunok@gmail.com</a></strong></li>
-        </ul>
-
-        <h3>9. 방침의 변경</h3>
-        <p>본 방침이 변경되는 경우 시행일과 변경 내용을 본 페이지에 게시합니다. 중요한 변경이 있는 경우 사이트 화면을 통해 알릴 수 있습니다.</p>
-      </section>
     </section>
 
-    <!-- =======================================================
-         사이트 내부 연결 (함께 보면 좋은 페이지)
-         ======================================================= -->
-    <nav class="site-links card" aria-labelledby="site-links-title">
-      <h2 id="site-links-title">함께 보면 좋은 페이지</h2>
-      <p>전기기능사 필기 준비에 도움이 되는 글틈의 다른 학습 페이지로 바로 이동하세요.</p>
-      <div class="site-link-row">
-        <a class="site-link is-home" href="./">
-          <strong>글틈 홈 →</strong>
-          <span>독서·글쓰기 앱 글틈과 학습 자료 모음</span>
-        </a>
-        <a class="site-link" href="exam_elec_2027_schedule.html">
-          <strong>2027 전기기능사 시험일정·공부법</strong>
-          <span>원서접수 일정과 필기·실기 합격 공부법</span>
-        </a>
-        <a class="site-link" href="exam_elec_formulas.html">
-          <strong>전기이론·전기기기 핵심 공식</strong>
-          <span>계산 문제에 자주 쓰는 공식 한 페이지 정리</span>
-        </a>
-        <a class="site-link" href="exam_elec_kec.html">
-          <strong>KEC 전기설비기술기준 정리</strong>
-          <span>전압 구분·접지·보호·절연 기준 총정리</span>
-        </a>
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <ul class="footer-links">
+          <li><a href="https://sites.google.com/view/geultteum" rel="noopener noreferrer">개인정보처리방침</a></li>
+          <li>문의: <a href="mailto:hansunok@gmail.com">hansunok@gmail.com</a></li>
+        </ul>
+        <p class="footer-copy">© 2026 글틈 · Sunok Han</p>
       </div>
-    </nav>
+    </footer>
 
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <div class="footer-links">
-        <a href="#quiz" data-action="switch-tab" data-tab="quiz">모의고사 풀기</a>
-        <a href="#formulas" data-action="switch-tab" data-tab="formulas">핵심 공식 정리</a>
-        <a href="#about" data-action="switch-tab" data-tab="about">사이트 안내 · 개인정보처리방침</a>
-      </div>
-      <nav class="footer-links" aria-label="함께 보면 좋은 페이지">
-        <a href="./">글틈 홈</a>
-        <a href="exam_elec.html">전기기능사 CBT 모의고사</a>
-        <a href="exam_elec_2027_schedule.html">2027 전기기능사 시험일정·공부법</a>
-        <a href="exam_elec_formulas.html">전기이론·전기기기 핵심 공식</a>
-        <a href="exam_elec_kec.html">KEC 전기설비기술기준 정리</a>
-      </nav>
-      <p>© 2026 전기기능사 CBT · 학습용 연습 사이트 · 한국산업인력공단(Q-net) 및 대한전기협회와 무관합니다.</p>
-      <p>문의: <a href="mailto:hansunok@gmail.com">hansunok@gmail.com</a></p>
-    </div>
-  </footer>
-
-  <div id="toast" class="toast" role="status" aria-live="polite"></div>
-
-  <script>
-    'use strict';
-
-    /* ==========================================================
-       설정 (배포 전에 이 영역만 바꾸면 됩니다)
-       ========================================================== */
-    var CONFIG = {
-      adsEnabled: true,            // false로 바꾸면 모든 광고 자리(.ad-slot)가 숨겨집니다.
-      adsenseClient: 'ca-pub-9185416760411328',
-      passScore: 60,               // 합격 기준 (100점 환산)
-      secondsPerQuestion: 60,      // 1문항당 제한시간(초) — 실제 시험과 동일하게 1문항 1분
-      storageKeyWrongs: 'electrician-cbt:wrongs:v1'
-    };
-
-    var SUBJECTS = [
-      { key: 'theory', name: '전기이론' },
-      { key: 'machine', name: '전기기기' },
-      { key: 'facility', name: '전기설비기술기준' }
-    ];
-
-    /* ==========================================================
-       문제 데이터 (60문항 — 과목당 20문항, 모두 이 사이트용 창작 연습문제)
-       answer: 0~3 (0=①, 1=②, 2=③, 3=④)
-       ========================================================== */
-    var FIG_Q1 = [
-      '<svg class="circuit-svg" viewBox="0 0 520 240" role="img" aria-label="12V 전원에 4옴 저항이 직렬로, 6옴과 3옴 저항이 병렬로 연결된 회로도" xmlns="http://www.w3.org/2000/svg">',
-      '  <g fill="none" stroke="#1f3b6e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">',
-      '    <path d="M60 45 H130"/>',
-      '    <rect x="130" y="29" width="90" height="32" rx="2" fill="#ffffff"/>',
-      '    <path d="M220 45 H450"/>',
-      '    <path d="M350 45 V95"/><rect x="338" y="95" width="24" height="50" rx="2" fill="#ffffff"/><path d="M350 145 V200"/>',
-      '    <path d="M450 45 V95"/><rect x="438" y="95" width="24" height="50" rx="2" fill="#ffffff"/><path d="M450 145 V200"/>',
-      '    <path d="M60 45 V108"/>',
-      '    <path d="M40 108 H80"/>',
-      '    <path d="M50 124 H70" stroke-width="5"/>',
-      '    <path d="M60 124 V200"/>',
-      '    <path d="M60 200 H450"/>',
-      '  </g>',
-      '  <circle cx="350" cy="45" r="4.5" fill="#1f3b6e"/>',
-      '  <circle cx="350" cy="200" r="4.5" fill="#1f3b6e"/>',
-      '  <text x="175" y="22" text-anchor="middle" class="svg-label">4 Ω</text>',
-      '  <text x="372" y="124" class="svg-label">6 Ω</text>',
-      '  <text x="472" y="124" class="svg-label">3 Ω</text>',
-      '  <text x="18" y="122" text-anchor="middle" class="svg-label">12 V</text>',
-      '  <text x="88" y="112" class="svg-label svg-plus">+</text>',
-      '  <text x="88" y="136" class="svg-label svg-minus">−</text>',
-      '</svg>'
-    ].join('');
-
-    var QUESTIONS = [
-      /* ---------------- 전기이론 (20문항) ---------------- */
-      {
-        id: 'th-01',
-        subject: '전기이론',
-        subjectKey: 'theory',
-        title: '직병렬 혼합 회로의 합성저항',
-        question: '그림과 같이 12 V 전원에 4 Ω 저항이 직렬로, 그 뒤에 6 Ω과 3 Ω 저항이 병렬로 연결되어 있다. 전원에서 흐르는 전체 전류는 몇 A인가?',
-        figure: FIG_Q1,
-        options: ['0.5 A', '1 A', '2 A', '4 A'],
-        answer: 2,
-        explanation: [
-          '① 먼저 병렬부분(6 Ω ∥ 3 Ω)의 합성저항을 구합니다. 1/R<sub>p</sub> = 1/6 + 1/3 = 1/2 이므로 R<sub>p</sub> = 2 Ω입니다. (곱을 합으로 나누는 R<sub>p</sub> = (6×3)/(6+3) = 2 Ω을 써도 같습니다.)',
-          '② 직렬부분 4 Ω을 더하면 전체 합성저항은 R = 4 + 2 = 6 Ω입니다.',
-          '③ 옴의 법칙에 따라 I = V/R = 12/6 = 2 A입니다.',
-          '④ 확인: 병렬부분의 전압은 2 A × 2 Ω = 4 V이고, 6 Ω에는 4/6 ≈ 0.67 A, 3 Ω에는 4/3 ≈ 1.33 A가 흘러 합이 2 A가 됩니다.'
-        ],
-        formulas: [
-          '직렬 합성저항: R = R₁ + R₂ + ⋯',
-          '병렬 합성저항: 1/R = 1/R₁ + 1/R₂ + ⋯ (2개일 때 R₁R₂/(R₁+R₂))',
-          '옴의 법칙: V = I R [V],  I = V / R [A]'
-        ],
-        tip: '병렬 합성저항은 가장 작은 저항(3 Ω)보다 작아져야 합니다. 2 Ω &lt; 3 Ω이므로 계산 실수를 바로 잡을 수 있습니다.'
-      },
-      {
-        id: 'th-02',
-        subject: '전기이론',
-        subjectKey: 'theory',
-        title: '연동선의 저항과 전압강하',
-        question: '고유저항이 1/58 Ω·mm²/m인 연동선 100 m를 단면적 2.5 mm²로 시설하여 10 A의 전류를 흘렸다. 이 전선 1가닥에서 생기는 전압강하는 약 몇 V인가?',
-        options: ['3.45 V', '6.9 V', '13.8 V', '17.2 V'],
-        answer: 1,
-        explanation: [
-          '① 전선의 저항은 R = ρ · l / A = (1/58) × 100 / 2.5 입니다. 100/2.5 = 40 이므로 R = 40/58 ≈ 0.6897 Ω입니다.',
-          '② 전압강하 V = I · R = 10 × 0.6897 ≈ 6.9 V입니다.',
-          '③ 선택지 ③의 13.8 V는 왕복 2가닥(2IR = 2 × 6.9 V)으로 계산한 값입니다. 문제는 “이 전선 1가닥”의 전압강하를 묻고 있으므로 6.9 V가 정답입니다.'
-        ],
-        formulas: [
-          'R = ρ · l / A [Ω]  (ρ: 고유저항 [Ω·mm²/m], l: 길이 [m], A: 단면적 [mm²])',
-          '연동선 고유저항 ρ = 1/58 ≈ 0.0172 Ω·mm²/m',
-          '전압강하 V = I R [V]  (참고: 단상 2선식 2IR, 3상 3선식 √3IR)'
-        ],
-        tip: '1가닥 전압강하인지, 부하까지 왕복(2가닥) 전압강하인지부터 확인하세요. 단상 2선식은 2IR, 3상 3선식은 √3IR입니다.'
-      },
-      {
-        id: 'th-03',
-        subject: '전기이론',
-        subjectKey: 'theory',
-        title: '콘덴서 직렬 합성과 축적 전하',
-        question: '정전용량이 각각 3 μF, 6 μF인 두 콘덴서를 직렬로 연결하여 양단에 100 V의 직류전압을 가하였다. 이 회로에 축적되는 전하량은?',
-        options: ['0.5×10⁻⁴ C', '1×10⁻⁴ C', '1.5×10⁻⁴ C', '2×10⁻⁴ C'],
-        answer: 3,
-        explanation: [
-          '① 직렬 합성 정전용량은 저항의 병렬 공식과 같은 꼴입니다. 1/C = 1/3 + 1/6 = 1/2 이므로 C = 2 μF입니다. (C = (3×6)/(3+6) = 2 μF)',
-          '② Q = C · V = 2×10⁻⁶ F × 100 V = 2×10⁻⁴ C입니다. (200 μC)',
-          '③ 직렬 연결에서는 두 콘덴서에 같은 전하 Q가 축적됩니다. 각 콘덴서의 전압은 V₁ = Q/C₁ = 200 μC / 3 μF ≈ 66.7 V, V₂ = Q/C₂ = 200 μC / 6 μF ≈ 33.3 V로 합이 100 V가 됩니다.'
-        ],
-        formulas: [
-          '콘덴서 직렬: 1/C = 1/C₁ + 1/C₂ + ⋯',
-          '콘덴서 병렬: C = C₁ + C₂ + ⋯',
-          'Q = C V [C],  W = ½ C V² = ½ Q V [J]'
-        ],
-        tip: '저항은 직렬이 합·병렬이 역수, 콘덴서는 직렬이 역수·병렬이 합입니다. 서로 반대라고 기억하세요.'
-      },
-      {
-        id: 'th-04',
-        subject: '전기이론',
-        subjectKey: 'theory',
-        title: 'RLC 직렬회로의 임피던스와 역률',
-        question: 'R = 8 Ω, X<sub>L</sub> = 10 Ω, X<sub>C</sub> = 4 Ω인 RLC 직렬회로에 교류전압을 가하였다. 이 회로의 역률은?',
-        options: ['0.5', '0.6', '0.8', '1.0'],
-        answer: 2,
-        explanation: [
-          '① 합성 리액턴스 X = X<sub>L</sub> − X<sub>C</sub> = 10 − 4 = 6 Ω입니다.',
-          '② 임피던스 Z = √(R² + X²) = √(8² + 6²) = √100 = 10 Ω입니다.',
-          '③ 역률 cosθ = R/Z = 8/10 = 0.8 (80 %)입니다.',
-          '④ X<sub>L</sub> > X<sub>C</sub>인 유도성 회로이므로 전류는 전압보다 θ = arctan(6/8) ≈ 36.9° 뒤집니다. 전압이 100 V라면 I = V/Z = 10 A, 유효전력 P = V I cosθ = 100 × 10 × 0.8 = 800 W입니다.'
-        ],
-        formulas: [
-          'X<sub>L</sub> = 2πfL [Ω],  X<sub>C</sub> = 1/(2πfC) [Ω]',
-          'Z = √(R² + (X<sub>L</sub> − X<sub>C</sub>)²) [Ω],  I = V / Z [A]',
-          '역률 cosθ = R / Z,  P = V I cosθ [W]'
-        ],
-        tip: 'X<sub>L</sub> > X<sub>C</sub>이면 유도성(전류가 전압보다 뒤짐), X<sub>C</sub> > X<sub>L</sub>이면 용량성(전류가 전압보다 앞섬)입니다.'
-      },
-      {
-        id: 'th-05',
-        subject: '전기이론',
-        subjectKey: 'theory',
-        title: '평형 3상 회로의 유효전력',
-        question: '평형 3상 부하에 선간전압 380 V, 선전류 10 A, 역률 0.8인 교류를 공급할 때 소비되는 유효전력은 약 몇 kW인가? (√3 = 1.732로 계산)',
-        options: ['3.04 kW', '3.80 kW', '5.27 kW', '6.58 kW'],
-        answer: 2,
-        explanation: [
-          '① 평형 3상 유효전력은 P = √3 · V<sub>L</sub> · I<sub>L</sub> · cosθ입니다. (V<sub>L</sub>: 선간전압, I<sub>L</sub>: 선전류)',
-          '② P = 1.732 × 380 × 10 × 0.8 = 5,265.28 W ≈ 5.27 kW입니다.',
-          '③ 선택지 ①의 3.04 kW는 √3을 곱하지 않고 380 × 10 × 0.8로 계산한 값(단상 전력 공식)이고, 선택지 ④의 6.58는 유효전력이 아니라 피상전력 S = √3 × 380 × 10 ≈ 6.58 kVA입니다.',
-          '④ 무효전력 Q = √3 × 380 × 10 × 0.6 ≈ 3.95 kvar이고, S = √(P² + Q²) 관계도 성립합니다.'
-        ],
-        formulas: [
-          'Y결선: V<sub>L</sub> = √3 V<sub>p</sub>, I<sub>L</sub> = I<sub>p</sub>  /  Δ결선: V<sub>L</sub> = V<sub>p</sub>, I<sub>L</sub> = √3 I<sub>p</sub>',
-          '3상 유효전력 P = √3 V<sub>L</sub> I<sub>L</sub> cosθ [W]',
-          '피상전력 S = √3 V<sub>L</sub> I<sub>L</sub> [VA],  무효전력 Q = √3 V<sub>L</sub> I<sub>L</sub> sinθ [var]'
-        ],
-        tip: '“선간전압 · 선전류”가 주어지면 Y결선이든 Δ결선이든 P = √3 V<sub>L</sub> I<sub>L</sub> cosθ 하나로 계산합니다.'
-      },
-
-      {
-        id: 'th-06',
-        subject: '전기이론',
-        subjectKey: 'theory',
-        title: '테브난 등가회로의 등가전압과 등가저항',
-        question: '20 V의 직류전원에 4 Ω과 6 Ω 저항이 직렬로 연결되어 있고, 6 Ω 저항의 양단을 단자 a, b로 끌어냈다. 단자 a-b에서 본 테브난 등가전압 V<sub>th</sub>와 등가저항 R<sub>th</sub>는?',
-        options: [
-          '12 V, 2.4 Ω',
-          '20 V, 4 Ω',
-          '12 V, 4 Ω',
-          '8 V, 2.4 Ω'
-        ],
-        answer: 0,
-        explanation: [
-          '① 테브난 등가전압 V<sub>th</sub>는 단자 a-b를 개방했을 때의 전압입니다. 이때 회로에는 20 V ÷ (4 + 6) Ω = 2 A가 흐르므로 6 Ω 양단 전압은 V<sub>th</sub> = 2 A × 6 Ω = 12 V입니다. (전압분배 20 × 6/10 = 12 V로 계산해도 같습니다.)',
-          '② 테브난 등가저항 R<sub>th</sub>는 전원을 단락(0 V)시키고 a-b에서 본 저항입니다. 4 Ω과 6 Ω이 병렬이 되므로 R<sub>th</sub> = (4 × 6)/(4 + 6) = 2.4 Ω입니다.',
-          '③ 확인: 여기에 3 Ω 부하를 연결하면 부하전류 I = 12 / (2.4 + 3) = 2.22 A입니다.',
-          '④ 선택지 ②는 전원과 직렬저항(4 Ω)을 그대로 쓴 값이고, 선택지 ④의 8 V는 4 Ω 양단 전압(20 − 12)입니다.'
-        ],
-        formulas: [
-          '테브난 등가전압 V<sub>th</sub>: 부하를 뗀 단자 전압(개방전압) [V]',
-          '테브난 등가저항 R<sub>th</sub>: 전원을 단락하고 단자에서 본 합성저항 [Ω]',
-          '부하전류 I = V<sub>th</sub> / (R<sub>th</sub> + R<sub>L</sub>) [A]'
-        ],
-        tip: '등가저항을 구할 때는 “전원은 단락, 전류원은 개방”으로 놓고 봅니다. 직렬로 보이던 저항이 단자에서 보면 병렬이 되는 경우가 많습니다.'
-      },
-      {
-        id: 'th-07',
-        subject: '전기이론',
-        subjectKey: 'theory',
-        title: '콘덴서에 축적되는 정전에너지',
-        question: '정전용량 100 μF인 콘덴서에 200 V의 전압을 가하여 완전히 충전하였다. 이 콘덴서에 축적된 정전에너지는?',
-        options: [
-          '1 J',
-          '2 J',
-          '4 J',
-          '8 J'
-        ],
-        answer: 1,
-        explanation: [
-          '① 정전에너지 W = ½ C V²입니다. C = 100 μF = 100 × 10⁻⁶ F = 1×10⁻⁴ F, V = 200 V입니다.',
-          '② W = ½ × 1×10⁻⁴ × 200² = ½ × 1×10⁻⁴ × 4×10⁴ = 2 J입니다.',
-          '③ 선택지 ③의 4 J은 ½을 빠뜨린 C V² 값입니다.',
-          '④ 참고로 축적 전하량은 Q = C V = 1×10⁻⁴ × 200 = 0.02 C(20 mC)이고, W = ½ Q V로 계산해도 ½ × 0.02 × 200 = 2 J입니다.'
-        ],
-        formulas: [
-          '정전에너지 W = ½ C V² [J]',
-          '축적 전하 Q = C V [C]',
-          'W = ½ Q V = Q² / (2C) [J]'
-        ],
-        tip: '콘덴서 에너지에는 반드시 ½이 붙습니다. μF은 10⁻⁶ F로 바꾸어 대입하세요.'
-      },
-      {
-        id: 'th-08',
-        subject: '전기이론',
-        subjectKey: 'theory',
-        title: '코일에 저장되는 자기 에너지',
-        question: '인덕턴스 0.5 H인 코일에 4 A의 직류전류를 흘렸을 때 코일에 저장되는 자기 에너지는?',
-        options: [
-          '1 J',
-          '2 J',
-          '4 J',
-          '8 J'
-        ],
-        answer: 2,
-        explanation: [
-          '① 코일에 저장되는 자기 에너지는 W = ½ L I² [J]입니다. (L: 인덕턴스 [H], I: 전류 [A])',
-          '② W = ½ × 0.5 × 4² = ½ × 0.5 × 16 = 4 J입니다.',
-          '③ 선택지 ④의 8 J은 ½을 빠뜨린 L I² 값(= 0.5 × 16 = 8 J)입니다.',
-          '④ 콘덴서의 정전에너지 W = ½ C V²와 형태가 같으니 “½ × (L 또는 C) × (I 또는 V)²”로 함께 기억하세요.'
-        ],
-        formulas: [
-          '자기 에너지 W = ½ L I² [J]',
-          '인덕턴스 L = μ N² A / l [H]',
-          '정전에너지 W = ½ C V² [J] (비교)'
-        ],
-        tip: 'L은 I²에, C는 V²에 비례합니다. 전류·전압을 2배로 하면 에너지는 4배가 됩니다.'
-      },
-      {
-        id: 'th-09',
-        subject: '전기이론',
-        subjectKey: 'theory',
-        title: '코일의 유도 리액턴스',
-        question: '주파수 60 Hz 교류전원에 인덕턴스 100 mH인 코일을 접속했을 때 이 코일의 유도 리액턴스는 약 몇 Ω인가? (π = 3.14로 계산)',
-        options: [
-          '18.85 Ω',
-          '31.4 Ω',
-          '377 Ω',
-          '37.7 Ω'
-        ],
-        answer: 3,
-        explanation: [
-          '① 유도 리액턴스 X<sub>L</sub> = 2πfL [Ω]입니다. L = 100 mH = 0.1 H입니다.',
-          '② X<sub>L</sub> = 2 × 3.14 × 60 × 0.1 = 37.68 ≈ 37.7 Ω입니다. (2πf = 377 rad/s)',
-          '③ 선택지 ①의 18.85 Ω은 2를 빠뜨린 πfL, 선택지 ②의 31.4 Ω은 주파수를 50 Hz로 잘못 넣은 값, 선택지 ③의 377 Ω은 L = 1 H로 잘못 넣은 값입니다.',
-          '④ 같은 전압에서 주파수가 높아지면 X<sub>L</sub>은 커져 전류가 작아집니다.'
-        ],
-        formulas: [
-          '유도 리액턴스 X<sub>L</sub> = 2πfL [Ω]',
-          '용량 리액턴스 X<sub>C</sub> = 1/(2πfC) [Ω]',
-          '인덕턴스 L = μ N² A / l [H]'
-        ],
-        tip: 'mH는 10⁻³ H로 바꾸어 대입하세요. 60 Hz에서 2πf ≈ 377이라 계산이 빠릅니다.'
-      },
-      {
-        id: 'th-10',
-        subject: '전기이론',
-        subjectKey: 'theory',
-        title: 'RLC 직렬회로의 공진 주파수',
-        question: '인덕턴스 0.1 H인 코일과 정전용량 10 μF인 콘덴서로 직렬회로를 만들었다. 이 회로가 공진하는 주파수는 약 몇 Hz인가? (π = 3.14로 계산)',
-        options: [
-          '159 Hz',
-          '100 Hz',
-          '318 Hz',
-          '1,000 Hz'
-        ],
-        answer: 0,
-        explanation: [
-          '① 공진 주파수 f = 1 / (2π√(LC))입니다.',
-          '② L C = 0.1 × 10×10⁻⁶ = 1×10⁻⁶이고 √(LC) = 1×10⁻³입니다.',
-          '③ f = 1 / (2 × 3.14 × 1×10⁻³) = 159.2 ≈ 159 Hz입니다. (각속도 ω = 1/√(LC) = 1,000 rad/s, f = ω/2π)',
-          '④ 선택지 ②의 100 Hz는 2π를 빠뜨린 1/√(LC) 값을 Hz처럼 쓴 것, 선택지 ③의 318 Hz는 2π 대신 π만 곱한 값입니다.'
-        ],
-        formulas: [
-          '직렬 공진 주파수 f = 1 / (2π√(LC)) [Hz]',
-          '공진 각속도 ω₀ = 1 / √(LC) [rad/s]',
-          '공진 조건 X<sub>L</sub> = X<sub>C</sub> (2πfL = 1/2πfC)'
-        ],
-        tip: '공진에서는 X<sub>L</sub> = X<sub>C</sub>가 되어 임피던스가 R만 남고(최소), 전류는 최대·역률은 1이 됩니다.'
-      },
-      {
-        id: 'th-11',
-        subject: '전기이론',
-        subjectKey: 'theory',
-        title: '유효전력과 피상전력으로 구하는 무효전력',
-        question: '어떤 교류 부하의 유효전력이 8 kW, 피상전력이 10 kVA일 때 이 부하의 무효전력은?',
-        options: [
-          '2 kvar',
-          '6 kvar',
-          '8 kvar',
-          '10 kvar'
-        ],
-        answer: 1,
-        explanation: [
-          '① 피상전력 S, 유효전력 P, 무효전력 Q 사이에는 S = √(P² + Q²) 관계가 있습니다. (전력삼각형)',
-          '② Q = √(S² − P²) = √(10² − 8²) = √(100 − 64) = √36 = 6 kvar입니다.',
-          '③ 역률은 cosθ = P/S = 8/10 = 0.8(80 %)이고, sinθ = 0.6이므로 Q = S sinθ = 10 × 0.6 = 6 kvar로 계산해도 같습니다.',
-          '④ 선택지 ①의 2 kvar은 10 − 8로 그냥 뺀 값(√를 하지 않은 것)입니다.'
-        ],
-        formulas: [
-          'S = √(P² + Q²) [VA]',
-          'P = S cosθ [W], Q = S sinθ [var]',
-          '역률 cosθ = P / S × 100 [%]'
-        ],
-        tip: '6-8-10, 3-4-5 숫자 조합이 자주 나옵니다. 피상전력이 가장 큰 빗변입니다.'
-      },
-      {
-        id: 'th-12',
-        subject: '전기이론',
-        subjectKey: 'theory',
-        title: 'Y결선의 선간전압과 상전압',
-        question: '대칭 3상 Y결선 회로에서 선간전압이 380 V일 때 상전압은 약 몇 V인가? (√3 = 1.732로 계산)',
-        options: [
-          '110 V',
-          '190 V',
-          '220 V',
-          '660 V'
-        ],
-        answer: 2,
-        explanation: [
-          '① Y결선에서는 선간전압 V<sub>L</sub>이 상전압 V<sub>p</sub>의 √3배입니다. V<sub>L</sub> = √3 V<sub>p</sub>',
-          '② 따라서 V<sub>p</sub> = V<sub>L</sub> / √3 = 380 / 1.732 ≈ 219.4 V ≈ 220 V입니다.',
-          '③ 우리가 흔히 쓰는 3상 4선식 380 V(선간전압)에서 대지전압이 220 V가 되는 이유가 바로 이 Y결선 관계입니다.',
-          '④ 선택지 ④의 660 V는 선간전압에 √3을 곱한 값(Δ결선과 혼동)입니다.'
-        ],
-        formulas: [
-          'Y결선: V<sub>L</sub> = √3 V<sub>p</sub>, I<sub>L</sub> = I<sub>p</sub>',
-          'Δ결선: V<sub>L</sub> = V<sub>p</sub>, I<sub>L</sub> = √3 I<sub>p</sub>',
-          '3상 전력 P = √3 V<sub>L</sub> I<sub>L</sub> cosθ [W]'
-        ],
-        tip: 'Y결선은 “전압이 √3 차이”, Δ결선은 “전류가 √3 차이”입니다. 380/√3 ≈ 220 V를 그대로 기억하세요.'
-      },
-      {
-        id: 'th-13',
-        subject: '전기이론',
-        subjectKey: 'theory',
-        title: '전열선의 발생 열량(줄의 법칙)',
-        question: '저항 20 Ω인 전열선에 5 A의 전류를 1분간 흘렸을 때 발생하는 열량은 약 몇 cal인가? (1 J = 0.24 cal로 계산)',
-        options: [
-          '1,200 cal',
-          '3,000 cal',
-          '6,000 cal',
-          '7,200 cal'
-        ],
-        answer: 3,
-        explanation: [
-          '① 줄의 법칙에 따라 발생 열량(전기에너지) H = I² R t [J]입니다. t는 초 단위이므로 1분 = 60초입니다.',
-          '② H = 5² × 20 × 60 = 25 × 20 × 60 = 30,000 J입니다.',
-          '③ cal로 바꾸면 30,000 × 0.24 = 7,200 cal입니다. (1 cal = 4.2 J로 나누어도 30,000 ÷ 4.2 ≈ 7,143 cal로 비슷합니다.)',
-          '④ 선택지 ③의 6,000 cal은 시간을 60초가 아닌 50초로 넣었을 때(25,000 J × 0.24) 나오는 값입니다.'
-        ],
-        formulas: [
-          '줄의 법칙 H = I² R t [J]',
-          'H = 0.24 I² R t [cal] (1 J ≈ 0.24 cal)',
-          '1 kWh = 3.6×10⁶ J'
-        ],
-        tip: '시간 t는 반드시 “초”로 넣습니다. 1분 = 60초, 1시간 = 3,600초. 열량은 전류의 제곱에 비례합니다.'
-      },
-      {
-        id: 'th-14',
-        subject: '전기이론',
-        subjectKey: 'theory',
-        title: '자계 속 도체가 받는 전자력',
-        question: '자속밀도 0.5 T인 균일한 자계 속에 길이 0.4 m의 도체를 자계와 직각으로 놓고 10 A의 전류를 흘렸다. 이 도체가 받는 전자력의 크기는?',
-        options: [
-          '2 N',
-          '4 N',
-          '5 N',
-          '20 N'
-        ],
-        answer: 0,
-        explanation: [
-          '① 전자력 F = B I l sinθ [N]입니다. (B: 자속밀도 [T], I: 전류 [A], l: 도체 길이 [m], θ: 도체와 자계가 이루는 각)',
-          '② 도체가 자계와 직각이므로 sin90° = 1이고, F = 0.5 × 10 × 0.4 = 2 N입니다.',
-          '③ 선택지 ②의 4 N은 자속밀도 B를 빼고 I × l만 계산한 값(10 × 0.4), 선택지 ③의 5 N은 도체 길이 l을 빼고 B × I만 계산한 값(0.5 × 10)입니다.',
-          '④ 선택지 ④의 20 N은 길이 0.4 m를 4 m로 잘못 넣었을 때(0.5 × 10 × 4)의 값입니다. 힘의 방향은 플레밍의 왼손 법칙(전동기 원리)으로 구합니다.'
-        ],
-        formulas: [
-          '전자력 F = B I l sinθ [N]',
-          '자속밀도 B = Φ / A [T] (1 T = 1 Wb/m²)',
-          '플레밍 왼손 법칙: 전자력의 방향'
-        ],
-        tip: '전자력(전동기)은 왼손, 유도기전력(발전기)은 오른손입니다. 도체 길이는 m 단위로 넣으세요.'
-      },
-      {
-        id: 'th-15',
-        subject: '전기이론',
-        subjectKey: 'theory',
-        title: '자속 변화에 따른 유도기전력',
-        question: '권수 500회의 코일을 통과하는 자속이 0.2초 동안 0.02 Wb에서 0.01 Wb로 감소하였다. 이때 코일에 유도되는 기전력의 크기는?',
-        options: [
-          '0.05 V',
-          '25 V',
-          '50 V',
-          '100 V'
-        ],
-        answer: 1,
-        explanation: [
-          '① 유도기전력의 크기는 패러데이의 법칙으로 e = N · ΔΦ / Δt [V]입니다. (N: 코일의 권수, ΔΦ: 자속의 변화량, Δt: 걸린 시간)',
-          '② 자속 변화량은 ΔΦ = 0.02 − 0.01 = 0.01 Wb이고, Δt = 0.2초입니다.',
-          '③ e = 500 × 0.01 / 0.2 = 25 V입니다.',
-          '④ 선택지 ①의 0.05 V는 권수 N을 곱하지 않은 값(0.01/0.2), 선택지 ②의 50 V는 변화량 대신 변화 전 자속 0.02 Wb를 그대로 넣은 값(500 × 0.02 / 0.2)입니다.'
-        ],
-        formulas: [
-          '유도기전력 e = −N ΔΦ / Δt [V]',
-          'ΔΦ는 “나중 자속 − 처음 자속”의 변화량 [Wb]',
-          '렌츠의 법칙: 유도기전력은 자속 변화를 방해하는 방향'
-        ],
-        tip: '“감소했다”고 나와 있으면 ΔΦ는 작아진 값(음수)입니다. 크기만 물을 때는 절댓값으로 계산합니다.'
-      },
-      {
-        id: 'th-16',
-        subject: '전기이론',
-        subjectKey: 'theory',
-        title: '콘덴서 병렬 연결의 합성용량과 전하량',
-        question: '정전용량이 각각 2 μF, 3 μF인 두 콘덴서를 병렬로 연결하여 양단에 100 V의 전압을 가하였다. 합성 정전용량과 전체 축적 전하량은?',
-        options: [
-          '1.2 μF, 1.2×10⁻⁴ C',
-          '5 μF, 2×10⁻⁴ C',
-          '5 μF, 2.5×10⁻⁴ C',
-          '5 μF, 5×10⁻⁴ C'
-        ],
-        answer: 3,
-        explanation: [
-          '① 콘덴서를 병렬로 연결하면 합성 정전용량은 두 용량의 합입니다. C = C₁ + C₂ = 2 + 3 = 5 μF입니다.',
-          '② 병렬 연결에서는 두 콘덴서에 같은 전압 100 V가 가해지므로 전체 전하량은 Q = C V = 5×10⁻⁶ F × 100 V = 5×10⁻⁴ C입니다.',
-          '③ 각각의 전하량은 Q₁ = 2 μF × 100 V = 2×10⁻⁴ C, Q₂ = 3 μF × 100 V = 3×10⁻⁴ C이고 합이 5×10⁻⁴ C가 됩니다.',
-          '④ 선택지 ①의 1.2 μF은 직렬로 연결했을 때의 합성용량(2×3/(2+3) = 1.2 μF)입니다. 선택지 ②·③은 일부 콘덴서의 전하량만 쓴 값입니다.'
-        ],
-        formulas: [
-          '콘덴서 병렬: C = C₁ + C₂ + ⋯',
-          '콘덴서 직렬: 1/C = 1/C₁ + 1/C₂ + ⋯ (두 개면 C₁C₂/(C₁+C₂))',
-          'Q = C V [C],  W = ½ C V² [J]'
-        ],
-        tip: '병렬은 전압이 공통이므로 전하량이 용량에 비례해 나뉩니다. 콘덴서의 병렬·직렬은 저항과 반대라고 기억하세요.'
-      },
-      {
-        id: 'th-17',
-        subject: '전기이론',
-        subjectKey: 'theory',
-        title: '전열기의 저항',
-        question: '220 V의 전압을 가했을 때 1,000 W의 전력을 소비하는 전열기의 저항은?',
-        options: [
-          '48.4 Ω',
-          '24.2 Ω',
-          '96.8 Ω',
-          '4.84 Ω'
-        ],
-        answer: 0,
-        explanation: [
-          '① 전력 P = V² / R 이므로 저항 R = V² / P [Ω]입니다.',
-          '② R = 220² / 1,000 = 48,400 / 1,000 = 48.4 Ω입니다.',
-          '③ 전류로 풀어도 같습니다. I = P/V = 1,000/220 ≈ 4.55 A, R = V/I = 220/4.55 ≈ 48.4 Ω입니다.',
-          '④ 선택지 ②·③의 24.2 Ω, 96.8 Ω은 1/2배·2배로 계산한 값이고, 4.84 Ω은 소수점 자리를 잘못 옮긴 값입니다.'
-        ],
-        formulas: [
-          'P = V I = I² R = V² / R [W]',
-          'R = V² / P [Ω],  I = P / V [A]',
-          '옴의 법칙 V = I R [V]'
-        ],
-        tip: '전력이 주어지면 P = V²/R을 변형해 R = V²/P 한 줄로 계산할 수 있습니다. 220² = 48,400은 자주 나옵니다.'
-      },
-      {
-        id: 'th-18',
-        subject: '전기이론',
-        subjectKey: 'theory',
-        title: '내부저항이 있는 전원의 최대전력',
-        question: '기전력 12 V, 내부저항 2 Ω인 직류전원에 부하저항 2 Ω을 연결하였다. 이때 부하저항에서 소비되는 전력은?',
-        options: [
-          '9 W',
-          '18 W',
-          '36 W',
-          '72 W'
-        ],
-        answer: 1,
-        explanation: [
-          '① 회로에 흐르는 전류 I = E / (r + R) = 12 / (2 + 2) = 3 A입니다.',
-          '② 부하에서 소비되는 전력 P = I² R = 3² × 2 = 18 W입니다.',
-          '③ 부하저항 R = 내부저항 r = 2 Ω인 경우라 최대전력 조건을 만족하며, P = E²/(4r) = 144/8 = 18 W로 계산해도 같습니다.',
-          '④ 선택지 ③의 36 W는 전원이 공급하는 전체 전력(E × I = 12 × 3 = 36 W)이고, 선택지 ④의 72 W는 내부저항을 무시하고 I = 12/2 = 6 A로 계산한 값입니다.'
-        ],
-        formulas: [
-          '최대전력 조건: 부하저항 R = 내부저항 r',
-          '최대전력 P<sub>max</sub> = E² / (4r) [W]',
-          '회로전류 I = E / (r + R) [A]'
-        ],
-        tip: '“부하 소비전력”인지 “전원 전체 전력”인지 구분하세요. 최대전력은 R = r일 때이고 그 값은 E²/4r입니다.'
-      },
-      {
-        id: 'th-19',
-        subject: '전기이론',
-        subjectKey: 'theory',
-        title: '휘트스톤 브리지의 평형 조건',
-        question: '휘트스톤 브리지에서 P = 10 Ω, Q = 20 Ω, R = 15 Ω일 때 가변저항 S를 조정하여 브리지를 평형 상태로 만들려면 S는 몇 Ω이어야 하는가?',
-        options: [
-          '30 Ω',
-          '7.5 Ω',
-          '60 Ω',
-          '10 Ω'
-        ],
-        answer: 0,
-        explanation: [
-          '① 휘트스톤 브리지가 평형이면 검류계에 전류가 흐르지 않아 P : Q = R : S 가 성립합니다.',
-          '② 따라서 S = Q × R / P = 20 × 15 / 10 = 30 Ω입니다.',
-          '③ 확인: P/Q = 10/20 = 0.5, R/S = 15/30 = 0.5로 같습니다. 이때 P·S = Q·R(300 = 300)도 성립합니다.',
-          '④ 선택지 ②의 7.5 Ω은 P × R / Q로, 선택지 ③의 60 Ω은 P × Q / R로 잘못 배열한 값입니다.'
-        ],
-        formulas: [
-          '평형 조건: P / Q = R / S  (P S = Q R)',
-          '평형일 때 검류계 전류 = 0 A',
-          '미지저항 측정: S = Q R / P [Ω]'
-        ],
-        tip: '마주 보는 저항끼리 곱이 같다(P·S = Q·R)고 기억하면 식을 잊어버리지 않습니다.'
-      },
-      {
-        id: 'th-20',
-        subject: '전기이론',
-        subjectKey: 'theory',
-        title: '교류 실효값과 최댓값',
-        question: '어떤 사인파 교류전압의 실효값이 100 V일 때 이 전압의 최댓값은 약 몇 V인가? (√2 = 1.414로 계산)',
-        options: [
-          '70.7 V',
-          '100 V',
-          '200 V',
-          '141.4 V'
-        ],
-        answer: 3,
-        explanation: [
-          '① 사인파 교류에서 실효값 V = V<sub>m</sub> / √2 이므로 최댓값 V<sub>m</sub> = √2 V입니다.',
-          '② V<sub>m</sub> = 1.414 × 100 = 141.4 V입니다.',
-          '③ 참고로 평균값은 V<sub>avg</sub> = 2V<sub>m</sub>/π ≈ 0.9 × 100 = 90 V이고, 파고율 = 최댓값/실효값 = √2 ≈ 1.41, 파형률 = 실효값/평균값 ≈ 1.11입니다.',
-          '④ 선택지 ①의 70.7 V는 실효값을 √2로 나눈 값(최댓값을 실효값으로 착각)입니다.'
-        ],
-        formulas: [
-          'V<sub>m</sub> = √2 V [V] (사인파)',
-          '평균값 = 2V<sub>m</sub>/π ≈ 0.9 V [V]',
-          '파고율 = V<sub>m</sub>/V ≈ 1.41,  파형률 = V/V<sub>avg</sub> ≈ 1.11'
-        ],
-        tip: '“실효값 × √2 = 최댓값”, “실효값 × 0.9 = 평균값” 두 가지만 기억하고 방향을 확인하세요.'
-      },
-
-      /* ---------------- 전기기기 (20문항) ---------------- */
-      {
-        id: 'mc-01',
-        subject: '전기기기',
-        subjectKey: 'machine',
-        title: '변압기 권수비와 1차·2차 전류',
-        question: '권수비가 30인 단상변압기의 1차측에 6,600 V의 전압을 가하였더니 2차측 부하에 15 A의 전류가 흘렀다. 이때 1차측 전류는? (변압기 손실은 무시)',
-        options: ['0.5 A', '1.5 A', '4.5 A', '15 A'],
-        answer: 0,
-        explanation: [
-          '① 권수비 a = N₁/N₂ = V₁/V₂ 이므로 2차 전압은 V₂ = V₁/a = 6600/30 = 220 V입니다.',
-          '② 이상변압기에서는 입력과 출력이 같습니다. V₁I₁ = V₂I₂ → I₁ = V₂I₂/V₁ = (220 × 15)/6600 = 0.5 A입니다.',
-          '③ 또는 I₁ = I₂/a = 15/30 = 0.5 A입니다. 전압은 권수에 비례하지만 전류는 권수에 반비례한다는 점이 핵심입니다.'
-        ],
-        formulas: [
-          '권수비 a = N₁/N₂ = V₁/V₂ = I₂/I₁',
-          '이상변압기: V₁ I₁ = V₂ I₂',
-          '1차 환산 임피던스: Z₁ = a² Z₂'
-        ],
-        tip: '권수비 a > 1이면 강압 변압기(전압 ↓, 전류 ↑)입니다. 전압비와 전류비의 방향을 헷갈리지 마세요.'
-      },
-      {
-        id: 'mc-02',
-        subject: '전기기기',
-        subjectKey: 'machine',
-        title: '유도전동기의 동기속도와 슬립',
-        question: '전원 주파수 60 Hz, 4극 3상 유도전동기가 1,710 rpm으로 회전하고 있다. 이 전동기의 슬립은?',
-        options: ['5 %', '5.26 %', '9.5 %', '95 %'],
-        answer: 0,
-        explanation: [
-          '① 동기속도 N<sub>s</sub> = 120f/P = 120 × 60 / 4 = 1,800 rpm입니다. (P: 극수, f: 주파수 [Hz])',
-          '② 슬립 s = (N<sub>s</sub> − N)/N<sub>s</sub> = (1800 − 1710)/1800 = 90/1800 = 0.05 = 5 %입니다.',
-          '③ 선택지 ②의 5.26 %는 분모를 N(1710)으로 잘못 넣어 90/1710으로 계산한 값이고, 선택지 ④의 95 %는 슬립이 아니라 회전속도의 동기속도에 대한 비율(1710/1800)입니다.',
-          '④ 회전자 주파수는 f₂ = s·f = 0.05 × 60 = 3 Hz입니다. 슬립이 1이면 정지(기동) 상태, 0이면 동기속도입니다.'
-        ],
-        formulas: [
-          '동기속도 N<sub>s</sub> = 120 f / P [rpm]',
-          '슬립 s = (N<sub>s</sub> − N) / N<sub>s</sub>,  N = (1 − s) N<sub>s</sub>',
-          '회전자 주파수 f₂ = s f [Hz]'
-        ],
-        tip: '슬립의 분모는 항상 “동기속도”입니다. N(회전속도)으로 나누지 않도록 주의하세요.'
-      },
-      {
-        id: 'mc-03',
-        subject: '전기기기',
-        subjectKey: 'machine',
-        title: '직류발전기의 유도기전력',
-        question: '4극 파권 직류발전기가 극당 자속 0.02 Wb, 총 도체 수 400개, 회전수 1,200 rpm으로 운전할 때 유도기전력은?',
-        options: ['160 V', '320 V', '640 V', '800 V'],
-        answer: 1,
-        explanation: [
-          '① 직류발전기의 유도기전력은 E = pZΦN/(60a) [V]입니다. (p: 극수, Z: 총 도체 수, Φ: 극당 자속 [Wb], N: 회전수 [rpm], a: 병렬회로 수)',
-          '② 파권은 병렬회로 수 a = 2이므로 E = (4 × 400 × 0.02 × 1200)/(60 × 2) = 38,400/120 = 320 V입니다.',
-          '③ 선택지 ①의 160 V는 중권(a = p = 4)으로 잘못 계산한 값(분모 60 × 4 = 240)입니다. 권선법에 따라 a 값이 달라지는 점을 확인해야 합니다.'
-        ],
-        formulas: [
-          '직류발전기 유도기전력: E = p Z Φ N / (60 a) [V]',
-          '중권(직렬권): a = p,  파권: a = 2',
-          '직류전동기 토크: T = 9.55 P / N [N·m]'
-        ],
-        tip: '중권은 a = 극수, 파권은 a = 2입니다. 파권은 “2”라고만 외워도 계산에서 a를 틀리지 않습니다.'
-      },
-      {
-        id: 'mc-04',
-        subject: '전기기기',
-        subjectKey: 'machine',
-        title: '변압기의 최대효율 부하율',
-        question: '정격 50 kVA인 어떤 변압기의 철손이 200 W, 전부하 동손이 800 W이다. 이 변압기가 최대효율이 되는 부하율은?',
-        options: ['25 %', '50 %', '70.7 %', '100 %'],
-        answer: 1,
-        explanation: [
-          '① 변압기 효율 η = P₂/(P₂ + P<sub>i</sub> + P<sub>c</sub>) × 100 [%]이고, 철손 P<sub>i</sub>는 부하에 관계없이 일정하며 동손은 부하율 α의 제곱에 비례합니다. (P<sub>c</sub> = α² × 전부하 동손)',
-          '② 최대효율 조건은 철손 = 부하에서의 동손, 즉 P<sub>i</sub> = α² · P<sub>c,full</sub>입니다.',
-          '③ α = √(P<sub>i</sub> / P<sub>c,full</sub>) = √(200/800) = √0.25 = 0.5 → 50 %입니다.',
-          '④ 이때 출력은 0.5 × 50 kVA = 25 kVA, 손실은 200 W + 200 W = 400 W입니다. 역률 1이면 효율 = 25,000/(25,000 + 400) × 100 ≈ 98.4 %입니다.'
-        ],
-        formulas: [
-          '효율 η = P₂ / (P₂ + P<sub>i</sub> + P<sub>c</sub>) × 100 [%]',
-          '최대효율 조건: P<sub>i</sub> = α² P<sub>c</sub>,full  →  α = √(P<sub>i</sub> / P<sub>c</sub>,full)',
-          '부하율 α에서의 동손: P<sub>c</sub> = α² × 전부하 동손'
-        ],
-        tip: '“철손 = 동손일 때 최대효율”과 “부하율은 제곱근”을 한 묶음으로 기억하세요.'
-      },
-      {
-        id: 'mc-05',
-        subject: '전기기기',
-        subjectKey: 'machine',
-        title: '전동기의 출력과 토크',
-        question: '출력 10 kW인 전동기가 1,500 rpm으로 회전할 때 발생하는 토크는 약 몇 N·m인가?',
-        options: ['0.064 N·m', '6.37 N·m', '63.7 N·m', '95.5 N·m'],
-        answer: 2,
-        explanation: [
-          '① 출력 P [W]와 회전수 N [rpm]의 관계에서 토크 T = 60P/(2πN) ≈ 9.55 P/N [N·m]입니다.',
-          '② P = 10 kW = 10,000 W이므로 T = 9.55 × 10,000 / 1,500 = 95,500/1,500 ≈ 63.7 N·m입니다.',
-          '③ 선택지 ①의 0.064 N·m는 P를 kW(10) 그대로 대입해 단위를 틀린 값입니다. 출력은 반드시 W로 바꾸어 대입하세요.',
-          '④ 참고로 kg·m 단위로는 T = 0.974 P/N ≈ 6.49 kg·m입니다.'
-        ],
-        formulas: [
-          '토크 T = 9.55 P / N [N·m]  (P [W], N [rpm])',
-          'kg·m 단위: T = 0.974 P / N [kg·m]',
-          '직류전동기 발생토크 T ∝ Φ I<sub>a</sub> (전기자 전류에 비례)'
-        ],
-        tip: '9.55는 60/(2π)에서 나온 계수입니다. kW를 W로 바꾸는 것만 잊지 않으면 계산은 간단합니다.'
-      },
-
-      {
-        id: 'mc-06',
-        subject: '전기기기',
-        subjectKey: 'machine',
-        title: '변압기의 권수비와 2차 전압',
-        question: '권수비가 15인 단상변압기의 1차측에 3,300 V를 가하였다. 2차측에 유도되는 전압은? (변압기 손실은 무시)',
-        options: [
-          '220 V',
-          '110 V',
-          '440 V',
-          '2,200 V'
-        ],
-        answer: 0,
-        explanation: [
-          '① 권수비 a = N₁/N₂ = V₁/V₂ 이므로 V₂ = V₁ / a입니다.',
-          '② V₂ = 3,300 / 15 = 220 V입니다.',
-          '③ 이때 2차측 전류는 1차측 전류의 15배가 됩니다. 전압은 권수에 비례, 전류는 권수에 반비례합니다(I₁ = I₂ / a).',
-          '④ 선택지 ④의 2,200 V는 3,300을 1.5로 나눈 것처럼 권수비를 잘못 넣은 값입니다.'
-        ],
-        formulas: [
-          '권수비 a = N₁ / N₂ = V₁ / V₂ = I₂ / I₁',
-          'V₂ = V₁ / a [V],  I₁ = I₂ / a [A]',
-          '이상변압기: V₁ I₁ = V₂ I₂'
-        ],
-        tip: 'a > 1이면 강압(전압 ↓·전류 ↑) 변압기입니다. 3,300 V ÷ 권수비 15 = 220 V는 자주 나오는 조합입니다.'
-      },
-      {
-        id: 'mc-07',
-        subject: '전기기기',
-        subjectKey: 'machine',
-        title: '변압기의 효율',
-        question: '정격 출력 10 kVA인 단상변압기가 역률 1인 전부하에서 운전할 때 철손이 100 W, 동손이 200 W였다. 이때 변압기의 효율은 약 몇 %인가?',
-        options: [
-          '95.0 %',
-          '97.1 %',
-          '98.0 %',
-          '99.0 %'
-        ],
-        answer: 1,
-        explanation: [
-          '① 역률 1이므로 2차 출력 P₂ = 10 kVA × 1 = 10,000 W입니다.',
-          '② 손실 합계 = 철손 + 동손 = 100 + 200 = 300 W입니다.',
-          '③ 효율 η = 출력 / (출력 + 손실) × 100 = 10,000 / (10,000 + 300) × 100 = 97.09 % ≈ 97.1 %입니다.',
-          '④ 선택지 ③의 98.0 %는 손실을 200 W만 넣었을 때(10,000/10,200) 나오는 값입니다.'
-        ],
-        formulas: [
-          '효율 η = P₂ / (P₂ + P<sub>i</sub> + P<sub>c</sub>) × 100 [%]',
-          'P₂ = 정격[kVA] × 부하율 × 역률 [kW]',
-          '철손(무부하손)은 일정, 동손은 부하율의 제곱에 비례'
-        ],
-        tip: '효율 계산에서 분모는 “출력 + 모든 손실”입니다. kVA에 역률을 곱해 kW 출력으로 바꾸는 것을 잊지 마세요.'
-      },
-      {
-        id: 'mc-08',
-        subject: '전기기기',
-        subjectKey: 'machine',
-        title: '변압기 병렬운전의 조건',
-        question: '단상변압기의 병렬운전 조건으로 옳지 않은 것은?',
-        options: [
-          '극성이 같을 것',
-          '권수비(전압비)가 같을 것',
-          '%임피던스가 서로 다를 것',
-          '%저항과 %리액턴스의 비가 같을 것'
-        ],
-        answer: 2,
-        explanation: [
-          '① 병렬운전 조건은 극성 일치, 권수비(전압비) 동일, %임피던스 동일, %저항과 %리액턴스의 비 동일, 위상(결선) 동일입니다.',
-          '② %임피던스가 같아야 각 변압기가 용량비에 비례해 부하를 나누어 맡습니다. 서로 다르면 %임피던스가 작은 변압기에 과부하가 걸립니다.',
-          '③ 따라서 “%임피던스가 서로 다를 것”은 옳지 않은 조건입니다.',
-          '④ %임피던스가 같더라도 전압변동률이 같으려면 %저항과 %리액턴스의 비도 같아야 합니다.'
-        ],
-        formulas: [
-          '병렬운전 조건: ① 극성 ② 권수비 ③ 위상 ④ %임피던스 ⑤ %R : %X 비 동일',
-          '부하 분담 ∝ 1/%임피던스 (용량비에 비례)',
-          '%임피던스가 다르면 작은 쪽에 순환전류·과부하가 생김'
-        ],
-        tip: '“극성·권수비·위상·%임피던스·%R:%X” 다섯 가지를 묶어서 외웁니다. 다를수록 순환전류가 생깁니다.'
-      },
-      {
-        id: 'mc-09',
-        subject: '전기기기',
-        subjectKey: 'machine',
-        title: '직류전동기의 역기전력',
-        question: '단자전압 110 V, 전기자저항 0.5 Ω인 직류전동기에 전기자전류 20 A가 흐를 때 전기자의 역기전력은? (전기자 반작용과 브러시 전압강하는 무시)',
-        options: [
-          '120 V',
-          '110 V',
-          '90 V',
-          '100 V'
-        ],
-        answer: 3,
-        explanation: [
-          '① 직류전동기에서는 단자전압 V가 역기전력 E와 전기자 저항의 전압강하 I<sub>a</sub>R<sub>a</sub>로 나뉩니다. V = E + I<sub>a</sub>R<sub>a</sub>',
-          '② 따라서 E = V − I<sub>a</sub>R<sub>a</sub> = 110 − 20 × 0.5 = 110 − 10 = 100 V입니다.',
-          '③ 선택지 ①의 120 V는 V + I<sub>a</sub>R<sub>a</sub>로 계산한 값으로, 이는 발전기의 유도기전력 식(E = V + I<sub>a</sub>R<sub>a</sub>)입니다.',
-          '④ 역기전력은 회전수와 자속에 비례하므로, 부하가 커져 전류가 늘면 약간 느려지며 역기전력이 줄어듭니다.'
-        ],
-        formulas: [
-          '전동기: V = E + I<sub>a</sub>R<sub>a</sub> → E = V − I<sub>a</sub>R<sub>a</sub> [V]',
-          '발전기: E = V + I<sub>a</sub>R<sub>a</sub> [V]',
-          '역기전력 E ∝ Φ N (자속 × 회전수)'
-        ],
-        tip: '전동기는 “빼기”, 발전기는 “더하기”입니다. 110 − 20 × 0.5처럼 곱셈을 먼저 계산하세요.'
-      },
-      {
-        id: 'mc-10',
-        subject: '전기기기',
-        subjectKey: 'machine',
-        title: '유도전동기의 회전자 주파수',
-        question: '전원 주파수 60 Hz, 4극인 3상 유도전동기가 슬립 4 %로 회전하고 있을 때 회전자(2차) 회로의 주파수는?',
-        options: [
-          '2.4 Hz',
-          '3 Hz',
-          '60 Hz',
-          '1.8 Hz'
-        ],
-        answer: 0,
-        explanation: [
-          '① 회전자 주파수는 f₂ = s × f [Hz]입니다. (s: 슬립, f: 전원 주파수)',
-          '② f₂ = 0.04 × 60 = 2.4 Hz입니다.',
-          '③ 참고로 동기속도 N<sub>s</sub> = 120 × 60/4 = 1,800 rpm, 회전속도 N = (1 − 0.04) × 1,800 = 1,728 rpm입니다.',
-          '④ 선택지 ②의 3 Hz는 슬립을 5 %로 잘못 넣었을 때(0.05 × 60)의 값이고, 60 Hz는 정지(슬립 1) 상태의 회전자 주파수입니다.'
-        ],
-        formulas: [
-          '회전자 주파수 f₂ = s f [Hz]',
-          '슬립 s = (N<sub>s</sub> − N)/N<sub>s</sub>,  N = (1 − s)N<sub>s</sub>',
-          '동기속도 N<sub>s</sub> = 120 f / P [rpm]'
-        ],
-        tip: '“s × f” 하나만 기억하면 됩니다. 슬립 4 % → 0.04로 바꿔 대입하세요.'
-      },
-      {
-        id: 'mc-11',
-        subject: '전기기기',
-        subjectKey: 'machine',
-        title: '3상 유도전동기의 동기속도',
-        question: '전원 주파수 60 Hz에서 운전하는 8극 3상 유도전동기의 동기속도는?',
-        options: [
-          '720 rpm',
-          '900 rpm',
-          '1,200 rpm',
-          '1,800 rpm'
-        ],
-        answer: 1,
-        explanation: [
-          '① 동기속도 N<sub>s</sub> = 120 f / P [rpm]입니다. (f: 주파수 [Hz], P: 극수)',
-          '② N<sub>s</sub> = 120 × 60 / 8 = 7,200 / 8 = 900 rpm입니다.',
-          '③ 실제 회전속도 N은 슬립만큼 느린 (1 − s) × 900 rpm이며, 슬립 3~5 %라면 약 855~873 rpm이 됩니다.',
-          '④ 선택지 ①의 720 rpm은 10극, ③의 1,200 rpm은 6극, ④의 1,800 rpm은 4극일 때의 동기속도입니다.'
-        ],
-        formulas: [
-          '동기속도 N<sub>s</sub> = 120 f / P [rpm]',
-          '회전속도 N = (1 − s) N<sub>s</sub> [rpm]',
-          '극수가 많아질수록 동기속도는 느려짐 (반비례)'
-        ],
-        tip: '120 × 60 = 7,200을 극수로 나누면 끝입니다. 60 Hz에서 2극 3,600 rpm, 4극 1,800 rpm도 함께 기억하세요.'
-      },
-      {
-        id: 'mc-12',
-        subject: '전기기기',
-        subjectKey: 'machine',
-        title: '동기전동기의 특성',
-        question: '동기전동기에 대한 설명으로 옳은 것은?',
-        options: [
-          '기동 토크가 커서 부하가 걸린 상태에서 스스로 기동한다.',
-          '속도가 부하의 크기에 반비례하여 크게 변한다.',
-          '회전자에 제동권선을 설치하면 난조를 방지할 수 있다.',
-          '부하가 변해도 역률은 항상 1로 일정하다.'
-        ],
-        answer: 2,
-        explanation: [
-          '① 동기전동기는 정지 상태에서 기동 토크가 없어 스스로 기동하지 못하므로, 유도전동기로 기동시키거나 제동권선을 이용해 기동합니다. → ① 틀림',
-          '② 동기속도로 일정하게 회전하며 부하가 변해도 속도는 거의 변하지 않습니다. → ② 틀림',
-          '③ 제동권선(댐퍼)은 회전자의 진동(난조, 헌팅)을 억제하는 역할을 합니다. → ③ 옳음',
-          '④ 계자전류를 조절하여 과여자(앞선 역률)~부족여자(뒤진 역률)까지 역률을 바꿀 수 있으며, 전부하에서 역률 1이 되도록 운전하는 것이 보통입니다. → ④ 틀림'
-        ],
-        formulas: [
-          '동기전동기: 정속도 특성, 속도 N = 120 f / P [rpm] (부하 무관)',
-          '난조 방지: 제동권선 설치, 플라이휠 부착 등',
-          '과여자 → 앞선 역률, 부족여자 → 뒤진 역률'
-        ],
-        tip: '동기전동기는 “정속도·역률 조절 가능·자기기동 불가” 세 가지가 핵심입니다. 난조 방지는 제동권선입니다.'
-      },
-      {
-        id: 'mc-13',
-        subject: '전기기기',
-        subjectKey: 'machine',
-        title: '직류 분권발전기의 유도기전력',
-        question: '단자전압 110 V, 전기자저항 0.5 Ω인 직류 분권발전기가 부하전류 20 A, 계자전류 2 A로 운전하고 있을 때 전기자의 유도기전력은?',
-        options: [
-          '99 V',
-          '100 V',
-          '120 V',
-          '121 V'
-        ],
-        answer: 3,
-        explanation: [
-          '① 분권발전기의 전기자전류는 부하전류와 계자전류의 합입니다. I<sub>a</sub> = I<sub>L</sub> + I<sub>f</sub> = 20 + 2 = 22 A',
-          '② 발전기의 유도기전력은 E = V + I<sub>a</sub>R<sub>a</sub>입니다.',
-          '③ E = 110 + 22 × 0.5 = 110 + 11 = 121 V입니다.',
-          '④ 선택지 ③의 120 V는 계자전류를 빼먹고 20 A로 계산한 값(110 + 10)이고, 선택지 ①의 99 V는 전동기처럼 빼기(110 − 11)로 계산한 값입니다.'
-        ],
-        formulas: [
-          '분권발전기: I<sub>a</sub> = I<sub>L</sub> + I<sub>f</sub> [A]',
-          '발전기 유도기전력 E = V + I<sub>a</sub>R<sub>a</sub> [V]',
-          '분권: 계자권선이 전기자와 병렬, 직권: 직렬'
-        ],
-        tip: '발전기 전기자전류는 “부하 + 계자”입니다. 발전기인지 전동기인지부터 확인하고 더하기·빼기를 고르세요.'
-      },
-      {
-        id: 'mc-14',
-        subject: '전기기기',
-        subjectKey: 'machine',
-        title: '단상 유도전동기의 기동 방식',
-        question: '단상 유도전동기에서 기동권선을 주권선과 병렬로 접속하고, 기동 시 기동권선의 저항이 커서 주권선 전류와 위상차가 생기도록 하여 기동 토크를 얻는 방식은?',
-        options: [
-          '저항 분상형',
-          '콘덴서 기동형',
-          '셰이디드 폴형(음영극형)',
-          '반발 기동형'
-        ],
-        answer: 0,
-        explanation: [
-          '① 저항 분상형(저항 기동형)은 주권선보다 저항이 크고 리액턴스가 작은 기동권선을 병렬로 두어 전류의 위상차를 만들고, 회전에 가까워지면 원심력 스위치로 기동권선을 끊습니다.',
-          '② 콘덴서 기동형은 기동권선에 콘덴서를 직렬로 넣어 위상차를 크게 하므로 기동 토크가 더 큽니다.',
-          '③ 셰이디드 폴형은 구조가 간단하지만 토크가 작아 소형(선풍기 등)에 쓰이고, 반발 기동형은 정류자와 브러시를 사용하는 특수한 방식입니다.',
-          '④ 단상 유도전동기는 단상 교류만으로는 회전자가 스스로 돌지 못하므로 보조권선·콘덴서 등으로 기동 토크를 만들어 줍니다.'
-        ],
-        formulas: [
-          '단상 유도전동기 기동법: 분상기동형(저항·콘덴서), 셰이디드 폴형, 반발 기동형',
-          '콘덴서 기동형: 기동권선에 C를 직렬 → 기동토크 큼',
-          '운전용 콘덴서형: 콘덴서와 보조권선을 계속 회로에 남김'
-        ],
-        tip: '“저항은 저항 분상형, 콘덴서는 콘덴서 기동형”으로 이름 그대로 연결해 기억하세요.'
-      },
-      {
-        id: 'mc-15',
-        subject: '전기기기',
-        subjectKey: 'machine',
-        title: '단상 전파정류회로의 직류 출력전압',
-        question: '단상 전파 다이오드 정류회로에 실효값 100 V인 교류전압을 공급하고 저항부하에 직류를 얻었다. 출력 직류전압의 평균값은 약 몇 V인가? (다이오드의 전압강하는 무시)',
-        options: [
-          '45 V',
-          '90 V',
-          '100 V',
-          '141 V'
-        ],
-        answer: 1,
-        explanation: [
-          '① 최댓값 V<sub>m</sub> = √2 × 100 ≈ 141 V입니다.',
-          '② 단상 전파정류의 평균 직류전압 V<sub>dc</sub> = 2V<sub>m</sub>/π ≈ 0.9 × V = 0.9 × 100 = 90 V입니다.',
-          '③ 선택지 ①의 45 V는 단상 반파정류(0.45 V)의 값이고, 141 V는 최댓값, 100 V는 입력 실효값 그대로입니다.',
-          '④ 맥동률은 단상 전파 48.2 %, 단상 반파 121 %로 전파정류가 직류에 더 가깝습니다.'
-        ],
-        formulas: [
-          '단상 전파정류: V<sub>dc</sub> = 2V<sub>m</sub>/π ≈ 0.9 V [V]',
-          '단상 반파정류: V<sub>dc</sub> = V<sub>m</sub>/π ≈ 0.45 V [V]',
-          'V<sub>m</sub> = √2 V,  맥동률: 반파 121 % · 전파 48.2 %'
-        ],
-        tip: '전파는 “0.9”, 반파는 “0.45”입니다. 정류 소자는 반파 1개, 전파(브리지) 4개입니다.'
-      },
-      {
-        id: 'mc-16',
-        subject: '전기기기',
-        subjectKey: 'machine',
-        title: 'V-V 결선의 출력비와 이용률',
-        question: '단상변압기 2대를 V-V 결선(오픈 델타)하여 3상 전력을 공급할 때, 두 변압기의 용량 합계에 대한 3상 출력의 비(이용률)는 약 몇 %인가?',
-        options: [
-          '50 %',
-          '57.7 %',
-          '86.6 %',
-          '100 %'
-        ],
-        answer: 2,
-        explanation: [
-          '① 단상변압기 1대의 용량을 S라 하면 2대의 용량 합계는 2S입니다.',
-          '② V-V 결선으로 공급할 수 있는 3상 출력은 √3 S이므로 이용률 = √3 S / 2S = √3/2 ≈ 0.866 → 86.6 %입니다.',
-          '③ 선택지 ②의 57.7 %는 같은 용량 3대로 Δ-Δ 결선한 경우의 출력(3S)과 비교한 비율(√3/3 ≈ 57.7 %)로, “용량 합계 대비”와 구분해야 합니다.',
-          '④ V-V 결선은 1상이 고장 났을 때 나머지 2대로 3상 전력을 계속 공급(비상운전)할 수 있다는 장점이 있습니다.'
-        ],
-        formulas: [
-          'V-V 결선 이용률 = √3/2 ≈ 86.6 %',
-          'V-V 결선 출력 = √3 × 단상변압기 1대 용량 [VA]',
-          'Δ-Δ 대비 출력비 = √3/3 ≈ 57.7 %'
-        ],
-        tip: '“2대 합계 대비 = 86.6 %, 3대 Δ-Δ 대비 = 57.7 %” — 무엇과 비교하는지 문제에서 확인하세요.'
-      },
-      {
-        id: 'mc-17',
-        subject: '전기기기',
-        subjectKey: 'machine',
-        title: '유도전동기 토크와 전압의 관계',
-        question: '3상 유도전동기에 공급하는 전압이 정격의 90 %로 떨어졌다. 다른 조건이 같을 때 이 전동기의 토크(기동토크 포함)는 정격일 때의 약 몇 배가 되는가?',
-        options: [
-          '0.9배',
-          '0.95배',
-          '0.72배',
-          '0.81배'
-        ],
-        answer: 3,
-        explanation: [
-          '① 유도전동기의 토크(기동토크·최대토크 포함)는 공급전압의 제곱에 비례합니다. T ∝ V²',
-          '② 전압이 0.9배가 되면 토크는 0.9² = 0.81배가 됩니다.',
-          '③ 선택지 ①의 0.9배는 전압과 토크가 1차 비례한다고 착각한 값입니다.',
-          '④ 토크가 전압의 제곱에 비례하므로 전압이 조금만 떨어져도 기동토크가 크게 줄어들어 기동이 어려워질 수 있습니다.'
-        ],
-        formulas: [
-          '토크 T ∝ V² (전압의 제곱에 비례)',
-          '기동전류 I<sub>s</sub> ∝ V (전압에 비례)',
-          '같은 부하토크에서 슬립 s ∝ 1/V²'
-        ],
-        tip: '“토크는 전압의 제곱, 전류는 전압에 비례”를 한 쌍으로 기억하세요.'
-      },
-      {
-        id: 'mc-18',
-        subject: '전기기기',
-        subjectKey: 'machine',
-        title: '3상 유도전동기의 속도제어법',
-        question: '3상 유도전동기의 속도제어 방법으로 옳지 않은 것은?',
-        options: [
-          '극수 변환법',
-          '주파수 변환법(VVVF)',
-          '2차 저항 제어법',
-          '계자 저항 제어법'
-        ],
-        answer: 3,
-        explanation: [
-          '① 극수 변환법: 전동기의 극수를 바꾸어 동기속도 N<sub>s</sub> = 120f/P를 달리하는 방법입니다.',
-          '② 주파수 변환법(인버터 VVVF): 전원 주파수 f를 바꾸어 속도를 연속적으로 제어하며 최근 가장 많이 쓰입니다.',
-          '③ 2차 저항 제어법: 권선형 유도전동기의 2차(회전자) 회로에 저항을 넣어 슬립을 키워 속도를 낮추는 방법입니다.',
-          '④ 계자 저항 제어법은 직류전동기(분권·타여자)에서 계자전류를 바꾸어 속도를 제어하는 방법으로, 유도전동기에는 계자가 없어 해당하지 않습니다. → 옳지 않음'
-        ],
-        formulas: [
-          '유도전동기 속도제어: 극수 변환, 주파수 변환(VVVF), 2차 저항 제어, 2차 전압 제어',
-          '직류전동기 속도제어: 계자 제어, 저항 제어, 전압 제어',
-          'N<sub>s</sub> = 120 f / P [rpm]'
-        ],
-        tip: '“계자 제어”, “저항 제어”, “전압 제어”는 직류전동기, “극수·주파수·2차 저항”은 유도전동기입니다.'
-      },
-      {
-        id: 'mc-19',
-        subject: '전기기기',
-        subjectKey: 'machine',
-        title: '전동기의 입력과 효율',
-        question: '출력 15 kW, 효율 90 %인 3상 유도전동기에 필요한 입력은 약 몇 kW인가?',
-        options: [
-          '13.5 kW',
-          '15 kW',
-          '16 kW',
-          '16.7 kW'
-        ],
-        answer: 3,
-        explanation: [
-          '① 효율 η = 출력 / 입력 × 100 [%]이므로 입력 = 출력 / η입니다.',
-          '② 입력 = 15 / 0.9 = 16.67 ≈ 16.7 kW입니다.',
-          '③ 선택지 ①의 13.5 kW는 15 × 0.9로 계산한 값(입력과 출력을 바꿔 넣은 것)입니다.',
-          '④ 손실은 입력 − 출력 = 16.7 − 15 = 1.7 kW(약 1,667 W)가 됩니다.'
-        ],
-        formulas: [
-          '효율 η = 출력 / 입력 × 100 [%]',
-          '입력 = 출력 / η [kW],  손실 = 입력 − 출력 [kW]',
-          '3상 입력 P = √3 V<sub>L</sub> I<sub>L</sub> cosθ [W]'
-        ],
-        tip: '효율(%)은 1보다 작으므로 입력은 항상 출력보다 큽니다. “출력 ÷ 효율”입니다.'
-      },
-      {
-        id: 'mc-20',
-        subject: '전기기기',
-        subjectKey: 'machine',
-        title: 'SCR(사이리스터)의 특성',
-        question: 'SCR(실리콘 제어 정류소자)에 대한 설명으로 옳은 것은?',
-        options: [
-          '단방향으로 전류를 흘리며, 게이트 신호로 도통을 해제(차단)할 수 있다.',
-          '교류 전원에 연결하면 별도의 소호회로 없이 전류가 0이 되는 순간 자연적으로 차단된다.',
-          '게이트에 신호를 흘리면 양방향으로 전류가 흐른다.',
-          '도통 상태를 유지하려면 게이트에 계속 신호를 인가해야 한다.'
-        ],
-        answer: 1,
-        explanation: [
-          '① SCR은 다이오드처럼 단방향으로 전류를 흘리며, 게이트 신호로 “도통(점호)”을 시작할 수는 있지만 게이트로 “차단(소호)”할 수는 없습니다. → ① 틀림',
-          '② 교류 전원에서는 전류가 0이 되는 순간 SCR에 흐르는 전류가 유지전류 이하로 떨어져 자연히 차단(자연소호)됩니다. → ② 옳음',
-          '③ SCR은 단방향 소자이고, 양방향으로 도통하는 소자는 트라이액(TRIAC)입니다. → ③ 틀림',
-          '④ 한 번 점호되어 도통되면 게이트 신호를 끊어도 전류가 유지전류 이상인 동안은 계속 도통합니다. → ④ 틀림'
-        ],
-        formulas: [
-          'SCR: 단방향, 게이트로 점호(turn-on), 전류가 유지전류 이하에서 소호(turn-off)',
-          '자연소호: 교류 전원에서 전류 0점에서 차단',
-          '트라이액(TRIAC): 양방향 도통, GTO: 게이트로 차단 가능'
-        ],
-        tip: 'SCR은 “게이트로 켜고, 전류가 끊겨서 꺼진다”로 기억하세요. 교류 위상제어(전동기 속도·조광)에 쓰입니다.'
-      },
-
-      /* ---------------- 전기설비기술기준 (20문항) ---------------- */
-      {
-        id: 'kc-01',
-        subject: '전기설비기술기준',
-        subjectKey: 'facility',
-        title: 'KEC 전압의 구분',
-        question: '전기설비기술기준(한국전기설비규정)에서 교류 전압을 저압·고압·특고압으로 구분할 때, “고압”에 해당하는 범위로 옳은 것은?',
-        options: [
-          '교류 600 V 초과 ~ 7,000 V 이하',
-          '교류 1,000 V 초과 ~ 7,000 V 미만',
-          '교류 1,000 V 초과 ~ 7,000 V 이하',
-          '교류 7,000 V 초과'
-        ],
-        answer: 2,
-        explanation: [
-          '① 전기설비기술기준 제3조와 KEC에 따르면 저압은 직류 1.5 kV 이하 · 교류 1 kV 이하입니다.',
-          '② 고압은 직류 1.5 kV를 초과하거나 교류 1 kV를 초과하고, 7 kV 이하인 전압입니다. (직류·교류 모두 상한은 7 kV)',
-          '③ 선택지 ②처럼 상한을 “7 kV 미만”으로 쓰면 틀립니다. 7 kV까지는 고압이고, 7 kV를 초과부터 특고압입니다. 선택지 ④는 특고압의 정의입니다.',
-          '④ 선택지 ①의 600 V는 2021년 KEC 시행 전의 옛 저압 기준(교류 600 V 이하 · 직류 750 V 이하)과 섞은 값입니다. 현재 시험에서는 대표적인 함정 선택지입니다.'
-        ],
-        formulas: [
-          '저압: 교류 1 kV 이하, 직류 1.5 kV 이하',
-          '고압: 교류 1 kV 초과 · 직류 1.5 kV 초과 ~ 7 kV 이하',
-          '특고압: 7 kV 초과'
-        ],
-        tip: '숫자 짝은 “교류 1,000 V ↔ 직류 1,500 V, 경계 7,000 V”. 경계값이 “이하”인지 “초과”인지까지 확인하세요.'
-      },
-      {
-        id: 'kc-02',
-        subject: '전기설비기술기준',
-        subjectKey: 'facility',
-        title: 'KEC 전선의 색상 식별',
-        question: 'KEC 전선의 식별 기준에 따른 3상 4선식 교류 저압 회로에서, 중성선(N)과 보호도체(PE)의 색상으로 옳은 것은?',
-        options: [
-          'N: 청색, PE: 녹색-노란색',
-          'N: 흰색, PE: 녹색',
-          'N: 흑색, PE: 적색',
-          'N: 회색, PE: 청색'
-        ],
-        answer: 0,
-        explanation: [
-          '① KEC 표 121.2-1의 전선 식별 색상은 L1(갈색), L2(흑색), L3(회색), N(청색), 보호도체(녹색-노란색)입니다.',
-          '② 따라서 중성선 N은 청색, 보호도체 PE는 녹색-노란색 줄무늬 전선입니다.',
-          '③ 선택지 ②의 “N: 흰색, PE: 녹색”은 2021년 KEC 시행 전 내선규정(흑·적·청·백색)에서 쓰던 색이고, 선택지 ③·④의 조합도 현행 표 121.2-1에 없는 색입니다.',
-          '④ 색상 식별이 종단 및 연결 지점에서만 이루어지는 나도체 등은 종단부에 도색·밴드·색 테이프로 반영구적으로 표시합니다(KEC 121.2 제2항).'
-        ],
-        formulas: [
-          'KEC 표 121.2-1: L1 갈색 · L2 흑색 · L3 회색 · N 청색 · PE 녹색-노란색',
-          '옛 내선규정(참고): R 흑 · S 적 · T 청 · N 백 · PE 녹'
-        ],
-        tip: '“갈 · 흑 · 회 · 청, 보호도체는 녹황”으로 외웁니다. 옛 기준의 청색(T상)과 현행 청색(N)을 섞지 마세요.'
-      },
-      {
-        id: 'kc-03',
-        subject: '전기설비기술기준',
-        subjectKey: 'facility',
-        title: '인체감전보호용 누전차단기 기준',
-        question: 'KEC 211.6.1 및 산업안전보건기준에 관한 규칙 제304조에 따른 감전방지용(인체감전보호용) 누전차단기(전류동작형)의 정격감도전류와 동작시간 기준으로 옳은 것은?',
-        options: [
-          '정격감도전류 15 mA 이하, 동작시간 0.1초 이하',
-          '정격감도전류 30 mA 이하, 동작시간 0.5초 이하',
-          '정격감도전류 200 mA 이하, 동작시간 0.1초 이하',
-          '정격감도전류 30 mA 이하, 동작시간 0.03초 이하'
-        ],
-        answer: 3,
-        explanation: [
-          '① 감전방지용(인체감전보호용) 누전차단기의 기준은 정격감도전류 30 mA 이하, 동작시간 0.03초 이하입니다. (KEC 211.6.1 · 산업안전보건기준에 관한 규칙 제304조)',
-          '② 다만 정격전부하전류가 50 A 이상인 기기에 접속되는 누전차단기는 오작동 방지를 위해 정격감도전류 200 mA 이하, 동작시간 0.1초 이내로 할 수 있습니다. (선택지 ③은 이 예외 조건만 맞춰 놓은 것)',
-          '③ 정격감도전류 30 mA 이하는 추가적 보호로 인정되지만 단독 보호대책이 아니므로, 보호접지·자동차단·이중절연 등 KEC 211.2~211.5의 보호대책 중 하나를 함께 적용해야 합니다(KEC 211.6.1).',
-          '④ 선택지 ①의 15 mA는 욕조·샤워시설이 있는 욕실·화장실에 콘센트를 시설할 때의 기준(15 mA 이하, 0.03초 이하, KEC 234.5.1)과 섞은 선택지입니다.'
-        ],
-        formulas: [
-          '인체감전보호용: 정격감도전류 30 mA 이하, 동작시간 0.03초 이하',
-          '예외(정격전부하전류 50 A 이상): 200 mA 이하, 0.1초 이내',
-          '욕실·화장실 콘센트: 15 mA 이하, 0.03초 이하'
-        ],
-        tip: '“30 mA · 0.03초”는 짝으로 외웁니다. 50 A 이상의 예외와 욕실 15 mA 조건도 함께 기억하세요.'
-      },
-      {
-        id: 'kc-04',
-        subject: '전기설비기술기준',
-        subjectKey: 'facility',
-        title: '저압 옥내배선 전선의 최소 굵기',
-        question: 'KEC에 따른 저압 옥내배선에 사용하는 전선으로 원칙적으로 옳은 것은?',
-        options: [
-          '단면적 1.5 mm² 이상의 연동선',
-          '단면적 2.5 mm² 이상의 연동선',
-          '단면적 4 mm² 이상의 연동선',
-          '단면적 6 mm² 이상의 연동선'
-        ],
-        answer: 1,
-        explanation: [
-          '① KEC 231.3.1은 저압 옥내배선의 전선은 단면적 2.5 mm² 이상의 연동선(또는 이와 동등 이상의 강도 및 굵기의 것)을 원칙으로 합니다.',
-          '② 다만 사용전압 400 V 미만인 옥내배선에서 전광표시장치·출퇴표시등·제어회로 등의 배선에 1.5 mm² 이상의 연동선을 사용하고, 합성수지관·금속관·금속몰드·금속덕트·플로어덕트·셀룰러덕트 공사로 시설하는 경우에는 1.5 mm²를 사용할 수 있습니다.',
-          '③ 또한 전광표시장치·제어회로 등에 0.75 mm² 이상의 다심케이블(또는 다심 캡타이어케이블)을 사용하고 과전류가 생겼을 때 자동으로 전로를 차단하는 장치를 시설하는 경우 등에도 예외가 인정됩니다.',
-          '④ 선택지 ①의 “1.5 mm²”는 이 예외 조건을 그대로 문제로 만든 대표적인 함정 선택지입니다. 조건 없는 원칙은 2.5 mm²입니다.'
-        ],
-        formulas: [
-          '저압 옥내배선 원칙: 단면적 2.5 mm² 이상의 연동선 (KEC 231.3.1)',
-          '예외: 400 V 미만 + 전광표시·제어회로 등 1.5 mm² 이상 연동선 (관·덕트 공사)',
-          '예외: 다심케이블 0.75 mm² 이상 + 과전류 자동차단장치'
-        ],
-        tip: '시험에는 “전광표시장치·제어회로 등의 1.5 mm²”가 자주 나옵니다. 문제에 그런 조건이 붙었는지 먼저 확인하세요.'
-      },
-      {
-        id: 'kc-05',
-        subject: '전기설비기술기준',
-        subjectKey: 'facility',
-        title: '신규 저압전로의 절연저항 기준',
-        question: '2021년 KEC 시행 이후 신규로 시설하는 사용전압 500 V 이하인 저압전로(FELV)의 절연저항 기준으로 옳은 것은? (직류 500 V 시험전압 사용)',
-        options: ['0.1 MΩ 이상', '0.2 MΩ 이상', '0.4 MΩ 이상', '1.0 MΩ 이상'],
-        answer: 3,
-        explanation: [
-          '① 전기설비기술기준 제52조(전로의 절연)의 절연저항 표에 따르면, SELV 및 PELV(250 V 시험)는 0.5 MΩ 이상, FELV와 사용전압 500 V 이하(500 V 시험)는 1.0 MΩ 이상, 500 V 초과(1,000 V 시험)는 1.0 MΩ 이상입니다.',
-          '② 따라서 FELV · 500 V 이하의 저압전로는 500 V 직류 시험전압으로 측정하여 1.0 MΩ 이상이어야 합니다.',
-          '③ 선택지 ①·②·③의 0.1·0.2·0.4 MΩ은 2020년 12월 31일 이전에 설치된 저압전로에 적용하던 옛 기준(대지전압 150 V 이하 0.1 MΩ, 150 V 초과 300 V 이하 0.2 MΩ, 400 V 이상 0.4 MΩ 등)입니다. 현재 시험에서는 함정으로 출제됩니다.',
-          '④ 절연저항 측정이 곤란해 정전이 어려운 경우에는 저항 성분의 누설전류가 1 mA 이하이면 그 전로의 절연성능은 적합한 것으로 봅니다(KEC 132).'
-        ],
-        formulas: [
-          'SELV · PELV: DC 250 V 시험 → 0.5 MΩ 이상',
-          'FELV · 사용전압 500 V 이하: DC 500 V 시험 → 1.0 MΩ 이상',
-          '사용전압 500 V 초과: DC 1,000 V 시험 → 1.0 MΩ 이상'
-        ],
-        tip: '옛 기준(0.1 · 0.2 · 0.4 MΩ)과 현행 기준(0.5 · 1.0 MΩ)을 구분하는 것이 포인트입니다.'
-      },
-      {
-        id: 'kc-06',
-        subject: '전기설비기술기준',
-        subjectKey: 'facility',
-        title: 'TN 계통 분기회로의 자동차단 최대 차단시간',
-        question: '대지전압 U₀ = 220 V인 TN 계통의 32 A 이하 분기회로에서, KEC 표 211.2-1에 따른 과전류차단기의 최대 차단시간은?',
-        options: [
-          '0.4초',
-          '0.2초',
-          '0.8초',
-          '0.1초'
-        ],
-        answer: 0,
-        explanation: [
-          '① KEC 표 211.2-1(32 A 이하 분기회로·교류)의 대지전압 구간은 50 V < U₀ ≤ 120 V, 120 V < U₀ ≤ 230 V, 230 V < U₀ ≤ 400 V, U₀ > 400 V로 나뉩니다.',
-          '② U₀ = 220 V는 “120 V < U₀ ≤ 230 V” 구간이고, 이 구간의 TN 계통 최대 차단시간은 0.4초입니다.',
-          '③ 같은 구간의 TT 계통은 0.2초입니다(선택지 ②). 선택지 ③의 0.8초는 50 V < U₀ ≤ 120 V 구간의 TN, 선택지 ④의 0.1초는 U₀ > 400 V 구간의 TN 값입니다.',
-          '④ 배전회로(간선)나 32 A를 초과하는 분기회로는 TN 계통 5초, TT 계통 1초 이하입니다.'
-        ],
-        formulas: [
-          '32 A 이하 분기회로 · TN: 0.8 s (50<U₀≤120) / 0.4 s (120<U₀≤230) / 0.2 s (230<U₀≤400) / 0.1 s (U₀>400)',
-          '32 A 이하 분기회로 · TT: 0.3 / 0.2 / 0.07 / 0.04 s',
-          '배전회로·32 A 초과 분기: TN 5 s 이하, TT 1 s 이하'
-        ],
-        tip: '대지전압 220 V가 속한 구간은 “120 초과 ~ 230 이하”입니다. TN 0.4초, TT 0.2초로 짝지어 기억하세요.'
-      },
-      {
-        id: 'kc-07',
-        subject: '전기설비기술기준',
-        subjectKey: 'facility',
-        title: '접지도체의 최소 단면적',
-        question: 'KEC에 따른 접지도체(큰 고장전류가 흐르지 않는 경우)의 최소 단면적으로 옳은 것은?',
-        options: [
-          '구리 2.5 mm² 이상',
-          '구리 6 mm² 이상',
-          '구리 16 mm² 이상',
-          '구리 25 mm² 이상'
-        ],
-        answer: 1,
-        explanation: [
-          '① KEC 142.3.1에 따라 고장전류가 크지 않은 경우의 접지도체 최소 단면적은 구리 6 mm² 이상(철제는 50 mm² 이상)입니다.',
-          '② 다만 피뢰시스템이 접속되는 접지도체는 구리 16 mm² 이상이어야 합니다(선택지 ③).',
-          '③ 변압기 중성점 접지도체는 공칭단면적 16 mm² 이상이며, 7 kV 이하의 전로에 접속하는 경우 등은 6 mm² 이상으로 할 수 있습니다.',
-          '④ 접지도체는 고장전류를 안전하게 대지로 흘려보내야 하므로 전선의 최소 굵기(저압 옥내배선 2.5 mm²)보다 굵은 것을 씁니다.'
-        ],
-        formulas: [
-          '접지도체 최소 단면적: 구리 6 mm² 이상 (철제 50 mm² 이상)',
-          '피뢰시스템 접속 접지도체: 구리 16 mm² 이상',
-          '변압기 중성점 접지도체: 16 mm² 이상 (7 kV 이하 전로 등 6 mm² 이상)'
-        ],
-        tip: '“접지도체 6, 피뢰 16, 변압기 중성점 16”으로 숫자 세 개를 묶어 외웁니다.'
-      },
-      {
-        id: 'kc-08',
-        subject: '전기설비기술기준',
-        subjectKey: 'facility',
-        title: '변압기 중성점의 접지저항',
-        question: '고압 또는 특고압용 변압기의 중성점을 접지할 때, 그 접지저항은 1선 지락전류를 I [A]라 할 때 어떻게 정하는가? (자동차단 장치가 없는 경우)',
-        options: [
-          '300/I Ω 이하',
-          '600/I Ω 이하',
-          '150/I Ω 이하',
-          '100 Ω 이하'
-        ],
-        answer: 2,
-        explanation: [
-          '① KEC 142.5는 변압기 중성점 접지저항을 고압·특고압측 1선 지락전류로 150을 나눈 값(150/I Ω) 이하로 정하도록 합니다.',
-          '② 다만 1초를 초과하고 2초 이내에 자동으로 전로를 차단하는 장치가 있으면 300/I Ω 이하, 1초 이내에 차단하는 장치가 있으면 600/I Ω 이하로 할 수 있습니다.',
-          '③ 선택지 ④의 100 Ω 이하는 TT 계통에서 노출도전부 접지극 저항의 기준(RA × IΔn ≤ 50 V를 만족하는 경우)입니다.',
-          '④ 지락전류 I가 클수록 허용 접지저항 값은 작아집니다(반비례).'
-        ],
-        formulas: [
-          '변압기 중성점 접지저항 ≤ 150 / I [Ω] (I: 고압·특고압측 1선 지락전류)',
-          '1~2초 자동차단 장치 있으면 300/I Ω 이하, 1초 이내면 600/I Ω 이하',
-          'TT 계통 노출도전부 접지극 저항: 100 Ω 이하 (RA × IΔn ≤ 50 V)'
-        ],
-        tip: '기본은 “150/I”입니다. 차단 시간이 짧을수록(1초 이내 → 600/I) 저항 기준이 4배 완화됩니다.'
-      },
-      {
-        id: 'kc-09',
-        subject: '전기설비기술기준',
-        subjectKey: 'facility',
-        title: 'SELV·PELV 전로의 절연저항 기준',
-        question: '전기설비기술기준 제52조와 KEC에 따른 SELV 또는 PELV 전로의 절연저항 측정 방법과 기준으로 옳은 것은?',
-        options: [
-          '직류 500 V 시험, 0.5 MΩ 이상',
-          '직류 250 V 시험, 0.1 MΩ 이상',
-          '직류 500 V 시험, 1.0 MΩ 이상',
-          '직류 250 V 시험, 0.5 MΩ 이상'
-        ],
-        answer: 3,
-        explanation: [
-          '① 전로의 사용전압별 절연저항 기준에서 SELV 및 PELV 전로는 직류 250 V의 시험전압으로 측정하여 0.5 MΩ 이상이어야 합니다.',
-          '② FELV와 사용전압 500 V 이하인 저압전로는 직류 500 V 시험으로 1.0 MΩ 이상(선택지 ③), 사용전압 500 V를 초과하는 전로는 직류 1,000 V 시험으로 1.0 MΩ 이상입니다.',
-          '③ 선택지 ②의 0.1 MΩ은 2020년 12월 31일 이전에 설치된 저압전로의 옛 기준(대지전압 150 V 이하)입니다.',
-          '④ 정전이 어려워 절연저항 측정이 곤란한 경우에는 저항 성분의 누설전류가 1 mA 이하이면 절연성능이 적합한 것으로 봅니다(KEC 132).'
-        ],
-        formulas: [
-          'SELV · PELV: DC 250 V 시험 → 0.5 MΩ 이상',
-          'FELV · 사용전압 500 V 이하: DC 500 V 시험 → 1.0 MΩ 이상',
-          '사용전압 500 V 초과: DC 1,000 V 시험 → 1.0 MΩ 이상'
-        ],
-        tip: '“SELV·PELV는 250 V / 0.5 MΩ, 나머지 저압은 500 V / 1.0 MΩ, 500 V 초과는 1,000 V / 1.0 MΩ”으로 세 줄만 외웁니다.'
-      },
-      {
-        id: 'kc-10',
-        subject: '전기설비기술기준',
-        subjectKey: 'facility',
-        title: '접지극의 매설 깊이',
-        question: 'KEC 142.2에 따라 고압 이상의 전기설비 또는 변압기 중성점 접지용 접지극을 매설할 때 지표면에서의 최소 깊이는?',
-        options: [
-          '0.75 m 이상',
-          '0.5 m 이상',
-          '1.0 m 이상',
-          '1.5 m 이상'
-        ],
-        answer: 0,
-        explanation: [
-          '① KEC 142.2는 고압 이상의 전기설비 및 변압기 중성점 접지용 접지극을 지표면에서 0.75 m 이상의 깊이로 매설하도록 정하고 있습니다.',
-          '② 접지극을 깊게 매설하면 토양의 건조·동결의 영향을 덜 받고 접촉저항이 안정되어 접지저항을 낮추기 쉽습니다.',
-          '③ 다만 이 0.75 m 기준은 고압 이상의 전기설비와 변압기 중성점 접지용 접지극에 대한 것이므로, 문제의 설비 조건을 먼저 확인해야 합니다.',
-          '④ 접지극은 지하 금속관로 등과 이격하고, 접지도체가 손상되지 않도록 보호해야 합니다.'
-        ],
-        formulas: [
-          '접지극 매설 깊이: 지표면에서 0.75 m 이상 (고압 이상 설비, 변압기 중성점 접지)',
-          '접지도체 최소 단면적: 구리 6 mm² 이상',
-          '접지저항은 접지극 표면적·매설 깊이·토양 저항률에 따라 달라짐'
-        ],
-        tip: '0.75 m는 “고압 이상·변압기 중성점” 조건이 붙을 때의 기준입니다. 문제의 조건을 확인하세요.'
-      },
-      {
-        id: 'kc-11',
-        subject: '전기설비기술기준',
-        subjectKey: 'facility',
-        title: 'TT 계통의 누전차단기 보호 조건',
-        question: 'KEC 211.2.6에 따라 TT 계통에서 누전차단기로 자동차단 보호를 할 때 만족해야 하는 조건은? (R<sub>A</sub>: 노출도전부의 접지극 저항, I<sub>Δn</sub>: 누전차단기 정격감도전류)',
-        options: [
-          'R<sub>A</sub> × I<sub>Δn</sub> ≤ 25 V',
-          'R<sub>A</sub> × I<sub>Δn</sub> ≤ 50 V',
-          'R<sub>A</sub> × I<sub>Δn</sub> ≤ 100 V',
-          'R<sub>A</sub> × I<sub>Δn</sub> ≤ 150 V'
-        ],
-        answer: 1,
-        explanation: [
-          '① TT 계통에서는 누전차단기의 정격감도전류 I<sub>Δn</sub>이 흘렀을 때 접지극의 전위상승 R<sub>A</sub> × I<sub>Δn</sub>이 50 V를 넘지 않아야 합니다.',
-          '② 따라서 조건은 R<sub>A</sub> × I<sub>Δn</sub> ≤ 50 V입니다.',
-          '③ 예를 들어 I<sub>Δn</sub> = 30 mA이면 R<sub>A</sub> ≤ 50/0.03 ≈ 1,667 Ω이 되지만, KEC는 노출도전부의 접지극 저항 값을 100 Ω 이하로 제한하고 있습니다.',
-          '④ 선택지 ④의 150은 변압기 중성점 접지저항(150/I)의 숫자와 섞은 함정입니다.'
-        ],
-        formulas: [
-          'TT 계통: R<sub>A</sub> × I<sub>Δn</sub> ≤ 50 V',
-          '노출도전부 접지극 저항: 100 Ω 이하',
-          'TN 계통: 표 211.2-1의 자동차단 시간으로 보호'
-        ],
-        tip: '“TT는 50 V” 하나만 기억하면 계산 문제까지 풀 수 있습니다. R<sub>A</sub> = 50 / I<sub>Δn</sub>으로 변형해 쓰세요.'
-      },
-      {
-        id: 'kc-12',
-        subject: '전기설비기술기준',
-        subjectKey: 'facility',
-        title: '중성선의 단면적 기준',
-        question: 'KEC 231.3.2에 따라 2선식 단상회로에서 중성선의 단면적 기준으로 옳은 것은?',
-        options: [
-          '선도체 단면적의 1/2 이상',
-          '선도체 단면적의 1/3 이상',
-          '선도체 단면적 이상',
-          '16 mm² 이상이면 항상 충분하다'
-        ],
-        answer: 2,
-        explanation: [
-          '① KEC 231.3.2는 2선식 단상회로, 선도체가 구리 16 mm²(알루미늄 25 mm²) 이하인 다상회로, 제3고조파 왜형률이 15~33 %인 3상회로에서는 중성선의 단면적을 선도체 이상으로 하도록 하고 있습니다.',
-          '② 따라서 2선식 단상회로의 중성선은 선도체와 같은 굵기(선도체 단면적 이상)로 시설합니다.',
-          '③ 3상 4선식 회로에서 제3고조파 왜형률이 33 %를 초과하는 경우에는 중성선에 고조파 전류가 겹쳐 흐르므로 전류용량을 더 크게 설계해야 합니다.',
-          '④ 선택지 ①·②처럼 가늘게 하면 중성선 과열과 전압강하 위험이 커집니다.'
-        ],
-        formulas: [
-          '중성선 단면적 ≥ 선도체: 2선식 단상회로',
-          '중성선 ≥ 선도체: 선도체 Cu 16 mm² (Al 25 mm²) 이하 다상회로',
-          '중성선 ≥ 선도체: 제3고조파 왜형률 15~33 %인 3상회로'
-        ],
-        tip: '“단상 2선식이거나, 굵기가 16 mm² 이하이거나, 고조파가 15~33 %”이면 중성선을 선도체보다 가늘게 하지 않습니다.'
-      },
-      {
-        id: 'kc-13',
-        subject: '전기설비기술기준',
-        subjectKey: 'facility',
-        title: '옥내 저압전선으로 나전선을 사용할 수 있는 경우',
-        question: 'KEC 231.4에 따라 옥내 저압전선에 나전선을 사용할 수 있는 경우로 옳지 않은 것은?',
-        options: [
-          '애자공사에 의한 전기로용 전선',
-          '버스덕트공사',
-          '라이팅덕트공사',
-          '합성수지관공사'
-        ],
-        answer: 3,
-        explanation: [
-          '① 옥내의 저압전선에는 원칙적으로 나전선을 사용할 수 없습니다(KEC 231.4).',
-          '② 예외적으로 애자공사에 의한 전기로용 전선, 부식하는 장소나 출입이 제한된 장소의 전선, 버스덕트공사, 라이팅덕트공사, 접촉전선 등은 나전선을 사용할 수 있습니다.',
-          '③ 합성수지관공사는 전선을 관 속에 넣는 공사로, 절연전선을 사용해야 하며 나전선은 사용할 수 없습니다.',
-          '④ 나전선은 절연 피복이 없어 감전·단락 위험이 크므로 허용되는 곳도 사람이 쉽게 접촉하지 않는 장소로 제한됩니다.'
-        ],
-        formulas: [
-          '원칙: 옥내 저압전선에 나전선 사용 금지 (KEC 231.4)',
-          '예외: 애자공사 전기로용·부식 장소·출입 제한 장소, 버스덕트, 라이팅덕트, 접촉전선',
-          '저압 옥내배선 원칙: 단면적 2.5 mm² 이상 연동선'
-        ],
-        tip: '“관 속(합성수지관·금속관)”에는 나전선을 넣지 않습니다. 덕트 중에서도 버스덕트·라이팅덕트는 예외입니다.'
-      },
-      {
-        id: 'kc-14',
-        subject: '전기설비기술기준',
-        subjectKey: 'facility',
-        title: 'KEC 시행으로 폐지된 접지공사의 구분',
-        question: '2021년 KEC 시행과 함께 폐지되어 더 이상 사용하지 않는 접지공사의 구분으로 옳은 것은?',
-        options: [
-          '제1종·제2종·제3종·특별 제3종 접지공사',
-          '계통접지·보호접지·피뢰시스템 접지',
-          '단독접지·공통접지·통합접지',
-          'TN 계통·TT 계통·IT 계통'
-        ],
-        answer: 0,
-        explanation: [
-          '① 2021년 KEC 시행 전에는 접지공사를 제1종·제2종·제3종·특별 제3종 접지공사로 구분했으나, KEC 시행으로 이 종별 구분은 폐지되었습니다.',
-          '② 현재는 접지의 “목적”에 따라 계통접지·보호접지·피뢰시스템 접지로(선택지 ②), “시설 방식”에 따라 단독접지·공통접지·통합접지로(선택지 ③) 구분합니다.',
-          '③ 선택지 ④의 TN·TT·IT는 저압 배전계통의 접지 방식 분류입니다.',
-          '④ 시험에서 옛 문제의 “제1종 접지공사” 같은 표현이 그대로 나오면 폐지된 기준임을 기억해야 합니다.'
-        ],
-        formulas: [
-          '폐지: 제1종·제2종·제3종·특별 제3종 접지공사 (2021 KEC 시행 전)',
-          '목적별 분류: 계통접지 · 보호접지 · 피뢰시스템 접지 (KEC 141)',
-          '시설 방식: 단독접지 · 공통접지 · 통합접지'
-        ],
-        tip: '“종별접지(1·2·3종·특별3종)는 옛말, 지금은 목적별(계통·보호·피뢰)과 방식별(단독·공통·통합)”로 정리하세요.'
-      },
-      {
-        id: 'kc-15',
-        subject: '전기설비기술기준',
-        subjectKey: 'facility',
-        title: '목적별 접지시스템의 구분',
-        question: 'KEC 141에 따른 접지시스템의 “목적별” 구분으로 옳은 것은?',
-        options: [
-          '단독접지·공통접지·통합접지',
-          '계통접지·보호접지·피뢰시스템 접지',
-          '제1종·제2종·제3종 접지',
-          'TN 계통·TT 계통·IT 계통'
-        ],
-        answer: 1,
-        explanation: [
-          '① KEC 141은 접지를 목적에 따라 계통접지, 보호접지, 피뢰시스템 접지로 구분합니다.',
-          '② 계통접지: 전력계통의 한 점(변압기 중성점 등)을 대지에 접속, 보호접지: 감전방지를 위해 기계기구의 금속제 외함 등을 접속, 피뢰시스템 접지: 뇌격 전류를 대지로 흘리는 접지입니다.',
-          '③ 선택지 ①의 단독·공통·통합접지는 “시설 방식”에 따른 구분입니다.',
-          '④ 선택지 ④의 TN·TT·IT는 저압 배전계통의 접지 방식 분류이고, 선택지 ③은 이미 폐지된 종별 접지공사입니다.'
-        ],
-        formulas: [
-          '목적별: 계통접지 · 보호접지 · 피뢰시스템 접지 (KEC 141)',
-          '시설 방식별: 단독접지 · 공통접지 · 통합접지',
-          '저압 계통 접지방식: TN · TT · IT'
-        ],
-        tip: '“목적 = 계·보·피, 방식 = 단·공·통”으로 짝지어 기억하세요.'
-      },
-      {
-        id: 'kc-16',
-        subject: '전기설비기술기준',
-        subjectKey: 'facility',
-        title: '피뢰시스템이 접속되는 접지도체의 최소 단면적',
-        question: 'KEC에 따라 피뢰시스템이 접속되는 접지도체의 최소 단면적(구리 기준)은?',
-        options: [
-          '6 mm² 이상',
-          '10 mm² 이상',
-          '16 mm² 이상',
-          '25 mm² 이상'
-        ],
-        answer: 2,
-        explanation: [
-          '① KEC 142.3.1은 피뢰시스템이 접속되는 접지도체의 최소 단면적을 구리 16 mm² 이상으로 정하고 있습니다.',
-          '② 뇌서지 전류는 크고 순간적이므로 일반 접지도체(구리 6 mm² 이상, 선택지 ①)보다 굵은 도체를 사용합니다.',
-          '③ 변압기 중성점 접지도체도 공칭단면적 16 mm² 이상이 원칙이고, 7 kV 이하의 전로 등에 접속하는 경우에만 6 mm² 이상으로 할 수 있습니다.',
-          '④ 접지도체는 기계적 강도와 뇌전류에 대한 내열성을 함께 만족해야 합니다.'
-        ],
-        formulas: [
-          '피뢰시스템 접속 접지도체: 구리 16 mm² 이상',
-          '일반 접지도체(고장전류 작음): 구리 6 mm² 이상, 철 50 mm² 이상',
-          '변압기 중성점 접지도체: 16 mm² 이상 (7 kV 이하 전로 등 6 mm² 이상)'
-        ],
-        tip: '“피뢰 = 16, 보통 = 6”입니다. 피뢰도선(뇌전류 도통경로)의 최소 단면적도 구리 16 mm² 이상으로 같습니다.'
-      },
-      {
-        id: 'kc-17',
-        subject: '전기설비기술기준',
-        subjectKey: 'facility',
-        title: '배전회로·대용량 분기회로의 최대 차단시간',
-        question: 'KEC 211.2.3에 따라 배전회로(간선) 또는 32 A를 초과하는 분기회로에 대한 과전류차단기의 최대 차단시간으로 옳은 것은?',
-        options: [
-          'TN 계통 0.4초, TT 계통 0.2초',
-          'TN 계통 1초, TT 계통 0.5초',
-          'TN 계통 0.2초, TT 계통 0.07초',
-          'TN 계통 5초, TT 계통 1초'
-        ],
-        answer: 3,
-        explanation: [
-          '① 32 A 이하의 분기회로는 KEC 표 211.2-1의 대지전압별 차단시간(예: 220 V TN 0.4초, TT 0.2초)을 적용합니다.',
-          '② 배전회로(간선)나 32 A를 초과하는 분기회로는 표 211.2-1의 적용 대상이 아니고, TN 계통 5초 이하, TT 계통 1초 이하를 적용합니다(KEC 211.2.3).',
-          '③ 따라서 선택지 ④가 옳으며, 선택지 ①·③은 32 A 이하 분기회로에 적용되는 값입니다.',
-          '④ 차단시간 기준은 감전 시 인체에 흐르는 전류의 크기와 지속시간을 제한하기 위해 정해져 있습니다.'
-        ],
-        formulas: [
-          '32 A 이하 분기회로: 표 211.2-1 (220 V TN 0.4 s / TT 0.2 s)',
-          '배전회로·32 A 초과 분기회로: TN 5 s 이하, TT 1 s 이하 (KEC 211.2.3)',
-          '대지전압 U₀: 대지에서의 공칭 교류전압 [V]'
-        ],
-        tip: '“32 A 이하는 표, 초과·간선은 TN 5초·TT 1초”로 구분해 기억하세요.'
-      },
-      {
-        id: 'kc-18',
-        subject: '전기설비기술기준',
-        subjectKey: 'facility',
-        title: '절연저항 측정이 곤란한 경우의 절연성능 판정',
-        question: '정전이 어려워 절연저항 측정이 곤란한 전로에서 그 전로의 절연성능이 적합한 것으로 보는 기준은? (KEC 132)',
-        options: [
-          '저항 성분의 누설전류가 1 mA 이하',
-          '저항 성분의 누설전류가 10 mA 이하',
-          '저항 성분의 누설전류가 30 mA 이하',
-          '저항 성분의 누설전류가 100 mA 이하'
-        ],
-        answer: 0,
-        explanation: [
-          '① KEC 132는 정전이 어려워 절연저항 측정이 곤란한 경우, 저항 성분의 누설전류를 측정하여 1 mA 이하이면 그 전로의 절연성능이 적합한 것으로 보도록 하고 있습니다.',
-          '② 누설전류에는 저항 성분(대지로 흐르는 전류)과 용량 성분(콘덴서 성분)이 있는데, 절연 열화를 판정할 때는 저항 성분의 누설전류를 봅니다.',
-          '③ 선택지 ③의 30 mA는 인체감전보호용 누전차단기의 정격감도전류 기준(30 mA 이하)과 섞은 함정입니다.',
-          '④ 절연저항 측정이 가능하면 전로의 사용전압별 기준(0.5 MΩ, 1.0 MΩ)을 적용합니다.'
-        ],
-        formulas: [
-          '정전 곤란 시: 저항 성분 누설전류 1 mA 이하 → 적합 (KEC 132)',
-          '누설전류 = 저항 성분 전류 + 용량 성분 전류',
-          '인체감전보호용 누전차단기: 30 mA 이하 · 0.03초 이하'
-        ],
-        tip: '“1 mA”는 절연성능 판정 기준, “30 mA”는 누전차단기입니다. 두 숫자를 섞지 마세요.'
-      },
-      {
-        id: 'kc-19',
-        subject: '전기설비기술기준',
-        subjectKey: 'facility',
-        title: '욕실·화장실 콘센트의 누전차단기 기준',
-        question: 'KEC 234.5.1에 따라 욕조·샤워시설이 있는 욕실·화장실에 콘센트를 시설할 때 설치하는 전류동작형 누전차단기의 기준으로 옳은 것은?',
-        options: [
-          '정격감도전류 30 mA 이하, 동작시간 0.1초 이하',
-          '정격감도전류 15 mA 이하, 동작시간 0.03초 이하',
-          '정격감도전류 15 mA 이하, 동작시간 0.1초 이하',
-          '정격감도전류 200 mA 이하, 동작시간 0.03초 이하'
-        ],
-        answer: 1,
-        explanation: [
-          '① 물에 젖어 인체 저항이 매우 낮아지는 욕실·화장실에서는 감전 위험이 크므로, 일반 인체감전보호용(30 mA·0.03초)보다 더 예민한 누전차단기를 시설합니다.',
-          '② KEC 234.5.1의 기준은 정격감도전류 15 mA 이하, 동작시간 0.03초 이하입니다.',
-          '③ 선택지 ①의 30 mA·0.1초는 일반 인체감전보호용 기준(30 mA 이하·0.03초 이하)과도 다른 조합이고, 선택지 ④의 200 mA·0.1초는 정격전부하전류 50 A 이상 기기에 허용되는 완화 기준입니다.',
-          '④ 욕조·샤워시설이 있는 욕실·화장실의 콘센트는 이 누전차단기로 추가 보호해야 합니다.'
-        ],
-        formulas: [
-          '욕조·샤워시설 욕실·화장실 콘센트: 15 mA 이하 · 0.03초 이하 (KEC 234.5.1)',
-          '인체감전보호용: 30 mA 이하 · 0.03초 이하 (KEC 211.6.1)',
-          '정격전부하전류 50 A 이상 기기 예외: 200 mA 이하 · 0.1초 이내'
-        ],
-        tip: '“욕실은 15 mA” 숫자 하나만 추가로 기억하면 됩니다. 30 mA·0.03초는 일반 기준입니다.'
-      },
-      {
-        id: 'kc-20',
-        subject: '전기설비기술기준',
-        subjectKey: 'facility',
-        title: '전선로의 종류',
-        question: '전기설비기술기준상 전선로의 종류에 해당하지 않는 것은?',
-        options: [
-          '가공전선로',
-          '지중전선로',
-          '옥내전선로',
-          '옥상전선로'
-        ],
-        answer: 2,
-        explanation: [
-          '① 전기설비기술기준에서 전선로는 가공전선로, 지중전선로, 옥상전선로, 옥측전선로, 수상전선로 등으로 구분합니다.',
-          '② 가공전선로는 지지물 위에 전선을 가설한 전선로, 지중전선로는 땅속에 전선을 매설한 전선로, 옥상전선로는 건조물의 옥상에 시설한 전선로입니다.',
-          '③ “옥내전선로”라는 용어는 전기설비기술기준상 전선로의 종류가 아니며, 옥내는 전선로가 아니라 “옥내배선”으로 다룹니다.',
-          '④ 옥측전선로는 건조물의 외벽·난간 등을 따라 시설하는 전선로입니다.'
-        ],
-        formulas: [
-          '전선로 종류: 가공 · 지중 · 옥상 · 옥측 · 수상전선로 등',
-          '옥내배선: 건조물 안에 시설하는 전선(가공전선로·지중전선로와 구분)',
-          '전압 구분: 저압 1 kV(교류)·1.5 kV(직류) 이하, 고압 7 kV 이하, 특고압 7 kV 초과'
-        ],
-        tip: '“전선로”에는 옥내가 없고, 건물 안은 “옥내배선”입니다. 옥상·옥측은 전선로로 봅니다.'
-      }
-    ];
-
-    /* ==========================================================
-       상태 및 유틸리티
-       ========================================================== */
-    var state = {
-      screen: 'start',        // 'start' | 'quiz' | 'result'
-      mode: 'all',            // 'all' | 'subject' | 'wrong' | 'retry'
-      subjectKey: null,
-      modeLabel: '',
-      immediate: false,
-      ids: [],
-      answers: {},
-      checked: {},
-      index: 0,
-      graded: false,
-      results: null,
-      timeLeft: 0,
-      timeLimit: 0,
-      timerId: null,
-      autoSubmitted: false
-    };
-
-    var toastTimer = null;
-    var NUM_CIRCLES = '①②③④';
-
-    function $(id) { return document.getElementById(id); }
-
-    function numCircle(i) { return NUM_CIRCLES.charAt(i) || ''; }
-
-    function getQuestion(id) {
-      for (var i = 0; i < QUESTIONS.length; i++) {
-        if (QUESTIONS[i].id === id) return QUESTIONS[i];
-      }
-      return null;
-    }
-
-    function getSubject(key) {
-      for (var i = 0; i < SUBJECTS.length; i++) {
-        if (SUBJECTS[i].key === key) return SUBJECTS[i];
-      }
-      return null;
-    }
-
-    function readWrongs() {
-      try {
-        var raw = window.localStorage.getItem(CONFIG.storageKeyWrongs);
-        if (!raw) return [];
-        var arr = JSON.parse(raw);
-        if (!Array.isArray(arr)) return [];
-        return arr.filter(function (id) {
-          return typeof id === 'string' && !!getQuestion(id);
-        });
-      } catch (err) {
-        return [];
-      }
-    }
-
-    function writeWrongs(ids) {
-      try {
-        window.localStorage.setItem(CONFIG.storageKeyWrongs, JSON.stringify(ids));
-      } catch (err) {
-        /* 저장소를 쓸 수 없는 환경(시크릿 모드 등)에서는 조용히 넘어갑니다. */
-      }
-    }
-
-    function formatTime(sec) {
-      sec = Math.max(0, Math.floor(sec));
-      var m = Math.floor(sec / 60);
-      var s = sec % 60;
-      return (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
-    }
-
-    function scrollToTop() {
-      try { window.scrollTo({ top: 0, behavior: 'smooth' }); }
-      catch (err) { try { window.scrollTo(0, 0); } catch (e2) {} }
-    }
-
-    function scrollToQuizTop() {
-      try {
-        var el = $('quiz-root');
-        if (el && el.scrollIntoView) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        else window.scrollTo(0, 0);
-      } catch (err) {
-        try { window.scrollTo(0, 0); } catch (e2) {}
-      }
-    }
-
-    function showToast(msg) {
-      var t = $('toast');
-      if (!t) return;
-      t.textContent = msg;
-      t.classList.add('show');
-      if (toastTimer) window.clearTimeout(toastTimer);
-      toastTimer = window.setTimeout(function () { t.classList.remove('show'); }, 3200);
-    }
-
-    /* ==========================================================
-       문제 선택 · 세션 시작 · 타이머
-       ========================================================== */
-    function miniIds() {
-      /* 세 과목에서 4문항 간격으로 5문항씩 고르게 뽑아 15문항을 구성합니다. */
-      var picks = [0, 4, 8, 12, 16];
-      var out = [];
-      for (var s = 0; s < SUBJECTS.length; s++) {
-        var list = QUESTIONS.filter(function (q) { return q.subjectKey === SUBJECTS[s].key; });
-        for (var i = 0; i < picks.length; i++) {
-          if (list[picks[i]]) out.push(list[picks[i]].id);
-        }
-      }
-      return out;
-    }
-
-    function pickQuestions(kind, subjectKey) {
-      if (kind === 'all') {
-        return QUESTIONS.map(function (q) { return q.id; });
-      }
-      if (kind === 'mini') {
-        return miniIds();
-      }
-      if (kind === 'subject') {
-        return QUESTIONS.filter(function (q) { return q.subjectKey === subjectKey; }).map(function (q) { return q.id; });
-      }
-      if (kind === 'wrong') {
-        var wrong = readWrongs();
-        return QUESTIONS.filter(function (q) { return wrong.indexOf(q.id) !== -1; }).map(function (q) { return q.id; });
-      }
-      return [];
-    }
-
-    function startQuiz(kind, subjectKey) {
-      var ids;
-      var label;
-      if (kind === 'subject') {
-        var subj = getSubject(subjectKey);
-        if (!subj) return;
-        ids = pickQuestions('subject', subjectKey);
-        label = subj.name + ' 20문항 집중 풀기';
-      } else if (kind === 'mini') {
-        ids = pickQuestions('mini');
-        label = '미니 15문항 스피드 모드';
-      } else if (kind === 'wrong') {
-        ids = pickQuestions('wrong');
-        label = '오답 다시 풀기';
-      } else {
-        kind = 'all';
-        ids = pickQuestions('all');
-        label = '전체 60문항 실전 모의고사';
-      }
-      if (!ids.length) {
-        showToast('풀 문항이 없습니다.');
-        return;
-      }
-      beginSession(ids, label, kind, kind === 'subject' ? subjectKey : null);
-    }
-
-    function startCustom(ids, label) {
-      if (!ids || !ids.length) return;
-      beginSession(ids.slice(), label, 'retry', null);
-    }
-
-    function beginSession(ids, label, kind, subjectKey) {
-      stopTimer();
-      state.mode = kind;
-      state.subjectKey = subjectKey || null;
-      state.modeLabel = label;
-      state.ids = ids;
-      state.answers = {};
-      state.checked = {};
-      state.index = 0;
-      state.graded = false;
-      state.results = null;
-      state.autoSubmitted = false;
-      state.timeLimit = ids.length * CONFIG.secondsPerQuestion;
-      state.timeLeft = state.timeLimit;
-      state.screen = 'quiz';
-      render();
-      scrollToQuizTop();
-      startTimer();
-    }
-
-    function startTimer() {
-      stopTimer();
-      state.timerId = window.setInterval(tick, 1000);
-    }
-
-    function stopTimer() {
-      if (state.timerId !== null && state.timerId !== undefined) {
-        window.clearInterval(state.timerId);
-        state.timerId = null;
-      }
-    }
-
-    function tick() {
-      if (state.screen !== 'quiz' || state.graded) return;
-      state.timeLeft -= 1;
-      if (state.timeLeft <= 0) {
-        state.timeLeft = 0;
-        updateTimerDisplay();
-        finalize(true);
-        return;
-      }
-      updateTimerDisplay();
-    }
-
-    function updateTimerDisplay() {
-      var nodes = document.querySelectorAll('.js-timer');
-      for (var i = 0; i < nodes.length; i++) nodes[i].textContent = formatTime(state.timeLeft);
-      var boxes = document.querySelectorAll('.js-timer-box');
-      for (var j = 0; j < boxes.length; j++) {
-        if (state.timeLeft <= 60) boxes[j].classList.add('is-low');
-        else boxes[j].classList.remove('is-low');
-      }
-    }
-
-    /* ==========================================================
-       답안 선택 · 이동 · 제출 · 채점
-       ========================================================== */
-    function countAnswered() {
-      var n = 0;
-      for (var i = 0; i < state.ids.length; i++) {
-        if (state.answers[state.ids[i]] !== undefined) n++;
-      }
-      return n;
-    }
-
-    function selectOption(qid, idx) {
-      if (state.screen !== 'quiz' || state.graded) return;
-      if (idx < 0 || idx > 3) return;
-      if (state.immediate && state.checked[qid]) return; // 즉시 채점: 한 번 제출한 문항은 변경 불가
-      state.answers[qid] = idx;
-      if (state.immediate) state.checked[qid] = true;
-      render();
-      if (state.immediate) {
-        try {
-          var sol = document.querySelector('.solution');
-          if (sol && sol.scrollIntoView) sol.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-        } catch (err) {}
-      }
-    }
-
-    function goTo(index) {
-      if (state.screen !== 'quiz') return;
-      if (index < 0) index = 0;
-      if (index > state.ids.length - 1) index = state.ids.length - 1;
-      state.index = index;
-      render();
-      scrollToQuizTop();
-    }
-
-    function nextQuestion() {
-      if (state.screen !== 'quiz') return;
-      if (state.index < state.ids.length - 1) goTo(state.index + 1);
-    }
-
-    function prevQuestion() {
-      if (state.screen !== 'quiz') return;
-      if (state.index > 0) goTo(state.index - 1);
-    }
-
-    function computeResults() {
-      var total = state.ids.length;
-      var correct = 0;
-      var wrongIds = [];
-      var unanswered = 0;
-      var perSubject = {};
-      for (var i = 0; i < state.ids.length; i++) {
-        var id = state.ids[i];
-        var q = getQuestion(id);
-        if (!q) continue;
-        if (!perSubject[q.subject]) perSubject[q.subject] = { name: q.subject, total: 0, correct: 0 };
-        perSubject[q.subject].total += 1;
-        var a = state.answers[id];
-        if (a === undefined || a === null) unanswered += 1;
-        if (a === q.answer) {
-          correct += 1;
-          perSubject[q.subject].correct += 1;
-        } else {
-          wrongIds.push(id);
-        }
-      }
-      var score = total ? Math.round(correct / total * 100) : 0;
-      return {
-        total: total,
-        correct: correct,
-        wrongIds: wrongIds,
-        unanswered: unanswered,
-        score: score,
-        passed: score >= CONFIG.passScore,
-        perSubject: perSubject,
-        timeUsed: Math.max(0, state.timeLimit - state.timeLeft)
-      };
-    }
-
-    function persistWrongs() {
-      var prev = readWrongs();
-      var set = {};
-      for (var i = 0; i < prev.length; i++) set[prev[i]] = true;
-      for (var j = 0; j < state.ids.length; j++) {
-        var id = state.ids[j];
-        var q = getQuestion(id);
-        if (!q) continue;
-        if (state.answers[id] === q.answer) delete set[id];
-        else set[id] = true;
-      }
-      var next = [];
-      for (var k = 0; k < QUESTIONS.length; k++) {
-        if (set[QUESTIONS[k].id]) next.push(QUESTIONS[k].id);
-      }
-      writeWrongs(next);
-    }
-
-    function finalize(auto) {
-      if (state.graded || state.screen !== 'quiz') return;
-      stopTimer();
-      state.results = computeResults();
-      state.graded = true;
-      state.autoSubmitted = !!auto;
-      persistWrongs();
-      state.screen = 'result';
-      render();
-      scrollToTop();
-    }
-
-    function submitQuiz(auto) {
-      if (state.screen !== 'quiz' || state.graded) return;
-      if (!auto) {
-        var unanswered = state.ids.length - countAnswered();
-        if (unanswered > 0) {
-          var ok = window.confirm('아직 풀지 않은 문항이 ' + unanswered + '개 있습니다.\n그래도 채점하시겠습니까?');
-          if (!ok) return;
-        }
-      }
-      finalize(!!auto);
-    }
-
-    function backToStart(force) {
-      if (state.screen === 'quiz' && !state.graded && !force) {
-        if (countAnswered() > 0) {
-          var ok = window.confirm('지금까지 푼 답안은 저장되지 않습니다. 처음으로 돌아갈까요?');
-          if (!ok) return;
-        }
-      }
-      stopTimer();
-      state.screen = 'start';
-      state.graded = false;
-      state.results = null;
-      state.ids = [];
-      state.answers = {};
-      state.checked = {};
-      state.index = 0;
-      state.subjectKey = null;
-      render();
-      scrollToTop();
-    }
-
-    function restartQuiz() {
-      if (state.mode === 'retry') {
-        startCustom(state.ids.slice(), '틀린 문항 다시 풀기');
-      } else if (state.mode === 'subject' && state.subjectKey) {
-        startQuiz('subject', state.subjectKey);
-      } else if (state.mode === 'mini') {
-        startQuiz('mini');
-      } else if (state.mode === 'wrong') {
-        if (pickQuestions('wrong').length === 0) {
-          backToStart(true);
-          showToast('저장된 오답이 모두 사라졌습니다. 처음 화면으로 돌아갑니다.');
-        } else {
-          startQuiz('wrong');
-        }
-      } else {
-        startQuiz('all');
-      }
-    }
-
-    /* ==========================================================
-       공통 HTML 조각
-       ========================================================== */
-    function adSlotHtml(label) {
-      if (!CONFIG.adsEnabled) return '';
-      return '<div class="ad-slot" role="complementary" aria-label="광고 영역">' +
-        '<div class="ad-label">ADVERTISEMENT · 광고</div>' +
-        '<div class="ad-placeholder"><strong>Google AdSense 배너 자리 예시</strong><span>승인 후 이 영역에 AdSense 광고 단위 코드를 붙여넣으세요. (' + label + ')</span></div>' +
-        '</div>';
-    }
-
-    function coupangHtml() {
-      return '<section class="coupang-box" aria-label="쿠팡 파트너스 추천 배너">' +
-        '<div class="cp-head">' +
-          '<span class="cp-kicker">쿠팡 파트너스</span>' +
-          '<h2>합격 준비물, 쿠팡에서 한 번에</h2>' +
-          '<p>전기기능사 필기·실기 준비에 필요한 학습 도구를 쿠팡에서 찾아보세요.</p>' +
-        '</div>' +
-        '<div class="coupang-banner-wrap">' +
-          '<a href="https://link.coupang.com/a/jU7ZY69Cyi" target="_blank" referrerpolicy="unsafe-url"><img src="https://ads-partners.coupang.com/banners/1026371?trackingCode=AF8819453&subId=&traceId=V0-301-879dd1202e5c73b2-I1026371&w=728&h=90" alt="쿠팡 파트너스 추천 배너"></a>' +
-        '</div>' +
-        '<div class="cp-items" aria-label="추천 상품">' +
-          '<div class="cp-item">' +
-            '<h3 class="cp-item-title">전기기능사 기본서</h3>' +
-            '<div class="cp-item-frame">' +
-              '<iframe src="https://coupa.ng/csl0Sy" width="120" height="240" frameborder="0" scrolling="no" referrerpolicy="unsafe-url"></iframe>' +
-            '</div>' +
-            '<a class="cp-item-link" href="https://link.coupang.com/a/jU76Pyyd7k" target="_blank" rel="noopener noreferrer" referrerpolicy="unsafe-url">쿠팡에서 보기</a>' +
-          '</div>' +
-          '<div class="cp-item">' +
-            '<h3 class="cp-item-title">공구·공학용 계산기</h3>' +
-            '<div class="cp-item-frame">' +
-              '<iframe src="https://coupa.ng/csl07l" width="120" height="240" frameborder="0" scrolling="no" referrerpolicy="unsafe-url"></iframe>' +
-            '</div>' +
-            '<a class="cp-item-link" href="https://link.coupang.com/a/jU8iicKmhE" target="_blank" rel="noopener noreferrer" referrerpolicy="unsafe-url">쿠팡에서 보기</a>' +
-          '</div>' +
-        '</div>' +
-        '<p class="cp-disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>' +
-        '</section>';
-    }
-
-    function omrBubblesHtml() {
-      var html = '';
-      for (var i = 0; i < state.ids.length; i++) {
-        var id = state.ids[i];
-        var q = getQuestion(id);
-        var ans = state.answers[id];
-        var cls = 'omr-bubble';
-        var status = '미응답';
-        if (state.immediate && state.checked[id]) {
-          if (ans === q.answer) { cls += ' is-correct'; status = '정답'; }
-          else { cls += ' is-wrong'; status = '오답'; }
-        } else if (ans !== undefined) {
-          cls += ' is-answered';
-          status = '응답';
-        }
-        if (state.screen === 'quiz' && i === state.index) cls += ' is-current';
-        html += '<button type="button" class="' + cls + '" data-action="goto" data-index="' + i + '" aria-label="' + (i + 1) + '번 문항 ' + status + '">' + (i + 1) + '</button>';
-      }
-      return html;
-    }
-
-    function omrSubjectHtml() {
-      if (state.mode !== 'all' && state.mode !== 'mini' && state.mode !== 'subject') return '';
-      var segs = [];
-      for (var i = 0; i < state.ids.length; i++) {
-        var q = getQuestion(state.ids[i]);
-        if (!q) continue;
-        var last = segs[segs.length - 1];
-        if (last && last.name === q.subject) last.end = i + 1;
-        else segs.push({ name: q.subject, start: i + 1, end: i + 1 });
-      }
-      if (!segs.length || segs.length > 3) return '';
-      return '<div class="omr-subjects" aria-hidden="true">' + segs.map(function (s) {
-        return '<span class="omr-subj">' + s.start + '–' + s.end + ' ' + s.name + '</span>';
-      }).join('') + '</div>';
-    }
-
-    /* ==========================================================
-       렌더링 : 시작 화면
-       ========================================================== */
-    function renderStartHtml() {
-      var wrongIds = readWrongs();
-      var bySubject = {};
-      for (var i = 0; i < wrongIds.length; i++) {
-        var q = getQuestion(wrongIds[i]);
-        if (q) bySubject[q.subject] = (bySubject[q.subject] || 0) + 1;
-      }
-      var chips = '';
-      for (var j = 0; j < SUBJECTS.length; j++) {
-        var n = bySubject[SUBJECTS[j].name];
-        if (n) chips += '<span class="chip">' + SUBJECTS[j].name + ' ' + n + '문항</span>';
-      }
-      var subjectBtns = SUBJECTS.map(function (s) {
-        return '<button type="button" class="subject-btn subject-' + s.key + '" data-action="start-subject" data-subject="' + s.key + '">' +
-          '<span class="subject-badge subject-' + s.key + '">' + s.name + '</span>' +
-          '<span class="subject-btn-sub">20문항 · 20분</span><span class="arrow">→</span></button>';
-      }).join('');
-      var bankCols = SUBJECTS.map(function (s) {
-        var items = QUESTIONS.filter(function (q) { return q.subjectKey === s.key; }).map(function (q) {
-          return '<li>' + q.title + '</li>';
-        }).join('');
-        return '<div><h3><span class="subject-badge subject-' + s.key + '">' + s.name + '</span></h3><ol>' + items + '</ol></div>';
-      }).join('');
-
-      return '<div class="start-wrap">' +
-        '<div class="mode-grid">' +
-          '<article class="mode-card mode-featured">' +
-            '<div class="mode-top"><span class="mode-badge">실전</span><span class="mode-time">⏱ 60분</span></div>' +
-            '<h2>전체 60문항 실전 모의고사</h2>' +
-            '<p>전기이론 · 전기기기 · 전기설비기술기준을 각 20문항씩, 실제 시험처럼 1문항당 1분(총 60분)의 제한시간으로 풀어 봅니다.</p>' +
-            '<ul class="mode-list"><li>3과목 60문항 (과목당 20문항)</li><li>제한시간 60분 · 시간 종료 시 자동 제출</li><li>100점 환산 60점 이상 합격</li></ul>' +
-            '<button type="button" class="btn btn-primary btn-lg btn-block" data-action="start-all">실전 모의고사 시작</button>' +
-          '</article>' +
-          '<article class="mode-card">' +
-            '<div class="mode-top"><span class="mode-badge badge-soft">과목별</span><span class="mode-time">⏱ 20분</span></div>' +
-            '<h2>과목별 20문항 집중 풀기</h2>' +
-            '<p>약한 과목만 골라 20문항씩 집중적으로 연습합니다.</p>' +
-            '<div class="subject-btns">' + subjectBtns + '</div>' +
-          '</article>' +
-          '<article class="mode-card">' +
-            '<div class="mode-top"><span class="mode-badge badge-amber">오답</span><span class="mode-time">' + (wrongIds.length ? wrongIds.length + '문항 저장됨' : '저장된 오답 없음') + '</span></div>' +
-            '<h2>오답만 다시 풀기</h2>' +
-            '<p>이 브라우저에 저장된 틀린 문항만 모아 다시 풉니다. 맞히면 오답 목록에서 빠집니다.</p>' +
-            (wrongIds.length ? '<div class="wrong-chips">' + chips + '</div>' : '<p class="empty-note">아직 저장된 오답이 없습니다. 모의고사를 한 번 풀면 틀린 문항이 여기에 모입니다.</p>') +
-            '<button type="button" class="btn btn-amber btn-lg btn-block" data-action="start-wrong"' + (wrongIds.length ? '' : ' disabled') + '>오답만 다시 풀기' + (wrongIds.length ? ' (' + wrongIds.length + ')' : '') + '</button>' +
-          '</article>' +
-          '<article class="mode-card mode-wide">' +
-            '<div class="mode-wide-main">' +
-              '<div class="mode-top" style="justify-content:flex-start;gap:8px"><span class="mode-badge badge-soft">미니</span><span class="mode-time">⏱ 15문항 · 15분</span></div>' +
-              '<h2>미니 15문항 스피드 모드</h2>' +
-              '<p>세 과목에서 5문항씩 고르게 뽑은 15문항으로, 시험 전 짧게 실전 감각을 점검합니다.</p>' +
-            '</div>' +
-            '<button type="button" class="btn btn-outline" data-action="start-mini">미니 모의고사 시작</button>' +
-          '</article>' +
-        '</div>' +
-        '<div class="grade-mode card">' +
-          '<div class="grade-mode-text"><strong>채점 방식</strong><span>문항을 풀면서 바로 해설을 볼지, 마지막에 한 번에 채점할지 선택하세요.</span></div>' +
-          '<div class="segmented" role="radiogroup" aria-label="채점 방식">' +
-            '<label class="seg-option' + (!state.immediate ? ' is-checked' : '') + '"><input type="radio" name="gradeMode" value="final"' + (!state.immediate ? ' checked' : '') + ' data-action="grade-mode"><span>최종 채점</span></label>' +
-            '<label class="seg-option' + (state.immediate ? ' is-checked' : '') + '"><input type="radio" name="gradeMode" value="immediate"' + (state.immediate ? ' checked' : '') + ' data-action="grade-mode"><span>즉시 채점</span></label>' +
-          '</div>' +
-        '</div>' +
-        '<details class="bank-preview card">' +
-          '<summary>이번 사이트의 60문항 구성 미리보기 (과목별 주제)</summary>' +
-          '<div class="bank-cols">' + bankCols + '</div>' +
-        '</details>' +
-        '<p class="start-footnote">모든 문항은 전기기능사 필기 출제기준(2024~2027)을 바탕으로 새로 쓴 연습문제이며, KEC는 2026년 1월 5일 시행 기준을 반영했습니다.</p>' +
-      '</div>';
-    }
-
-    /* ==========================================================
-       렌더링 : 풀이 화면
-       ========================================================== */
-    function renderSolutionHtml(q, userAns) {
-      var correct = userAns === q.answer;
-      var verdict = correct
-        ? '✓ 정답입니다! 정답은 ' + numCircle(q.answer) + '입니다.'
-        : '✗ 아쉽네요. 정답은 ' + numCircle(q.answer) + '입니다.';
-      var steps = q.explanation.map(function (s) { return '<p class="step">' + s + '</p>'; }).join('');
-      var forms = q.formulas.map(function (f) { return '<li>' + f + '</li>'; }).join('');
-      return '<div class="solution">' +
-        '<div class="verdict ' + (correct ? 'ok' : 'bad') + '">' + verdict + '</div>' +
-        '<div class="explain-block"><h3>단계별 풀이</h3>' + steps + '</div>' +
-        '<div class="formula-box"><h3>핵심 공식</h3><ul>' + forms + '</ul></div>' +
-        (q.tip ? '<p class="tip"><strong>암기 포인트</strong>' + q.tip + '</p>' : '') +
-        '</div>';
-    }
-
-    function renderQuizHtml() {
-      var total = state.ids.length;
-      var q = getQuestion(state.ids[state.index]);
-      var userAns = state.answers[q.id];
-      var locked = state.immediate && !!state.checked[q.id];
-      var answeredCount = countAnswered();
-      var isLast = state.index === total - 1;
-      var optHtml = q.options.map(function (opt, i) {
-        var cls = 'option';
-        var tags = '';
-        var isSel = userAns === i;
-        if (locked) {
-          if (i === q.answer) { cls += ' is-correct'; tags += '<span class="opt-tag opt-tag-correct">정답</span>'; }
-          else if (isSel) { cls += ' is-wrong'; tags += '<span class="opt-tag opt-tag-wrong">내 선택</span>'; }
-        } else if (isSel) {
-          cls += ' is-selected';
-        }
-        return '<button type="button" class="' + cls + '" data-action="select-option" data-qid="' + q.id + '" data-idx="' + i + '" aria-pressed="' + (isSel ? 'true' : 'false') + '"' + (locked ? ' disabled' : '') + '>' +
-          '<span class="opt-num">' + numCircle(i) + '</span><span class="opt-text">' + opt + '</span>' + tags + '</button>';
-      }).join('');
-      var nextLabel = isLast ? (state.immediate ? '결과 보기' : '채점하기') : '다음 문항 →';
-      var nextAction = isLast ? 'submit' : 'next';
-      var nextClass = isLast ? 'btn btn-amber' : 'btn btn-primary';
-      var bubbles = omrBubblesHtml();
-
-      return '<div class="quiz-layout">' +
-        '<div class="quiz-main">' +
-          '<div class="quiz-topbar card">' +
-            '<div class="quiz-topbar-left">' +
-              '<span class="pill pill-navy">' + state.modeLabel + '</span>' +
-              '<span class="pill ' + (state.immediate ? 'pill-amber' : 'pill-soft') + '">' + (state.immediate ? '즉시 채점' : '최종 채점') + '</span>' +
-              '<button type="button" class="link-btn" data-action="quit">처음으로</button>' +
-            '</div>' +
-            '<div class="timer js-timer-box' + (state.timeLeft <= 60 ? ' is-low' : '') + '" aria-label="남은 시간">' +
-              '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6M12 2v3"/></svg>' +
-              '<span class="js-timer">' + formatTime(state.timeLeft) + '</span>' +
-            '</div>' +
-          '</div>' +
-          '<div class="omr-strip" aria-label="문항 번호 빠른 이동">' + bubbles + '</div>' +
-          '<article class="quiz-card card">' +
-            '<div class="q-head">' +
-              '<span class="subject-badge subject-' + q.subjectKey + '">' + q.subject + '</span>' +
-              '<span class="q-count">문제 <strong>' + (state.index + 1) + '</strong> / ' + total + '</span>' +
-              '<span class="q-type">4지 택일형 · 1문항 ' + CONFIG.secondsPerQuestion + '초 기준</span>' +
-            '</div>' +
-            '<h2 class="q-text">' + q.question + '</h2>' +
-            (q.figure ? '<figure class="q-figure">' + q.figure + '</figure>' : '') +
-            '<div class="options" role="group" aria-label="선택지">' + optHtml + '</div>' +
-            (locked ? renderSolutionHtml(q, userAns) : '') +
-            '<div class="q-nav">' +
-              '<button type="button" class="btn btn-outline" data-action="prev"' + (state.index === 0 ? ' disabled' : '') + '>← 이전</button>' +
-              '<span class="q-nav-center">' + answeredCount + ' / ' + total + ' 문항 응답</span>' +
-              '<button type="button" class="' + nextClass + '" data-action="' + nextAction + '">' + nextLabel + '</button>' +
-            '</div>' +
-          '</article>' +
-        '</div>' +
-        '<aside class="omr-side card" aria-label="OMR 답안지">' +
-          '<div class="omr-head"><h2>OMR 답안지</h2><span class="omr-count">' + answeredCount + '/' + total + '</span></div>' +
-          '<div class="omr-progress"><span style="width:' + (total ? Math.round(answeredCount / total * 100) : 0) + '%"></span></div>' +
-          omrSubjectHtml() +
-          '<div class="omr-grid">' + bubbles + '</div>' +
-          '<div class="omr-legend">' +
-            '<span><i class="dot dot-current"></i>현재</span>' +
-            '<span><i class="dot dot-answered"></i>응답</span>' +
-            '<span><i class="dot dot-correct"></i>정답</span>' +
-            '<span><i class="dot dot-wrong"></i>오답</span>' +
-          '</div>' +
-          '<button type="button" class="btn btn-amber btn-block" data-action="submit">' + (state.immediate ? '결과 보기' : '채점하기') + '</button>' +
-          '<button type="button" class="link-btn" data-action="quit">시험 중단하고 처음으로</button>' +
-        '</aside>' +
-      '</div>';
-    }
-
-    /* ==========================================================
-       렌더링 : 결과 · 문항별 해설
-       ========================================================== */
-    function renderReviewHtml(q, idx) {
-      var userAns = state.answers[q.id];
-      var isCorrect = userAns === q.answer;
-      var userLabel = (userAns === undefined) ? '미응답' : numCircle(userAns);
-      var opts = q.options.map(function (opt, i) {
-        var cls = '';
-        var tag = '';
-        if (i === q.answer) { cls = 'is-correct'; tag = '<span class="opt-tag opt-tag-correct">정답</span>'; }
-        else if (i === userAns) { cls = 'is-wrong'; tag = '<span class="opt-tag opt-tag-wrong">내 선택</span>'; }
-        return '<li class="' + cls + '"><span class="opt-num">' + numCircle(i) + '</span><span class="opt-text">' + opt + '</span>' + tag + '</li>';
-      }).join('');
-      var steps = q.explanation.map(function (s) { return '<p class="step">' + s + '</p>'; }).join('');
-      var forms = q.formulas.map(function (f) { return '<li>' + f + '</li>'; }).join('');
-      var verdict = isCorrect ? '✓ 정답' : (userAns === undefined ? '− 미응답' : '✗ 오답');
-      return '<details class="review-item' + (isCorrect ? '' : ' is-wrong') + '"' + (isCorrect ? '' : ' open') + '>' +
-        '<summary class="review-summary">' +
-          '<span class="review-no">Q' + (idx + 1) + '</span>' +
-          '<span class="subject-badge subject-' + q.subjectKey + '">' + q.subject + '</span>' +
-          '<span class="review-title">' + q.title + '</span>' +
-          '<span class="review-verdict ' + (isCorrect ? 'ok' : 'bad') + '">' + verdict + '</span>' +
-          '<span class="review-ans">내 답 ' + userLabel + ' · 정답 ' + numCircle(q.answer) + '</span>' +
-        '</summary>' +
-        '<div class="review-body">' +
-          '<p class="review-question">' + q.question + '</p>' +
-          (q.figure ? '<figure class="q-figure">' + q.figure + '</figure>' : '') +
-          '<ul class="review-options">' + opts + '</ul>' +
-          '<div class="solution">' +
-            '<div class="explain-block"><h3>단계별 풀이</h3>' + steps + '</div>' +
-            '<div class="formula-box"><h3>핵심 공식</h3><ul>' + forms + '</ul></div>' +
-            (q.tip ? '<p class="tip"><strong>암기 포인트</strong>' + q.tip + '</p>' : '') +
-          '</div>' +
-        '</div>' +
-      '</details>';
-    }
-
-    function renderResultHtml() {
-      var res = state.results;
-      var total = res.total;
-      var wrongAnswered = total - res.correct - res.unanswered;
-      var bars = SUBJECTS.map(function (s) {
-        var d = res.perSubject[s.name];
-        if (!d || !d.total) return '';
-        var pct = Math.round(d.correct / d.total * 100);
-        var fill = pct >= CONFIG.passScore ? 'is-pass' : 'is-fail';
-        return '<div class="bar-row"><span class="bar-label">' + s.name + '</span>' +
-          '<div class="bar-track"><div class="bar-fill ' + fill + '" style="width:' + pct + '%"></div></div>' +
-          '<span class="bar-val">' + d.correct + '/' + d.total + ' · ' + pct + '%</span></div>';
-      }).join('');
-      var review = state.ids.map(function (id, i) { return renderReviewHtml(getQuestion(id), i); }).join('');
-
-      return '<div class="result-layout">' +
-        '<section class="result-card card" aria-live="polite">' +
-          '<div class="result-top">' +
-            '<div class="score-ring" style="--pct:' + res.score + '" role="img" aria-label="환산 점수 ' + res.score + '점">' +
-              '<div class="score-inner"><strong>' + res.score + '</strong><span>점 / 100</span></div>' +
-            '</div>' +
-            '<div class="result-summary">' +
-              '<span class="pill pill-navy">' + state.modeLabel + '</span>' +
-              '<h2>' + (res.passed ? '합격 기준 충족! 🎉' : '조금만 더 다듬어 봐요') + '</h2>' +
-              '<p>' + (res.passed
-                ? '정답률 ' + res.score + '%로 합격 기준(100점 만점 60점 이상)을 넘었습니다.'
-                : '정답률 ' + res.score + '%입니다. 100점 만점에 60점 이상이면 합격 기준을 충족합니다.') + '</p>' +
-              '<div class="stat-row">' +
-                '<div class="stat"><strong>' + res.correct + '/' + total + '</strong><span>맞힌 문항</span></div>' +
-                '<div class="stat"><strong>' + wrongAnswered + '</strong><span>틀린 문항</span></div>' +
-                '<div class="stat"><strong>' + res.unanswered + '</strong><span>미응답</span></div>' +
-                '<div class="stat"><strong>' + formatTime(res.timeUsed) + '</strong><span>소요 시간</span></div>' +
-              '</div>' +
-              (state.autoSubmitted ? '<p class="notice notice-amber">제한시간이 종료되어 자동으로 제출되었습니다.</p>' : '') +
-            '</div>' +
-          '</div>' +
-          (bars ? '<div class="subject-bars">' + bars + '</div>' : '') +
-          '<div class="result-actions">' +
-            (res.wrongIds.length ? '<button type="button" class="btn btn-primary" data-action="retry-wrong">틀린 문항만 다시 풀기 (' + res.wrongIds.length + ')</button>' : '') +
-            '<button type="button" class="btn btn-outline" data-action="restart">같은 조건으로 다시 풀기</button>' +
-            '<button type="button" class="btn btn-outline" data-action="go-start">다른 모드 선택</button>' +
-            '<button type="button" class="btn btn-ghost" data-action="open-formulas">핵심 공식 정리 보기</button>' +
-          '</div>' +
-          '<p class="result-note">※ 전기기능사 필기 실제 시험은 3과목 60문항·60분이며 100점 만점에 60점 이상이면 합격입니다. 위 점수는 이번 세션(' + total + '문항)의 정답률을 100점 만점으로 환산한 값입니다.</p>' +
-        '</section>' +
-        '<section class="review card" aria-label="문항별 해설">' +
-          '<div class="review-head">' +
-            '<h2>문항별 해설</h2>' +
-            '<p>틀린 문항은 펼쳐져 있습니다. 정답 문항도 눌러서 단계별 풀이와 공식을 확인할 수 있습니다.</p>' +
-          '</div>' +
-          review +
-        '</section>' +
-        adSlotHtml('문항별 해설 하단') +
-        coupangHtml() +
-      '</div>';
-    }
-
-    function render() {
-      var root = $('quiz-root');
-      var panel = $('tab-quiz');
-      if (panel) {
-        if (state.screen === 'start') panel.classList.remove('is-playing');
-        else panel.classList.add('is-playing');
-      }
-      if (!root) return;
-      if (state.screen === 'quiz') root.innerHTML = renderQuizHtml();
-      else if (state.screen === 'result') root.innerHTML = renderResultHtml();
-      else root.innerHTML = renderStartHtml();
-      if (state.screen === 'quiz') {
-        updateTimerDisplay();
-        /* 모바일 OMR 가로 스트립이 현재 문항 번호를 가운데에 두도록 스크롤합니다. */
-        var strip = document.querySelector('.omr-strip');
-        var cur = strip ? strip.querySelector('.omr-bubble.is-current') : null;
-        if (strip && cur && strip.scrollWidth > strip.clientWidth) {
-          var sr = strip.getBoundingClientRect();
-          var cr = cur.getBoundingClientRect();
-          if (cr.left < sr.left || cr.right > sr.right) {
-            strip.scrollLeft += (cr.left - sr.left) - (sr.width - cr.width) / 2;
-          }
-        }
-      }
-    }
-
-    /* ==========================================================
-       탭 전환 · 이벤트 처리 · 초기화
-       ========================================================== */
-    function switchTab(name, opts) {
-      if (name !== 'formulas' && name !== 'about') name = 'quiz';
-      var btns = document.querySelectorAll('.tab-btn');
-      for (var i = 0; i < btns.length; i++) {
-        var on = btns[i].getAttribute('data-tab') === name;
-        btns[i].classList.toggle('is-active', on);
-        btns[i].setAttribute('aria-selected', on ? 'true' : 'false');
-      }
-      var panels = document.querySelectorAll('.tab-panel');
-      for (var j = 0; j < panels.length; j++) {
-        panels[j].hidden = (panels[j].id !== 'tab-' + name);
-      }
-      if (!opts || !opts.silent) scrollToTop();
-      try {
-        if (window.history && window.history.replaceState) {
-          window.history.replaceState(null, '', name === 'quiz' ? '#quiz' : '#' + name);
-        }
-      } catch (err) {}
-    }
-
-    function handleClick(e) {
-      var target = e.target;
-      var el = (target && target.closest) ? target.closest('[data-action]') : null;
-      if (!el) return;
-      var action = el.getAttribute('data-action');
-      if (!action) return;
-      if (el.tagName === 'A') e.preventDefault();
-
-      if (action === 'switch-tab') { switchTab(el.getAttribute('data-tab')); return; }
-      if (action === 'start-all') { startQuiz('all'); return; }
-      if (action === 'start-mini') { startQuiz('mini'); return; }
-      if (action === 'start-subject') { startQuiz('subject', el.getAttribute('data-subject')); return; }
-      if (action === 'start-wrong') { startQuiz('wrong'); return; }
-      if (action === 'select-option') { selectOption(el.getAttribute('data-qid'), parseInt(el.getAttribute('data-idx'), 10)); return; }
-      if (action === 'prev') { prevQuestion(); return; }
-      if (action === 'next') { nextQuestion(); return; }
-      if (action === 'goto') { goTo(parseInt(el.getAttribute('data-index'), 10)); return; }
-      if (action === 'submit') { submitQuiz(false); return; }
-      if (action === 'quit') { backToStart(false); return; }
-      if (action === 'retry-wrong') {
-        var ids = state.results ? state.results.wrongIds.slice() : [];
-        startCustom(ids, '틀린 문항 다시 풀기');
-        return;
-      }
-      if (action === 'restart') { restartQuiz(); return; }
-      if (action === 'go-start') { backToStart(true); return; }
-      if (action === 'open-formulas') { switchTab('formulas'); return; }
-    }
-
-    function handleChange(e) {
-      var t = e.target;
-      if (t && t.getAttribute && t.getAttribute('data-action') === 'grade-mode') {
-        state.immediate = (t.value === 'immediate');
-        if (state.screen === 'start') render();
-      }
-    }
-
-    function init() {
-      if (!CONFIG.adsEnabled && document.body) document.body.classList.add('ads-off');
-      document.addEventListener('click', handleClick);
-      document.addEventListener('change', handleChange);
-      var initial = '';
-      try { initial = (window.location.hash || '').replace('#', ''); } catch (err) { initial = ''; }
-      if (initial === 'formulas' || initial === 'about') switchTab(initial, { silent: true });
-      render();
-    }
-
-    /* 디버깅·검증용 핸들(화면에는 보이지 않음) */
-    window.__CBT__ = {
-      CONFIG: CONFIG, state: state, QUESTIONS: QUESTIONS, SUBJECTS: SUBJECTS,
-      pickQuestions: pickQuestions, miniIds: miniIds, startQuiz: startQuiz, startCustom: startCustom,
-      beginSession: beginSession, selectOption: selectOption, goTo: goTo,
-      nextQuestion: nextQuestion, prevQuestion: prevQuestion, submitQuiz: submitQuiz,
-      finalize: finalize, computeResults: computeResults, tick: tick, formatTime: formatTime,
-      readWrongs: readWrongs, writeWrongs: writeWrongs, backToStart: backToStart,
-      restartQuiz: restartQuiz, switchTab: switchTab, render: render
-    };
-
-    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
-    else init();
-  </script>
 </body>
 </html>

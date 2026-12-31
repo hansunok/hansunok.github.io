@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>전기기능사 CBT | 필기 모의고사·핵심 공식·KEC 정리 (무료 연습)</title>
-  <meta name="description" content="전기기능사 필기 대비 무료 CBT 모의고사. 전기이론·전기기기·전기설비기술기준 15문항 실전 문제, 단계별 풀이와 핵심 공식, 2026년 시행 KEC 기준 정리를 제공합니다.">
+  <meta name="description" content="전기기능사 필기 대비 무료 CBT 모의고사. 전기이론·전기기기·전기설비기술기준 60문항 실전 모의고사(60분), 과목별 20문항 집중 풀기, 단계별 풀이와 핵심 공식, 2026년 시행 KEC 기준 정리를 제공합니다.">
   <meta name="keywords" content="전기기능사, 전기기능사 필기, 전기기능사 CBT, 모의고사, 전기이론, 전기기기, 전기설비기술기준, KEC, 한국전기설비규정, 핵심 공식">
   <meta name="author" content="전기기능사 CBT">
   <meta name="robots" content="index, follow">
@@ -17,7 +17,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="전기기능사 CBT">
   <meta property="og:title" content="전기기능사 CBT | 필기 모의고사·핵심 공식·KEC 정리">
-  <meta property="og:description" content="전기이론·전기기기·전기설비기술기준 15문항 실전 모의고사와 단계별 풀이, 2026년 시행 KEC 핵심 정리를 무료로 연습하세요.">
+  <meta property="og:description" content="전기이론·전기기기·전기설비기술기준 60문항 실전 모의고사(60분)와 단계별 풀이, 2026년 시행 KEC 핵심 정리를 무료로 연습하세요.">
   <meta property="og:url" content="https://hansunok.github.io/exam_elec.html">
   <meta property="og:locale" content="ko_KR">
   <meta name="twitter:card" content="summary">
@@ -147,6 +147,22 @@
     .hero p{color:#d7e1f2;max-width:740px;margin:0 0 16px;font-size:15px}
     .hero-chips{display:flex;flex-wrap:wrap;gap:8px}
     .hero-chip{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:5px 11px;border-radius:999px;font-size:12.5px;font-weight:600;color:#eaf0fa}
+
+    /* =========================================================
+       함께 보면 좋은 페이지 (사이트 내부 링크)
+       ========================================================= */
+    .site-links{margin:22px 0 0;padding:20px 22px}
+    .site-links h2{margin:0 0 4px;font-size:17px;letter-spacing:-.01em;color:var(--navy-900)}
+    .site-links p{margin:0 0 12px;font-size:13px;color:var(--muted)}
+    .site-link-row{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+    .site-link{display:flex;flex-direction:column;gap:3px;background:var(--navy-50);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;transition:border-color .15s, background .15s}
+    .site-link:hover{border-color:var(--navy-600);background:#fff}
+    .site-link strong{font-size:13.8px;font-weight:800;color:var(--navy-900);line-height:1.4}
+    .site-link span{font-size:12px;color:var(--muted);font-weight:600;line-height:1.45}
+    .site-link.is-home{background:var(--navy-900);border-color:var(--navy-900)}
+    .site-link.is-home strong{color:#fff}
+    .site-link.is-home span{color:#cbd7ec}
+    .site-link.is-home:hover{background:var(--navy-800)}
     .tab-panel.is-playing .hero{display:none}
 
     /* =========================================================
@@ -154,6 +170,11 @@
        ========================================================= */
     .mode-grid{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:16px;margin-bottom:16px}
     .mode-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px;display:flex;flex-direction:column;gap:10px}
+    .mode-card.mode-wide{grid-column:1 / -1;flex-direction:row;align-items:center;flex-wrap:wrap;gap:12px 20px;padding:18px 22px}
+    .mode-wide-main{flex:1;min-width:220px;display:flex;flex-direction:column;gap:4px}
+    .mode-wide-main h2{font-size:17px}
+    .mode-wide-main p{font-size:13.5px}
+    .mode-card.mode-wide .btn{margin-top:0;flex:none}
     .mode-card.mode-featured{border:2px solid var(--navy-900);background:linear-gradient(180deg,#ffffff 0%,#f6f9ff 100%)}
     .mode-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
     .mode-badge{display:inline-block;background:var(--navy-900);color:#fff;font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px}
@@ -260,14 +281,16 @@
     .tip strong{color:var(--navy-800);margin-right:5px}
 
     /* OMR 사이드바 (데스크톱) */
-    .omr-side{position:sticky;top:86px;padding:18px 18px 16px}
+    .omr-side{position:sticky;top:86px;padding:16px 14px 14px;max-height:calc(100vh - 100px);overflow-y:auto;overscroll-behavior:contain}
     .omr-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
     .omr-head h2{font-size:15px;margin:0;letter-spacing:-.01em}
     .omr-count{font-size:12.5px;font-weight:800;color:var(--navy-700);background:var(--navy-50);border-radius:999px;padding:2px 9px}
     .omr-progress{height:7px;background:var(--line);border-radius:99px;overflow:hidden;margin-bottom:14px}
     .omr-progress span{display:block;height:100%;background:linear-gradient(90deg,var(--navy-700),var(--amber-500));border-radius:99px;transition:width .25s}
-    .omr-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:12px}
-    .omr-bubble{width:100%;aspect-ratio:1/1;min-width:34px;border-radius:50%;border:1.5px solid var(--line);background:#fff;font:inherit;font-weight:700;font-size:13px;color:var(--muted);cursor:pointer;display:grid;place-items:center;transition:background .12s, border-color .12s;padding:0}
+    .omr-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;margin-bottom:12px}
+    .omr-bubble{width:100%;aspect-ratio:1/1;min-width:0;border-radius:50%;border:1.5px solid var(--line);background:#fff;font:inherit;font-weight:700;font-size:12.5px;color:var(--muted);cursor:pointer;display:grid;place-items:center;transition:background .12s, border-color .12s;padding:0;line-height:1}
+    .omr-subjects{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 10px}
+    .omr-subj{font-size:11px;font-weight:700;padding:2px 7px;border-radius:999px;background:var(--navy-50);border:1px solid var(--line);color:var(--navy-700);white-space:nowrap}
     .omr-bubble:hover{border-color:var(--navy-600);color:var(--navy-800)}
     .omr-bubble.is-answered{background:var(--navy-100);border-color:var(--navy-600);color:var(--navy-800)}
     .omr-bubble.is-current{outline:3px solid var(--amber-500);outline-offset:2px;color:var(--navy-900);border-color:var(--navy-900)}
@@ -462,6 +485,7 @@
       .quiz-layout{grid-template-columns:1fr}
       .omr-side{display:none}
       .omr-strip{display:flex}
+      .site-link-row{grid-template-columns:repeat(2,1fr)}
       .mode-grid{grid-template-columns:1fr}
       .formula-grid{grid-template-columns:1fr}
       .about-grid{grid-template-columns:1fr}
@@ -499,6 +523,10 @@
       .bar-val{grid-column:2;grid-row:1}
       .policy-card{padding:20px 16px}
       .coupang-box{padding:18px 16px}
+      .site-links{padding:18px 14px}
+      .site-link-row{grid-template-columns:1fr}
+      .mode-card.mode-wide{padding:16px 16px}
+      .mode-card.mode-wide .btn{width:100%}
       .meta-list li{flex-direction:column;gap:2px}
       .meta-list li strong{width:auto}
     }
@@ -542,10 +570,11 @@
       <div class="hero">
         <span class="hero-eyebrow">⚡ 전기기능사 필기 · 무료 CBT 연습</span>
         <h1>실전처럼 풀고, 해설로 마무리하는<br>전기기능사 필기 모의고사</h1>
-        <p>전기이론 · 전기기기 · 전기설비기술기준을 각 5문항씩 담은 15문항 실전 모의고사입니다. 문항마다 단계별 풀이와 핵심 공식을 함께 확인하고, 틀린 문항은 이 브라우저에 저장해 다시 풀어 보세요.</p>
+        <p>전기이론 · 전기기기 · 전기설비기술기준을 각 20문항씩 담은 <strong>60문항·60분 실전 모의고사</strong>입니다. 문항마다 단계별 풀이와 핵심 공식을 함께 확인하고, 틀린 문항은 이 브라우저에 저장해 다시 풀어 보세요.</p>
         <div class="hero-chips">
-          <span class="hero-chip">3과목 · 15문항</span>
-          <span class="hero-chip">1문항당 1분 타이머</span>
+          <span class="hero-chip">3과목 · 60문항</span>
+          <span class="hero-chip">실전 60분 · 1문항당 1분</span>
+          <span class="hero-chip">과목별 20문항 · 미니 15문항</span>
           <span class="hero-chip">2026년 시행 KEC 반영</span>
           <span class="hero-chip">회원가입 없이 무료</span>
         </div>
@@ -1006,13 +1035,13 @@
           <p><strong>전기기능사 CBT</strong>는 전기기능사 필기(전기이론 · 전기기기 · 전기설비기술기준)를 준비하는 수험생이 회원가입 없이 무료로 실전 감각을 익힐 수 있도록 만든 온라인 연습 사이트입니다.</p>
           <h3>제공하는 기능</h3>
           <ul>
-            <li><strong>모의고사 풀기</strong> — 3과목 15문항 실전 모의고사(제한시간 15분), 과목별 집중 풀기(각 5문항·5분), 오답만 다시 풀기</li>
+            <li><strong>모의고사 풀기</strong> — 3과목 60문항 실전 모의고사(제한시간 60분), 과목별 20문항 집중 풀기(각 20분), 미니 15문항 스피드 모드(15분), 오답만 다시 풀기</li>
             <li><strong>채점 방식 선택</strong> — 문항마다 바로 해설을 확인하는 즉시 채점 또는 마지막에 한 번에 채점하는 최종 채점</li>
             <li><strong>문항별 단계별 풀이와 핵심 공식</strong> — 정답·오답 여부와 관계없이 모든 문항의 풀이 과정과 공식을 제공</li>
             <li><strong>핵심 공식 정리</strong> — 전기이론·전기기기 공식과 2026년 시행 KEC 전압·전선·보호·접지·절연 기준 요약</li>
           </ul>
           <h3>문제 제작 원칙</h3>
-          <p>이 사이트의 15문항은 한국산업인력공단 전기기능사 필기 출제기준(2024. 1. 1. ~ 2026. 12. 31.)의 주요 항목을 바탕으로 <strong>이 사이트를 위해 새로 작성한 창작 연습문제</strong>입니다. 실제 기출문제를 복제하거나 문제집·PDF의 내용을 그대로 옮기지 않았으며, 해설과 공식 정리도 직접 작성했습니다.</p>
+          <p>이 사이트의 60문항은 한국산업인력공단 전기기능사 필기 출제기준(2024~2027년)의 주요 항목을 바탕으로 <strong>이 사이트를 위해 새로 작성한 창작 연습문제</strong>입니다. 실제 기출문제를 복제하거나 문제집·PDF의 내용을 그대로 옮기지 않았으며, 해설과 공식 정리도 직접 작성했습니다.</p>
           <h3>기술 기준 시점</h3>
           <p>전기설비기술기준과 한국전기설비규정(KEC)은 <strong>2026년 1월 5일 시행</strong>(기후에너지환경부 공고 제2025-227호) 기준을 반영했습니다. 법령과 기준은 바뀔 수 있으므로, 실제 응시 전에는 국가법령정보센터(법령·행정규칙)와 Q-net 공식 자료의 최신 원문을 확인해 주세요.</p>
           <h3>면책 안내</h3>
@@ -1027,7 +1056,7 @@
               <li><strong>문항 수</strong><span>객관식 4지 택일형 60문항</span></li>
               <li><strong>시험 시간</strong><span>60분 (1문항당 1분)</span></li>
               <li><strong>합격 기준</strong><span>100점 만점에 60점 이상</span></li>
-              <li><strong>이 사이트</strong><span>3과목 15문항 연습 모의고사 (과목당 5문항)</span></li>
+              <li><strong>이 사이트</strong><span>3과목 60문항 실전 모의고사(과목당 20문항) + 과목별 20문항 + 미니 15문항</span></li>
             </ul>
             <p style="font-size:12px;color:var(--muted);margin:10px 0 0;line-height:1.6">※ 시험 제도는 변경될 수 있으니 Q-net 공식 안내를 확인하세요.</p>
           </section>
@@ -1097,6 +1126,32 @@
       </section>
     </section>
 
+    <!-- =======================================================
+         사이트 내부 연결 (함께 보면 좋은 페이지)
+         ======================================================= -->
+    <nav class="site-links card" aria-labelledby="site-links-title">
+      <h2 id="site-links-title">함께 보면 좋은 페이지</h2>
+      <p>전기기능사 필기 준비에 도움이 되는 글틈의 다른 학습 페이지로 바로 이동하세요.</p>
+      <div class="site-link-row">
+        <a class="site-link is-home" href="./">
+          <strong>글틈 홈 →</strong>
+          <span>독서·글쓰기 앱 글틈과 학습 자료 모음</span>
+        </a>
+        <a class="site-link" href="exam_elec_2027_schedule.html">
+          <strong>2027 전기기능사 시험일정·공부법</strong>
+          <span>원서접수 일정과 필기·실기 합격 공부법</span>
+        </a>
+        <a class="site-link" href="exam_elec_formulas.html">
+          <strong>전기이론·전기기기 핵심 공식</strong>
+          <span>계산 문제에 자주 쓰는 공식 한 페이지 정리</span>
+        </a>
+        <a class="site-link" href="exam_elec_kec.html">
+          <strong>KEC 전기설비기술기준 정리</strong>
+          <span>전압 구분·접지·보호·절연 기준 총정리</span>
+        </a>
+      </div>
+    </nav>
+
   </main>
 
   <footer class="site-footer">
@@ -1106,6 +1161,13 @@
         <a href="#formulas" data-action="switch-tab" data-tab="formulas">핵심 공식 정리</a>
         <a href="#about" data-action="switch-tab" data-tab="about">사이트 안내 · 개인정보처리방침</a>
       </div>
+      <nav class="footer-links" aria-label="함께 보면 좋은 페이지">
+        <a href="./">글틈 홈</a>
+        <a href="exam_elec.html">전기기능사 CBT 모의고사</a>
+        <a href="exam_elec_2027_schedule.html">2027 전기기능사 시험일정·공부법</a>
+        <a href="exam_elec_formulas.html">전기이론·전기기기 핵심 공식</a>
+        <a href="exam_elec_kec.html">KEC 전기설비기술기준 정리</a>
+      </nav>
       <p>© 2026 전기기능사 CBT · 학습용 연습 사이트 · 한국산업인력공단(Q-net) 및 대한전기협회와 무관합니다.</p>
       <p>문의: <a href="mailto:hansunok@gmail.com">hansunok@gmail.com</a></p>
     </div>
@@ -1134,7 +1196,7 @@
     ];
 
     /* ==========================================================
-       문제 데이터 (15문항 — 과목당 5문항, 모두 이 사이트용 창작 연습문제)
+       문제 데이터 (60문항 — 과목당 20문항, 모두 이 사이트용 창작 연습문제)
        answer: 0~3 (0=①, 1=②, 2=③, 3=④)
        ========================================================== */
     var FIG_Q1 = [
@@ -1163,7 +1225,7 @@
     ].join('');
 
     var QUESTIONS = [
-      /* ---------------- 전기이론 (5문항) ---------------- */
+      /* ---------------- 전기이론 (20문항) ---------------- */
       {
         id: 'th-01',
         subject: '전기이론',
@@ -1269,7 +1331,398 @@
         tip: '“선간전압 · 선전류”가 주어지면 Y결선이든 Δ결선이든 P = √3 V<sub>L</sub> I<sub>L</sub> cosθ 하나로 계산합니다.'
       },
 
-      /* ---------------- 전기기기 (5문항) ---------------- */
+      {
+        id: 'th-06',
+        subject: '전기이론',
+        subjectKey: 'theory',
+        title: '테브난 등가회로의 등가전압과 등가저항',
+        question: '20 V의 직류전원에 4 Ω과 6 Ω 저항이 직렬로 연결되어 있고, 6 Ω 저항의 양단을 단자 a, b로 끌어냈다. 단자 a-b에서 본 테브난 등가전압 V<sub>th</sub>와 등가저항 R<sub>th</sub>는?',
+        options: [
+          '12 V, 2.4 Ω',
+          '20 V, 4 Ω',
+          '12 V, 4 Ω',
+          '8 V, 2.4 Ω'
+        ],
+        answer: 0,
+        explanation: [
+          '① 테브난 등가전압 V<sub>th</sub>는 단자 a-b를 개방했을 때의 전압입니다. 이때 회로에는 20 V ÷ (4 + 6) Ω = 2 A가 흐르므로 6 Ω 양단 전압은 V<sub>th</sub> = 2 A × 6 Ω = 12 V입니다. (전압분배 20 × 6/10 = 12 V로 계산해도 같습니다.)',
+          '② 테브난 등가저항 R<sub>th</sub>는 전원을 단락(0 V)시키고 a-b에서 본 저항입니다. 4 Ω과 6 Ω이 병렬이 되므로 R<sub>th</sub> = (4 × 6)/(4 + 6) = 2.4 Ω입니다.',
+          '③ 확인: 여기에 3 Ω 부하를 연결하면 부하전류 I = 12 / (2.4 + 3) = 2.22 A입니다.',
+          '④ 선택지 ②는 전원과 직렬저항(4 Ω)을 그대로 쓴 값이고, 선택지 ④의 8 V는 4 Ω 양단 전압(20 − 12)입니다.'
+        ],
+        formulas: [
+          '테브난 등가전압 V<sub>th</sub>: 부하를 뗀 단자 전압(개방전압) [V]',
+          '테브난 등가저항 R<sub>th</sub>: 전원을 단락하고 단자에서 본 합성저항 [Ω]',
+          '부하전류 I = V<sub>th</sub> / (R<sub>th</sub> + R<sub>L</sub>) [A]'
+        ],
+        tip: '등가저항을 구할 때는 “전원은 단락, 전류원은 개방”으로 놓고 봅니다. 직렬로 보이던 저항이 단자에서 보면 병렬이 되는 경우가 많습니다.'
+      },
+      {
+        id: 'th-07',
+        subject: '전기이론',
+        subjectKey: 'theory',
+        title: '콘덴서에 축적되는 정전에너지',
+        question: '정전용량 100 μF인 콘덴서에 200 V의 전압을 가하여 완전히 충전하였다. 이 콘덴서에 축적된 정전에너지는?',
+        options: [
+          '1 J',
+          '2 J',
+          '4 J',
+          '8 J'
+        ],
+        answer: 1,
+        explanation: [
+          '① 정전에너지 W = ½ C V²입니다. C = 100 μF = 100 × 10⁻⁶ F = 1×10⁻⁴ F, V = 200 V입니다.',
+          '② W = ½ × 1×10⁻⁴ × 200² = ½ × 1×10⁻⁴ × 4×10⁴ = 2 J입니다.',
+          '③ 선택지 ③의 4 J은 ½을 빠뜨린 C V² 값입니다.',
+          '④ 참고로 축적 전하량은 Q = C V = 1×10⁻⁴ × 200 = 0.02 C(20 mC)이고, W = ½ Q V로 계산해도 ½ × 0.02 × 200 = 2 J입니다.'
+        ],
+        formulas: [
+          '정전에너지 W = ½ C V² [J]',
+          '축적 전하 Q = C V [C]',
+          'W = ½ Q V = Q² / (2C) [J]'
+        ],
+        tip: '콘덴서 에너지에는 반드시 ½이 붙습니다. μF은 10⁻⁶ F로 바꾸어 대입하세요.'
+      },
+      {
+        id: 'th-08',
+        subject: '전기이론',
+        subjectKey: 'theory',
+        title: '코일에 저장되는 자기 에너지',
+        question: '인덕턴스 0.5 H인 코일에 4 A의 직류전류를 흘렸을 때 코일에 저장되는 자기 에너지는?',
+        options: [
+          '1 J',
+          '2 J',
+          '4 J',
+          '8 J'
+        ],
+        answer: 2,
+        explanation: [
+          '① 코일에 저장되는 자기 에너지는 W = ½ L I² [J]입니다. (L: 인덕턴스 [H], I: 전류 [A])',
+          '② W = ½ × 0.5 × 4² = ½ × 0.5 × 16 = 4 J입니다.',
+          '③ 선택지 ④의 8 J은 ½을 빠뜨린 L I² 값(= 0.5 × 16 = 8 J)입니다.',
+          '④ 콘덴서의 정전에너지 W = ½ C V²와 형태가 같으니 “½ × (L 또는 C) × (I 또는 V)²”로 함께 기억하세요.'
+        ],
+        formulas: [
+          '자기 에너지 W = ½ L I² [J]',
+          '인덕턴스 L = μ N² A / l [H]',
+          '정전에너지 W = ½ C V² [J] (비교)'
+        ],
+        tip: 'L은 I²에, C는 V²에 비례합니다. 전류·전압을 2배로 하면 에너지는 4배가 됩니다.'
+      },
+      {
+        id: 'th-09',
+        subject: '전기이론',
+        subjectKey: 'theory',
+        title: '코일의 유도 리액턴스',
+        question: '주파수 60 Hz 교류전원에 인덕턴스 100 mH인 코일을 접속했을 때 이 코일의 유도 리액턴스는 약 몇 Ω인가? (π = 3.14로 계산)',
+        options: [
+          '18.85 Ω',
+          '31.4 Ω',
+          '377 Ω',
+          '37.7 Ω'
+        ],
+        answer: 3,
+        explanation: [
+          '① 유도 리액턴스 X<sub>L</sub> = 2πfL [Ω]입니다. L = 100 mH = 0.1 H입니다.',
+          '② X<sub>L</sub> = 2 × 3.14 × 60 × 0.1 = 37.68 ≈ 37.7 Ω입니다. (2πf = 377 rad/s)',
+          '③ 선택지 ①의 18.85 Ω은 2를 빠뜨린 πfL, 선택지 ②의 31.4 Ω은 주파수를 50 Hz로 잘못 넣은 값, 선택지 ③의 377 Ω은 L = 1 H로 잘못 넣은 값입니다.',
+          '④ 같은 전압에서 주파수가 높아지면 X<sub>L</sub>은 커져 전류가 작아집니다.'
+        ],
+        formulas: [
+          '유도 리액턴스 X<sub>L</sub> = 2πfL [Ω]',
+          '용량 리액턴스 X<sub>C</sub> = 1/(2πfC) [Ω]',
+          '인덕턴스 L = μ N² A / l [H]'
+        ],
+        tip: 'mH는 10⁻³ H로 바꾸어 대입하세요. 60 Hz에서 2πf ≈ 377이라 계산이 빠릅니다.'
+      },
+      {
+        id: 'th-10',
+        subject: '전기이론',
+        subjectKey: 'theory',
+        title: 'RLC 직렬회로의 공진 주파수',
+        question: '인덕턴스 0.1 H인 코일과 정전용량 10 μF인 콘덴서로 직렬회로를 만들었다. 이 회로가 공진하는 주파수는 약 몇 Hz인가? (π = 3.14로 계산)',
+        options: [
+          '159 Hz',
+          '100 Hz',
+          '318 Hz',
+          '1,000 Hz'
+        ],
+        answer: 0,
+        explanation: [
+          '① 공진 주파수 f = 1 / (2π√(LC))입니다.',
+          '② L C = 0.1 × 10×10⁻⁶ = 1×10⁻⁶이고 √(LC) = 1×10⁻³입니다.',
+          '③ f = 1 / (2 × 3.14 × 1×10⁻³) = 159.2 ≈ 159 Hz입니다. (각속도 ω = 1/√(LC) = 1,000 rad/s, f = ω/2π)',
+          '④ 선택지 ②의 100 Hz는 2π를 빠뜨린 1/√(LC) 값을 Hz처럼 쓴 것, 선택지 ③의 318 Hz는 2π 대신 π만 곱한 값입니다.'
+        ],
+        formulas: [
+          '직렬 공진 주파수 f = 1 / (2π√(LC)) [Hz]',
+          '공진 각속도 ω₀ = 1 / √(LC) [rad/s]',
+          '공진 조건 X<sub>L</sub> = X<sub>C</sub> (2πfL = 1/2πfC)'
+        ],
+        tip: '공진에서는 X<sub>L</sub> = X<sub>C</sub>가 되어 임피던스가 R만 남고(최소), 전류는 최대·역률은 1이 됩니다.'
+      },
+      {
+        id: 'th-11',
+        subject: '전기이론',
+        subjectKey: 'theory',
+        title: '유효전력과 피상전력으로 구하는 무효전력',
+        question: '어떤 교류 부하의 유효전력이 8 kW, 피상전력이 10 kVA일 때 이 부하의 무효전력은?',
+        options: [
+          '2 kvar',
+          '6 kvar',
+          '8 kvar',
+          '10 kvar'
+        ],
+        answer: 1,
+        explanation: [
+          '① 피상전력 S, 유효전력 P, 무효전력 Q 사이에는 S = √(P² + Q²) 관계가 있습니다. (전력삼각형)',
+          '② Q = √(S² − P²) = √(10² − 8²) = √(100 − 64) = √36 = 6 kvar입니다.',
+          '③ 역률은 cosθ = P/S = 8/10 = 0.8(80 %)이고, sinθ = 0.6이므로 Q = S sinθ = 10 × 0.6 = 6 kvar로 계산해도 같습니다.',
+          '④ 선택지 ①의 2 kvar은 10 − 8로 그냥 뺀 값(√를 하지 않은 것)입니다.'
+        ],
+        formulas: [
+          'S = √(P² + Q²) [VA]',
+          'P = S cosθ [W], Q = S sinθ [var]',
+          '역률 cosθ = P / S × 100 [%]'
+        ],
+        tip: '6-8-10, 3-4-5 숫자 조합이 자주 나옵니다. 피상전력이 가장 큰 빗변입니다.'
+      },
+      {
+        id: 'th-12',
+        subject: '전기이론',
+        subjectKey: 'theory',
+        title: 'Y결선의 선간전압과 상전압',
+        question: '대칭 3상 Y결선 회로에서 선간전압이 380 V일 때 상전압은 약 몇 V인가? (√3 = 1.732로 계산)',
+        options: [
+          '110 V',
+          '190 V',
+          '220 V',
+          '660 V'
+        ],
+        answer: 2,
+        explanation: [
+          '① Y결선에서는 선간전압 V<sub>L</sub>이 상전압 V<sub>p</sub>의 √3배입니다. V<sub>L</sub> = √3 V<sub>p</sub>',
+          '② 따라서 V<sub>p</sub> = V<sub>L</sub> / √3 = 380 / 1.732 ≈ 219.4 V ≈ 220 V입니다.',
+          '③ 우리가 흔히 쓰는 3상 4선식 380 V(선간전압)에서 대지전압이 220 V가 되는 이유가 바로 이 Y결선 관계입니다.',
+          '④ 선택지 ④의 660 V는 선간전압에 √3을 곱한 값(Δ결선과 혼동)입니다.'
+        ],
+        formulas: [
+          'Y결선: V<sub>L</sub> = √3 V<sub>p</sub>, I<sub>L</sub> = I<sub>p</sub>',
+          'Δ결선: V<sub>L</sub> = V<sub>p</sub>, I<sub>L</sub> = √3 I<sub>p</sub>',
+          '3상 전력 P = √3 V<sub>L</sub> I<sub>L</sub> cosθ [W]'
+        ],
+        tip: 'Y결선은 “전압이 √3 차이”, Δ결선은 “전류가 √3 차이”입니다. 380/√3 ≈ 220 V를 그대로 기억하세요.'
+      },
+      {
+        id: 'th-13',
+        subject: '전기이론',
+        subjectKey: 'theory',
+        title: '전열선의 발생 열량(줄의 법칙)',
+        question: '저항 20 Ω인 전열선에 5 A의 전류를 1분간 흘렸을 때 발생하는 열량은 약 몇 cal인가? (1 J = 0.24 cal로 계산)',
+        options: [
+          '1,200 cal',
+          '3,000 cal',
+          '6,000 cal',
+          '7,200 cal'
+        ],
+        answer: 3,
+        explanation: [
+          '① 줄의 법칙에 따라 발생 열량(전기에너지) H = I² R t [J]입니다. t는 초 단위이므로 1분 = 60초입니다.',
+          '② H = 5² × 20 × 60 = 25 × 20 × 60 = 30,000 J입니다.',
+          '③ cal로 바꾸면 30,000 × 0.24 = 7,200 cal입니다. (1 cal = 4.2 J로 나누어도 30,000 ÷ 4.2 ≈ 7,143 cal로 비슷합니다.)',
+          '④ 선택지 ③의 6,000 cal은 시간을 60초가 아닌 50초로 넣었을 때(25,000 J × 0.24) 나오는 값입니다.'
+        ],
+        formulas: [
+          '줄의 법칙 H = I² R t [J]',
+          'H = 0.24 I² R t [cal] (1 J ≈ 0.24 cal)',
+          '1 kWh = 3.6×10⁶ J'
+        ],
+        tip: '시간 t는 반드시 “초”로 넣습니다. 1분 = 60초, 1시간 = 3,600초. 열량은 전류의 제곱에 비례합니다.'
+      },
+      {
+        id: 'th-14',
+        subject: '전기이론',
+        subjectKey: 'theory',
+        title: '자계 속 도체가 받는 전자력',
+        question: '자속밀도 0.5 T인 균일한 자계 속에 길이 0.4 m의 도체를 자계와 직각으로 놓고 10 A의 전류를 흘렸다. 이 도체가 받는 전자력의 크기는?',
+        options: [
+          '2 N',
+          '4 N',
+          '5 N',
+          '20 N'
+        ],
+        answer: 0,
+        explanation: [
+          '① 전자력 F = B I l sinθ [N]입니다. (B: 자속밀도 [T], I: 전류 [A], l: 도체 길이 [m], θ: 도체와 자계가 이루는 각)',
+          '② 도체가 자계와 직각이므로 sin90° = 1이고, F = 0.5 × 10 × 0.4 = 2 N입니다.',
+          '③ 선택지 ②의 4 N은 자속밀도 B를 빼고 I × l만 계산한 값(10 × 0.4), 선택지 ③의 5 N은 도체 길이 l을 빼고 B × I만 계산한 값(0.5 × 10)입니다.',
+          '④ 선택지 ④의 20 N은 길이 0.4 m를 4 m로 잘못 넣었을 때(0.5 × 10 × 4)의 값입니다. 힘의 방향은 플레밍의 왼손 법칙(전동기 원리)으로 구합니다.'
+        ],
+        formulas: [
+          '전자력 F = B I l sinθ [N]',
+          '자속밀도 B = Φ / A [T] (1 T = 1 Wb/m²)',
+          '플레밍 왼손 법칙: 전자력의 방향'
+        ],
+        tip: '전자력(전동기)은 왼손, 유도기전력(발전기)은 오른손입니다. 도체 길이는 m 단위로 넣으세요.'
+      },
+      {
+        id: 'th-15',
+        subject: '전기이론',
+        subjectKey: 'theory',
+        title: '자속 변화에 따른 유도기전력',
+        question: '권수 500회의 코일을 통과하는 자속이 0.2초 동안 0.02 Wb에서 0.01 Wb로 감소하였다. 이때 코일에 유도되는 기전력의 크기는?',
+        options: [
+          '0.05 V',
+          '25 V',
+          '50 V',
+          '100 V'
+        ],
+        answer: 1,
+        explanation: [
+          '① 유도기전력의 크기는 패러데이의 법칙으로 e = N · ΔΦ / Δt [V]입니다. (N: 코일의 권수, ΔΦ: 자속의 변화량, Δt: 걸린 시간)',
+          '② 자속 변화량은 ΔΦ = 0.02 − 0.01 = 0.01 Wb이고, Δt = 0.2초입니다.',
+          '③ e = 500 × 0.01 / 0.2 = 25 V입니다.',
+          '④ 선택지 ①의 0.05 V는 권수 N을 곱하지 않은 값(0.01/0.2), 선택지 ②의 50 V는 변화량 대신 변화 전 자속 0.02 Wb를 그대로 넣은 값(500 × 0.02 / 0.2)입니다.'
+        ],
+        formulas: [
+          '유도기전력 e = −N ΔΦ / Δt [V]',
+          'ΔΦ는 “나중 자속 − 처음 자속”의 변화량 [Wb]',
+          '렌츠의 법칙: 유도기전력은 자속 변화를 방해하는 방향'
+        ],
+        tip: '“감소했다”고 나와 있으면 ΔΦ는 작아진 값(음수)입니다. 크기만 물을 때는 절댓값으로 계산합니다.'
+      },
+      {
+        id: 'th-16',
+        subject: '전기이론',
+        subjectKey: 'theory',
+        title: '콘덴서 병렬 연결의 합성용량과 전하량',
+        question: '정전용량이 각각 2 μF, 3 μF인 두 콘덴서를 병렬로 연결하여 양단에 100 V의 전압을 가하였다. 합성 정전용량과 전체 축적 전하량은?',
+        options: [
+          '1.2 μF, 1.2×10⁻⁴ C',
+          '5 μF, 2×10⁻⁴ C',
+          '5 μF, 2.5×10⁻⁴ C',
+          '5 μF, 5×10⁻⁴ C'
+        ],
+        answer: 3,
+        explanation: [
+          '① 콘덴서를 병렬로 연결하면 합성 정전용량은 두 용량의 합입니다. C = C₁ + C₂ = 2 + 3 = 5 μF입니다.',
+          '② 병렬 연결에서는 두 콘덴서에 같은 전압 100 V가 가해지므로 전체 전하량은 Q = C V = 5×10⁻⁶ F × 100 V = 5×10⁻⁴ C입니다.',
+          '③ 각각의 전하량은 Q₁ = 2 μF × 100 V = 2×10⁻⁴ C, Q₂ = 3 μF × 100 V = 3×10⁻⁴ C이고 합이 5×10⁻⁴ C가 됩니다.',
+          '④ 선택지 ①의 1.2 μF은 직렬로 연결했을 때의 합성용량(2×3/(2+3) = 1.2 μF)입니다. 선택지 ②·③은 일부 콘덴서의 전하량만 쓴 값입니다.'
+        ],
+        formulas: [
+          '콘덴서 병렬: C = C₁ + C₂ + ⋯',
+          '콘덴서 직렬: 1/C = 1/C₁ + 1/C₂ + ⋯ (두 개면 C₁C₂/(C₁+C₂))',
+          'Q = C V [C],  W = ½ C V² [J]'
+        ],
+        tip: '병렬은 전압이 공통이므로 전하량이 용량에 비례해 나뉩니다. 콘덴서의 병렬·직렬은 저항과 반대라고 기억하세요.'
+      },
+      {
+        id: 'th-17',
+        subject: '전기이론',
+        subjectKey: 'theory',
+        title: '전열기의 저항',
+        question: '220 V의 전압을 가했을 때 1,000 W의 전력을 소비하는 전열기의 저항은?',
+        options: [
+          '48.4 Ω',
+          '24.2 Ω',
+          '96.8 Ω',
+          '4.84 Ω'
+        ],
+        answer: 0,
+        explanation: [
+          '① 전력 P = V² / R 이므로 저항 R = V² / P [Ω]입니다.',
+          '② R = 220² / 1,000 = 48,400 / 1,000 = 48.4 Ω입니다.',
+          '③ 전류로 풀어도 같습니다. I = P/V = 1,000/220 ≈ 4.55 A, R = V/I = 220/4.55 ≈ 48.4 Ω입니다.',
+          '④ 선택지 ②·③의 24.2 Ω, 96.8 Ω은 1/2배·2배로 계산한 값이고, 4.84 Ω은 소수점 자리를 잘못 옮긴 값입니다.'
+        ],
+        formulas: [
+          'P = V I = I² R = V² / R [W]',
+          'R = V² / P [Ω],  I = P / V [A]',
+          '옴의 법칙 V = I R [V]'
+        ],
+        tip: '전력이 주어지면 P = V²/R을 변형해 R = V²/P 한 줄로 계산할 수 있습니다. 220² = 48,400은 자주 나옵니다.'
+      },
+      {
+        id: 'th-18',
+        subject: '전기이론',
+        subjectKey: 'theory',
+        title: '내부저항이 있는 전원의 최대전력',
+        question: '기전력 12 V, 내부저항 2 Ω인 직류전원에 부하저항 2 Ω을 연결하였다. 이때 부하저항에서 소비되는 전력은?',
+        options: [
+          '9 W',
+          '18 W',
+          '36 W',
+          '72 W'
+        ],
+        answer: 1,
+        explanation: [
+          '① 회로에 흐르는 전류 I = E / (r + R) = 12 / (2 + 2) = 3 A입니다.',
+          '② 부하에서 소비되는 전력 P = I² R = 3² × 2 = 18 W입니다.',
+          '③ 부하저항 R = 내부저항 r = 2 Ω인 경우라 최대전력 조건을 만족하며, P = E²/(4r) = 144/8 = 18 W로 계산해도 같습니다.',
+          '④ 선택지 ③의 36 W는 전원이 공급하는 전체 전력(E × I = 12 × 3 = 36 W)이고, 선택지 ④의 72 W는 내부저항을 무시하고 I = 12/2 = 6 A로 계산한 값입니다.'
+        ],
+        formulas: [
+          '최대전력 조건: 부하저항 R = 내부저항 r',
+          '최대전력 P<sub>max</sub> = E² / (4r) [W]',
+          '회로전류 I = E / (r + R) [A]'
+        ],
+        tip: '“부하 소비전력”인지 “전원 전체 전력”인지 구분하세요. 최대전력은 R = r일 때이고 그 값은 E²/4r입니다.'
+      },
+      {
+        id: 'th-19',
+        subject: '전기이론',
+        subjectKey: 'theory',
+        title: '휘트스톤 브리지의 평형 조건',
+        question: '휘트스톤 브리지에서 P = 10 Ω, Q = 20 Ω, R = 15 Ω일 때 가변저항 S를 조정하여 브리지를 평형 상태로 만들려면 S는 몇 Ω이어야 하는가?',
+        options: [
+          '30 Ω',
+          '7.5 Ω',
+          '60 Ω',
+          '10 Ω'
+        ],
+        answer: 0,
+        explanation: [
+          '① 휘트스톤 브리지가 평형이면 검류계에 전류가 흐르지 않아 P : Q = R : S 가 성립합니다.',
+          '② 따라서 S = Q × R / P = 20 × 15 / 10 = 30 Ω입니다.',
+          '③ 확인: P/Q = 10/20 = 0.5, R/S = 15/30 = 0.5로 같습니다. 이때 P·S = Q·R(300 = 300)도 성립합니다.',
+          '④ 선택지 ②의 7.5 Ω은 P × R / Q로, 선택지 ③의 60 Ω은 P × Q / R로 잘못 배열한 값입니다.'
+        ],
+        formulas: [
+          '평형 조건: P / Q = R / S  (P S = Q R)',
+          '평형일 때 검류계 전류 = 0 A',
+          '미지저항 측정: S = Q R / P [Ω]'
+        ],
+        tip: '마주 보는 저항끼리 곱이 같다(P·S = Q·R)고 기억하면 식을 잊어버리지 않습니다.'
+      },
+      {
+        id: 'th-20',
+        subject: '전기이론',
+        subjectKey: 'theory',
+        title: '교류 실효값과 최댓값',
+        question: '어떤 사인파 교류전압의 실효값이 100 V일 때 이 전압의 최댓값은 약 몇 V인가? (√2 = 1.414로 계산)',
+        options: [
+          '70.7 V',
+          '100 V',
+          '200 V',
+          '141.4 V'
+        ],
+        answer: 3,
+        explanation: [
+          '① 사인파 교류에서 실효값 V = V<sub>m</sub> / √2 이므로 최댓값 V<sub>m</sub> = √2 V입니다.',
+          '② V<sub>m</sub> = 1.414 × 100 = 141.4 V입니다.',
+          '③ 참고로 평균값은 V<sub>avg</sub> = 2V<sub>m</sub>/π ≈ 0.9 × 100 = 90 V이고, 파고율 = 최댓값/실효값 = √2 ≈ 1.41, 파형률 = 실효값/평균값 ≈ 1.11입니다.',
+          '④ 선택지 ①의 70.7 V는 실효값을 √2로 나눈 값(최댓값을 실효값으로 착각)입니다.'
+        ],
+        formulas: [
+          'V<sub>m</sub> = √2 V [V] (사인파)',
+          '평균값 = 2V<sub>m</sub>/π ≈ 0.9 V [V]',
+          '파고율 = V<sub>m</sub>/V ≈ 1.41,  파형률 = V/V<sub>avg</sub> ≈ 1.11'
+        ],
+        tip: '“실효값 × √2 = 최댓값”, “실효값 × 0.9 = 평균값” 두 가지만 기억하고 방향을 확인하세요.'
+      },
+
+      /* ---------------- 전기기기 (20문항) ---------------- */
       {
         id: 'mc-01',
         subject: '전기기기',
@@ -1374,7 +1827,398 @@
         tip: '9.55는 60/(2π)에서 나온 계수입니다. kW를 W로 바꾸는 것만 잊지 않으면 계산은 간단합니다.'
       },
 
-      /* ---------------- 전기설비기술기준 (5문항) ---------------- */
+      {
+        id: 'mc-06',
+        subject: '전기기기',
+        subjectKey: 'machine',
+        title: '변압기의 권수비와 2차 전압',
+        question: '권수비가 15인 단상변압기의 1차측에 3,300 V를 가하였다. 2차측에 유도되는 전압은? (변압기 손실은 무시)',
+        options: [
+          '220 V',
+          '110 V',
+          '440 V',
+          '2,200 V'
+        ],
+        answer: 0,
+        explanation: [
+          '① 권수비 a = N₁/N₂ = V₁/V₂ 이므로 V₂ = V₁ / a입니다.',
+          '② V₂ = 3,300 / 15 = 220 V입니다.',
+          '③ 이때 2차측 전류는 1차측 전류의 15배가 됩니다. 전압은 권수에 비례, 전류는 권수에 반비례합니다(I₁ = I₂ / a).',
+          '④ 선택지 ④의 2,200 V는 3,300을 1.5로 나눈 것처럼 권수비를 잘못 넣은 값입니다.'
+        ],
+        formulas: [
+          '권수비 a = N₁ / N₂ = V₁ / V₂ = I₂ / I₁',
+          'V₂ = V₁ / a [V],  I₁ = I₂ / a [A]',
+          '이상변압기: V₁ I₁ = V₂ I₂'
+        ],
+        tip: 'a > 1이면 강압(전압 ↓·전류 ↑) 변압기입니다. 3,300 V ÷ 권수비 15 = 220 V는 자주 나오는 조합입니다.'
+      },
+      {
+        id: 'mc-07',
+        subject: '전기기기',
+        subjectKey: 'machine',
+        title: '변압기의 효율',
+        question: '정격 출력 10 kVA인 단상변압기가 역률 1인 전부하에서 운전할 때 철손이 100 W, 동손이 200 W였다. 이때 변압기의 효율은 약 몇 %인가?',
+        options: [
+          '95.0 %',
+          '97.1 %',
+          '98.0 %',
+          '99.0 %'
+        ],
+        answer: 1,
+        explanation: [
+          '① 역률 1이므로 2차 출력 P₂ = 10 kVA × 1 = 10,000 W입니다.',
+          '② 손실 합계 = 철손 + 동손 = 100 + 200 = 300 W입니다.',
+          '③ 효율 η = 출력 / (출력 + 손실) × 100 = 10,000 / (10,000 + 300) × 100 = 97.09 % ≈ 97.1 %입니다.',
+          '④ 선택지 ③의 98.0 %는 손실을 200 W만 넣었을 때(10,000/10,200) 나오는 값입니다.'
+        ],
+        formulas: [
+          '효율 η = P₂ / (P₂ + P<sub>i</sub> + P<sub>c</sub>) × 100 [%]',
+          'P₂ = 정격[kVA] × 부하율 × 역률 [kW]',
+          '철손(무부하손)은 일정, 동손은 부하율의 제곱에 비례'
+        ],
+        tip: '효율 계산에서 분모는 “출력 + 모든 손실”입니다. kVA에 역률을 곱해 kW 출력으로 바꾸는 것을 잊지 마세요.'
+      },
+      {
+        id: 'mc-08',
+        subject: '전기기기',
+        subjectKey: 'machine',
+        title: '변압기 병렬운전의 조건',
+        question: '단상변압기의 병렬운전 조건으로 옳지 않은 것은?',
+        options: [
+          '극성이 같을 것',
+          '권수비(전압비)가 같을 것',
+          '%임피던스가 서로 다를 것',
+          '%저항과 %리액턴스의 비가 같을 것'
+        ],
+        answer: 2,
+        explanation: [
+          '① 병렬운전 조건은 극성 일치, 권수비(전압비) 동일, %임피던스 동일, %저항과 %리액턴스의 비 동일, 위상(결선) 동일입니다.',
+          '② %임피던스가 같아야 각 변압기가 용량비에 비례해 부하를 나누어 맡습니다. 서로 다르면 %임피던스가 작은 변압기에 과부하가 걸립니다.',
+          '③ 따라서 “%임피던스가 서로 다를 것”은 옳지 않은 조건입니다.',
+          '④ %임피던스가 같더라도 전압변동률이 같으려면 %저항과 %리액턴스의 비도 같아야 합니다.'
+        ],
+        formulas: [
+          '병렬운전 조건: ① 극성 ② 권수비 ③ 위상 ④ %임피던스 ⑤ %R : %X 비 동일',
+          '부하 분담 ∝ 1/%임피던스 (용량비에 비례)',
+          '%임피던스가 다르면 작은 쪽에 순환전류·과부하가 생김'
+        ],
+        tip: '“극성·권수비·위상·%임피던스·%R:%X” 다섯 가지를 묶어서 외웁니다. 다를수록 순환전류가 생깁니다.'
+      },
+      {
+        id: 'mc-09',
+        subject: '전기기기',
+        subjectKey: 'machine',
+        title: '직류전동기의 역기전력',
+        question: '단자전압 110 V, 전기자저항 0.5 Ω인 직류전동기에 전기자전류 20 A가 흐를 때 전기자의 역기전력은? (전기자 반작용과 브러시 전압강하는 무시)',
+        options: [
+          '120 V',
+          '110 V',
+          '90 V',
+          '100 V'
+        ],
+        answer: 3,
+        explanation: [
+          '① 직류전동기에서는 단자전압 V가 역기전력 E와 전기자 저항의 전압강하 I<sub>a</sub>R<sub>a</sub>로 나뉩니다. V = E + I<sub>a</sub>R<sub>a</sub>',
+          '② 따라서 E = V − I<sub>a</sub>R<sub>a</sub> = 110 − 20 × 0.5 = 110 − 10 = 100 V입니다.',
+          '③ 선택지 ①의 120 V는 V + I<sub>a</sub>R<sub>a</sub>로 계산한 값으로, 이는 발전기의 유도기전력 식(E = V + I<sub>a</sub>R<sub>a</sub>)입니다.',
+          '④ 역기전력은 회전수와 자속에 비례하므로, 부하가 커져 전류가 늘면 약간 느려지며 역기전력이 줄어듭니다.'
+        ],
+        formulas: [
+          '전동기: V = E + I<sub>a</sub>R<sub>a</sub> → E = V − I<sub>a</sub>R<sub>a</sub> [V]',
+          '발전기: E = V + I<sub>a</sub>R<sub>a</sub> [V]',
+          '역기전력 E ∝ Φ N (자속 × 회전수)'
+        ],
+        tip: '전동기는 “빼기”, 발전기는 “더하기”입니다. 110 − 20 × 0.5처럼 곱셈을 먼저 계산하세요.'
+      },
+      {
+        id: 'mc-10',
+        subject: '전기기기',
+        subjectKey: 'machine',
+        title: '유도전동기의 회전자 주파수',
+        question: '전원 주파수 60 Hz, 4극인 3상 유도전동기가 슬립 4 %로 회전하고 있을 때 회전자(2차) 회로의 주파수는?',
+        options: [
+          '2.4 Hz',
+          '3 Hz',
+          '60 Hz',
+          '1.8 Hz'
+        ],
+        answer: 0,
+        explanation: [
+          '① 회전자 주파수는 f₂ = s × f [Hz]입니다. (s: 슬립, f: 전원 주파수)',
+          '② f₂ = 0.04 × 60 = 2.4 Hz입니다.',
+          '③ 참고로 동기속도 N<sub>s</sub> = 120 × 60/4 = 1,800 rpm, 회전속도 N = (1 − 0.04) × 1,800 = 1,728 rpm입니다.',
+          '④ 선택지 ②의 3 Hz는 슬립을 5 %로 잘못 넣었을 때(0.05 × 60)의 값이고, 60 Hz는 정지(슬립 1) 상태의 회전자 주파수입니다.'
+        ],
+        formulas: [
+          '회전자 주파수 f₂ = s f [Hz]',
+          '슬립 s = (N<sub>s</sub> − N)/N<sub>s</sub>,  N = (1 − s)N<sub>s</sub>',
+          '동기속도 N<sub>s</sub> = 120 f / P [rpm]'
+        ],
+        tip: '“s × f” 하나만 기억하면 됩니다. 슬립 4 % → 0.04로 바꿔 대입하세요.'
+      },
+      {
+        id: 'mc-11',
+        subject: '전기기기',
+        subjectKey: 'machine',
+        title: '3상 유도전동기의 동기속도',
+        question: '전원 주파수 60 Hz에서 운전하는 8극 3상 유도전동기의 동기속도는?',
+        options: [
+          '720 rpm',
+          '900 rpm',
+          '1,200 rpm',
+          '1,800 rpm'
+        ],
+        answer: 1,
+        explanation: [
+          '① 동기속도 N<sub>s</sub> = 120 f / P [rpm]입니다. (f: 주파수 [Hz], P: 극수)',
+          '② N<sub>s</sub> = 120 × 60 / 8 = 7,200 / 8 = 900 rpm입니다.',
+          '③ 실제 회전속도 N은 슬립만큼 느린 (1 − s) × 900 rpm이며, 슬립 3~5 %라면 약 855~873 rpm이 됩니다.',
+          '④ 선택지 ①의 720 rpm은 10극, ③의 1,200 rpm은 6극, ④의 1,800 rpm은 4극일 때의 동기속도입니다.'
+        ],
+        formulas: [
+          '동기속도 N<sub>s</sub> = 120 f / P [rpm]',
+          '회전속도 N = (1 − s) N<sub>s</sub> [rpm]',
+          '극수가 많아질수록 동기속도는 느려짐 (반비례)'
+        ],
+        tip: '120 × 60 = 7,200을 극수로 나누면 끝입니다. 60 Hz에서 2극 3,600 rpm, 4극 1,800 rpm도 함께 기억하세요.'
+      },
+      {
+        id: 'mc-12',
+        subject: '전기기기',
+        subjectKey: 'machine',
+        title: '동기전동기의 특성',
+        question: '동기전동기에 대한 설명으로 옳은 것은?',
+        options: [
+          '기동 토크가 커서 부하가 걸린 상태에서 스스로 기동한다.',
+          '속도가 부하의 크기에 반비례하여 크게 변한다.',
+          '회전자에 제동권선을 설치하면 난조를 방지할 수 있다.',
+          '부하가 변해도 역률은 항상 1로 일정하다.'
+        ],
+        answer: 2,
+        explanation: [
+          '① 동기전동기는 정지 상태에서 기동 토크가 없어 스스로 기동하지 못하므로, 유도전동기로 기동시키거나 제동권선을 이용해 기동합니다. → ① 틀림',
+          '② 동기속도로 일정하게 회전하며 부하가 변해도 속도는 거의 변하지 않습니다. → ② 틀림',
+          '③ 제동권선(댐퍼)은 회전자의 진동(난조, 헌팅)을 억제하는 역할을 합니다. → ③ 옳음',
+          '④ 계자전류를 조절하여 과여자(앞선 역률)~부족여자(뒤진 역률)까지 역률을 바꿀 수 있으며, 전부하에서 역률 1이 되도록 운전하는 것이 보통입니다. → ④ 틀림'
+        ],
+        formulas: [
+          '동기전동기: 정속도 특성, 속도 N = 120 f / P [rpm] (부하 무관)',
+          '난조 방지: 제동권선 설치, 플라이휠 부착 등',
+          '과여자 → 앞선 역률, 부족여자 → 뒤진 역률'
+        ],
+        tip: '동기전동기는 “정속도·역률 조절 가능·자기기동 불가” 세 가지가 핵심입니다. 난조 방지는 제동권선입니다.'
+      },
+      {
+        id: 'mc-13',
+        subject: '전기기기',
+        subjectKey: 'machine',
+        title: '직류 분권발전기의 유도기전력',
+        question: '단자전압 110 V, 전기자저항 0.5 Ω인 직류 분권발전기가 부하전류 20 A, 계자전류 2 A로 운전하고 있을 때 전기자의 유도기전력은?',
+        options: [
+          '99 V',
+          '100 V',
+          '120 V',
+          '121 V'
+        ],
+        answer: 3,
+        explanation: [
+          '① 분권발전기의 전기자전류는 부하전류와 계자전류의 합입니다. I<sub>a</sub> = I<sub>L</sub> + I<sub>f</sub> = 20 + 2 = 22 A',
+          '② 발전기의 유도기전력은 E = V + I<sub>a</sub>R<sub>a</sub>입니다.',
+          '③ E = 110 + 22 × 0.5 = 110 + 11 = 121 V입니다.',
+          '④ 선택지 ③의 120 V는 계자전류를 빼먹고 20 A로 계산한 값(110 + 10)이고, 선택지 ①의 99 V는 전동기처럼 빼기(110 − 11)로 계산한 값입니다.'
+        ],
+        formulas: [
+          '분권발전기: I<sub>a</sub> = I<sub>L</sub> + I<sub>f</sub> [A]',
+          '발전기 유도기전력 E = V + I<sub>a</sub>R<sub>a</sub> [V]',
+          '분권: 계자권선이 전기자와 병렬, 직권: 직렬'
+        ],
+        tip: '발전기 전기자전류는 “부하 + 계자”입니다. 발전기인지 전동기인지부터 확인하고 더하기·빼기를 고르세요.'
+      },
+      {
+        id: 'mc-14',
+        subject: '전기기기',
+        subjectKey: 'machine',
+        title: '단상 유도전동기의 기동 방식',
+        question: '단상 유도전동기에서 기동권선을 주권선과 병렬로 접속하고, 기동 시 기동권선의 저항이 커서 주권선 전류와 위상차가 생기도록 하여 기동 토크를 얻는 방식은?',
+        options: [
+          '저항 분상형',
+          '콘덴서 기동형',
+          '셰이디드 폴형(음영극형)',
+          '반발 기동형'
+        ],
+        answer: 0,
+        explanation: [
+          '① 저항 분상형(저항 기동형)은 주권선보다 저항이 크고 리액턴스가 작은 기동권선을 병렬로 두어 전류의 위상차를 만들고, 회전에 가까워지면 원심력 스위치로 기동권선을 끊습니다.',
+          '② 콘덴서 기동형은 기동권선에 콘덴서를 직렬로 넣어 위상차를 크게 하므로 기동 토크가 더 큽니다.',
+          '③ 셰이디드 폴형은 구조가 간단하지만 토크가 작아 소형(선풍기 등)에 쓰이고, 반발 기동형은 정류자와 브러시를 사용하는 특수한 방식입니다.',
+          '④ 단상 유도전동기는 단상 교류만으로는 회전자가 스스로 돌지 못하므로 보조권선·콘덴서 등으로 기동 토크를 만들어 줍니다.'
+        ],
+        formulas: [
+          '단상 유도전동기 기동법: 분상기동형(저항·콘덴서), 셰이디드 폴형, 반발 기동형',
+          '콘덴서 기동형: 기동권선에 C를 직렬 → 기동토크 큼',
+          '운전용 콘덴서형: 콘덴서와 보조권선을 계속 회로에 남김'
+        ],
+        tip: '“저항은 저항 분상형, 콘덴서는 콘덴서 기동형”으로 이름 그대로 연결해 기억하세요.'
+      },
+      {
+        id: 'mc-15',
+        subject: '전기기기',
+        subjectKey: 'machine',
+        title: '단상 전파정류회로의 직류 출력전압',
+        question: '단상 전파 다이오드 정류회로에 실효값 100 V인 교류전압을 공급하고 저항부하에 직류를 얻었다. 출력 직류전압의 평균값은 약 몇 V인가? (다이오드의 전압강하는 무시)',
+        options: [
+          '45 V',
+          '90 V',
+          '100 V',
+          '141 V'
+        ],
+        answer: 1,
+        explanation: [
+          '① 최댓값 V<sub>m</sub> = √2 × 100 ≈ 141 V입니다.',
+          '② 단상 전파정류의 평균 직류전압 V<sub>dc</sub> = 2V<sub>m</sub>/π ≈ 0.9 × V = 0.9 × 100 = 90 V입니다.',
+          '③ 선택지 ①의 45 V는 단상 반파정류(0.45 V)의 값이고, 141 V는 최댓값, 100 V는 입력 실효값 그대로입니다.',
+          '④ 맥동률은 단상 전파 48.2 %, 단상 반파 121 %로 전파정류가 직류에 더 가깝습니다.'
+        ],
+        formulas: [
+          '단상 전파정류: V<sub>dc</sub> = 2V<sub>m</sub>/π ≈ 0.9 V [V]',
+          '단상 반파정류: V<sub>dc</sub> = V<sub>m</sub>/π ≈ 0.45 V [V]',
+          'V<sub>m</sub> = √2 V,  맥동률: 반파 121 % · 전파 48.2 %'
+        ],
+        tip: '전파는 “0.9”, 반파는 “0.45”입니다. 정류 소자는 반파 1개, 전파(브리지) 4개입니다.'
+      },
+      {
+        id: 'mc-16',
+        subject: '전기기기',
+        subjectKey: 'machine',
+        title: 'V-V 결선의 출력비와 이용률',
+        question: '단상변압기 2대를 V-V 결선(오픈 델타)하여 3상 전력을 공급할 때, 두 변압기의 용량 합계에 대한 3상 출력의 비(이용률)는 약 몇 %인가?',
+        options: [
+          '50 %',
+          '57.7 %',
+          '86.6 %',
+          '100 %'
+        ],
+        answer: 2,
+        explanation: [
+          '① 단상변압기 1대의 용량을 S라 하면 2대의 용량 합계는 2S입니다.',
+          '② V-V 결선으로 공급할 수 있는 3상 출력은 √3 S이므로 이용률 = √3 S / 2S = √3/2 ≈ 0.866 → 86.6 %입니다.',
+          '③ 선택지 ②의 57.7 %는 같은 용량 3대로 Δ-Δ 결선한 경우의 출력(3S)과 비교한 비율(√3/3 ≈ 57.7 %)로, “용량 합계 대비”와 구분해야 합니다.',
+          '④ V-V 결선은 1상이 고장 났을 때 나머지 2대로 3상 전력을 계속 공급(비상운전)할 수 있다는 장점이 있습니다.'
+        ],
+        formulas: [
+          'V-V 결선 이용률 = √3/2 ≈ 86.6 %',
+          'V-V 결선 출력 = √3 × 단상변압기 1대 용량 [VA]',
+          'Δ-Δ 대비 출력비 = √3/3 ≈ 57.7 %'
+        ],
+        tip: '“2대 합계 대비 = 86.6 %, 3대 Δ-Δ 대비 = 57.7 %” — 무엇과 비교하는지 문제에서 확인하세요.'
+      },
+      {
+        id: 'mc-17',
+        subject: '전기기기',
+        subjectKey: 'machine',
+        title: '유도전동기 토크와 전압의 관계',
+        question: '3상 유도전동기에 공급하는 전압이 정격의 90 %로 떨어졌다. 다른 조건이 같을 때 이 전동기의 토크(기동토크 포함)는 정격일 때의 약 몇 배가 되는가?',
+        options: [
+          '0.9배',
+          '0.95배',
+          '0.72배',
+          '0.81배'
+        ],
+        answer: 3,
+        explanation: [
+          '① 유도전동기의 토크(기동토크·최대토크 포함)는 공급전압의 제곱에 비례합니다. T ∝ V²',
+          '② 전압이 0.9배가 되면 토크는 0.9² = 0.81배가 됩니다.',
+          '③ 선택지 ①의 0.9배는 전압과 토크가 1차 비례한다고 착각한 값입니다.',
+          '④ 토크가 전압의 제곱에 비례하므로 전압이 조금만 떨어져도 기동토크가 크게 줄어들어 기동이 어려워질 수 있습니다.'
+        ],
+        formulas: [
+          '토크 T ∝ V² (전압의 제곱에 비례)',
+          '기동전류 I<sub>s</sub> ∝ V (전압에 비례)',
+          '같은 부하토크에서 슬립 s ∝ 1/V²'
+        ],
+        tip: '“토크는 전압의 제곱, 전류는 전압에 비례”를 한 쌍으로 기억하세요.'
+      },
+      {
+        id: 'mc-18',
+        subject: '전기기기',
+        subjectKey: 'machine',
+        title: '3상 유도전동기의 속도제어법',
+        question: '3상 유도전동기의 속도제어 방법으로 옳지 않은 것은?',
+        options: [
+          '극수 변환법',
+          '주파수 변환법(VVVF)',
+          '2차 저항 제어법',
+          '계자 저항 제어법'
+        ],
+        answer: 3,
+        explanation: [
+          '① 극수 변환법: 전동기의 극수를 바꾸어 동기속도 N<sub>s</sub> = 120f/P를 달리하는 방법입니다.',
+          '② 주파수 변환법(인버터 VVVF): 전원 주파수 f를 바꾸어 속도를 연속적으로 제어하며 최근 가장 많이 쓰입니다.',
+          '③ 2차 저항 제어법: 권선형 유도전동기의 2차(회전자) 회로에 저항을 넣어 슬립을 키워 속도를 낮추는 방법입니다.',
+          '④ 계자 저항 제어법은 직류전동기(분권·타여자)에서 계자전류를 바꾸어 속도를 제어하는 방법으로, 유도전동기에는 계자가 없어 해당하지 않습니다. → 옳지 않음'
+        ],
+        formulas: [
+          '유도전동기 속도제어: 극수 변환, 주파수 변환(VVVF), 2차 저항 제어, 2차 전압 제어',
+          '직류전동기 속도제어: 계자 제어, 저항 제어, 전압 제어',
+          'N<sub>s</sub> = 120 f / P [rpm]'
+        ],
+        tip: '“계자 제어”, “저항 제어”, “전압 제어”는 직류전동기, “극수·주파수·2차 저항”은 유도전동기입니다.'
+      },
+      {
+        id: 'mc-19',
+        subject: '전기기기',
+        subjectKey: 'machine',
+        title: '전동기의 입력과 효율',
+        question: '출력 15 kW, 효율 90 %인 3상 유도전동기에 필요한 입력은 약 몇 kW인가?',
+        options: [
+          '13.5 kW',
+          '15 kW',
+          '16 kW',
+          '16.7 kW'
+        ],
+        answer: 3,
+        explanation: [
+          '① 효율 η = 출력 / 입력 × 100 [%]이므로 입력 = 출력 / η입니다.',
+          '② 입력 = 15 / 0.9 = 16.67 ≈ 16.7 kW입니다.',
+          '③ 선택지 ①의 13.5 kW는 15 × 0.9로 계산한 값(입력과 출력을 바꿔 넣은 것)입니다.',
+          '④ 손실은 입력 − 출력 = 16.7 − 15 = 1.7 kW(약 1,667 W)가 됩니다.'
+        ],
+        formulas: [
+          '효율 η = 출력 / 입력 × 100 [%]',
+          '입력 = 출력 / η [kW],  손실 = 입력 − 출력 [kW]',
+          '3상 입력 P = √3 V<sub>L</sub> I<sub>L</sub> cosθ [W]'
+        ],
+        tip: '효율(%)은 1보다 작으므로 입력은 항상 출력보다 큽니다. “출력 ÷ 효율”입니다.'
+      },
+      {
+        id: 'mc-20',
+        subject: '전기기기',
+        subjectKey: 'machine',
+        title: 'SCR(사이리스터)의 특성',
+        question: 'SCR(실리콘 제어 정류소자)에 대한 설명으로 옳은 것은?',
+        options: [
+          '단방향으로 전류를 흘리며, 게이트 신호로 도통을 해제(차단)할 수 있다.',
+          '교류 전원에 연결하면 별도의 소호회로 없이 전류가 0이 되는 순간 자연적으로 차단된다.',
+          '게이트에 신호를 흘리면 양방향으로 전류가 흐른다.',
+          '도통 상태를 유지하려면 게이트에 계속 신호를 인가해야 한다.'
+        ],
+        answer: 1,
+        explanation: [
+          '① SCR은 다이오드처럼 단방향으로 전류를 흘리며, 게이트 신호로 “도통(점호)”을 시작할 수는 있지만 게이트로 “차단(소호)”할 수는 없습니다. → ① 틀림',
+          '② 교류 전원에서는 전류가 0이 되는 순간 SCR에 흐르는 전류가 유지전류 이하로 떨어져 자연히 차단(자연소호)됩니다. → ② 옳음',
+          '③ SCR은 단방향 소자이고, 양방향으로 도통하는 소자는 트라이액(TRIAC)입니다. → ③ 틀림',
+          '④ 한 번 점호되어 도통되면 게이트 신호를 끊어도 전류가 유지전류 이상인 동안은 계속 도통합니다. → ④ 틀림'
+        ],
+        formulas: [
+          'SCR: 단방향, 게이트로 점호(turn-on), 전류가 유지전류 이하에서 소호(turn-off)',
+          '자연소호: 교류 전원에서 전류 0점에서 차단',
+          '트라이액(TRIAC): 양방향 도통, GTO: 게이트로 차단 가능'
+        ],
+        tip: 'SCR은 “게이트로 켜고, 전류가 끊겨서 꺼진다”로 기억하세요. 교류 위상제어(전동기 속도·조광)에 쓰입니다.'
+      },
+
+      /* ---------------- 전기설비기술기준 (20문항) ---------------- */
       {
         id: 'kc-01',
         subject: '전기설비기술기준',
@@ -1498,6 +2342,396 @@
           '사용전압 500 V 초과: DC 1,000 V 시험 → 1.0 MΩ 이상'
         ],
         tip: '옛 기준(0.1 · 0.2 · 0.4 MΩ)과 현행 기준(0.5 · 1.0 MΩ)을 구분하는 것이 포인트입니다.'
+      },
+      {
+        id: 'kc-06',
+        subject: '전기설비기술기준',
+        subjectKey: 'facility',
+        title: 'TN 계통 분기회로의 자동차단 최대 차단시간',
+        question: '대지전압 U₀ = 220 V인 TN 계통의 32 A 이하 분기회로에서, KEC 표 211.2-1에 따른 과전류차단기의 최대 차단시간은?',
+        options: [
+          '0.4초',
+          '0.2초',
+          '0.8초',
+          '0.1초'
+        ],
+        answer: 0,
+        explanation: [
+          '① KEC 표 211.2-1(32 A 이하 분기회로·교류)의 대지전압 구간은 50 V < U₀ ≤ 120 V, 120 V < U₀ ≤ 230 V, 230 V < U₀ ≤ 400 V, U₀ > 400 V로 나뉩니다.',
+          '② U₀ = 220 V는 “120 V < U₀ ≤ 230 V” 구간이고, 이 구간의 TN 계통 최대 차단시간은 0.4초입니다.',
+          '③ 같은 구간의 TT 계통은 0.2초입니다(선택지 ②). 선택지 ③의 0.8초는 50 V < U₀ ≤ 120 V 구간의 TN, 선택지 ④의 0.1초는 U₀ > 400 V 구간의 TN 값입니다.',
+          '④ 배전회로(간선)나 32 A를 초과하는 분기회로는 TN 계통 5초, TT 계통 1초 이하입니다.'
+        ],
+        formulas: [
+          '32 A 이하 분기회로 · TN: 0.8 s (50<U₀≤120) / 0.4 s (120<U₀≤230) / 0.2 s (230<U₀≤400) / 0.1 s (U₀>400)',
+          '32 A 이하 분기회로 · TT: 0.3 / 0.2 / 0.07 / 0.04 s',
+          '배전회로·32 A 초과 분기: TN 5 s 이하, TT 1 s 이하'
+        ],
+        tip: '대지전압 220 V가 속한 구간은 “120 초과 ~ 230 이하”입니다. TN 0.4초, TT 0.2초로 짝지어 기억하세요.'
+      },
+      {
+        id: 'kc-07',
+        subject: '전기설비기술기준',
+        subjectKey: 'facility',
+        title: '접지도체의 최소 단면적',
+        question: 'KEC에 따른 접지도체(큰 고장전류가 흐르지 않는 경우)의 최소 단면적으로 옳은 것은?',
+        options: [
+          '구리 2.5 mm² 이상',
+          '구리 6 mm² 이상',
+          '구리 16 mm² 이상',
+          '구리 25 mm² 이상'
+        ],
+        answer: 1,
+        explanation: [
+          '① KEC 142.3.1에 따라 고장전류가 크지 않은 경우의 접지도체 최소 단면적은 구리 6 mm² 이상(철제는 50 mm² 이상)입니다.',
+          '② 다만 피뢰시스템이 접속되는 접지도체는 구리 16 mm² 이상이어야 합니다(선택지 ③).',
+          '③ 변압기 중성점 접지도체는 공칭단면적 16 mm² 이상이며, 7 kV 이하의 전로에 접속하는 경우 등은 6 mm² 이상으로 할 수 있습니다.',
+          '④ 접지도체는 고장전류를 안전하게 대지로 흘려보내야 하므로 전선의 최소 굵기(저압 옥내배선 2.5 mm²)보다 굵은 것을 씁니다.'
+        ],
+        formulas: [
+          '접지도체 최소 단면적: 구리 6 mm² 이상 (철제 50 mm² 이상)',
+          '피뢰시스템 접속 접지도체: 구리 16 mm² 이상',
+          '변압기 중성점 접지도체: 16 mm² 이상 (7 kV 이하 전로 등 6 mm² 이상)'
+        ],
+        tip: '“접지도체 6, 피뢰 16, 변압기 중성점 16”으로 숫자 세 개를 묶어 외웁니다.'
+      },
+      {
+        id: 'kc-08',
+        subject: '전기설비기술기준',
+        subjectKey: 'facility',
+        title: '변압기 중성점의 접지저항',
+        question: '고압 또는 특고압용 변압기의 중성점을 접지할 때, 그 접지저항은 1선 지락전류를 I [A]라 할 때 어떻게 정하는가? (자동차단 장치가 없는 경우)',
+        options: [
+          '300/I Ω 이하',
+          '600/I Ω 이하',
+          '150/I Ω 이하',
+          '100 Ω 이하'
+        ],
+        answer: 2,
+        explanation: [
+          '① KEC 142.5는 변압기 중성점 접지저항을 고압·특고압측 1선 지락전류로 150을 나눈 값(150/I Ω) 이하로 정하도록 합니다.',
+          '② 다만 1초를 초과하고 2초 이내에 자동으로 전로를 차단하는 장치가 있으면 300/I Ω 이하, 1초 이내에 차단하는 장치가 있으면 600/I Ω 이하로 할 수 있습니다.',
+          '③ 선택지 ④의 100 Ω 이하는 TT 계통에서 노출도전부 접지극 저항의 기준(RA × IΔn ≤ 50 V를 만족하는 경우)입니다.',
+          '④ 지락전류 I가 클수록 허용 접지저항 값은 작아집니다(반비례).'
+        ],
+        formulas: [
+          '변압기 중성점 접지저항 ≤ 150 / I [Ω] (I: 고압·특고압측 1선 지락전류)',
+          '1~2초 자동차단 장치 있으면 300/I Ω 이하, 1초 이내면 600/I Ω 이하',
+          'TT 계통 노출도전부 접지극 저항: 100 Ω 이하 (RA × IΔn ≤ 50 V)'
+        ],
+        tip: '기본은 “150/I”입니다. 차단 시간이 짧을수록(1초 이내 → 600/I) 저항 기준이 4배 완화됩니다.'
+      },
+      {
+        id: 'kc-09',
+        subject: '전기설비기술기준',
+        subjectKey: 'facility',
+        title: 'SELV·PELV 전로의 절연저항 기준',
+        question: '전기설비기술기준 제52조와 KEC에 따른 SELV 또는 PELV 전로의 절연저항 측정 방법과 기준으로 옳은 것은?',
+        options: [
+          '직류 500 V 시험, 0.5 MΩ 이상',
+          '직류 250 V 시험, 0.1 MΩ 이상',
+          '직류 500 V 시험, 1.0 MΩ 이상',
+          '직류 250 V 시험, 0.5 MΩ 이상'
+        ],
+        answer: 3,
+        explanation: [
+          '① 전로의 사용전압별 절연저항 기준에서 SELV 및 PELV 전로는 직류 250 V의 시험전압으로 측정하여 0.5 MΩ 이상이어야 합니다.',
+          '② FELV와 사용전압 500 V 이하인 저압전로는 직류 500 V 시험으로 1.0 MΩ 이상(선택지 ③), 사용전압 500 V를 초과하는 전로는 직류 1,000 V 시험으로 1.0 MΩ 이상입니다.',
+          '③ 선택지 ②의 0.1 MΩ은 2020년 12월 31일 이전에 설치된 저압전로의 옛 기준(대지전압 150 V 이하)입니다.',
+          '④ 정전이 어려워 절연저항 측정이 곤란한 경우에는 저항 성분의 누설전류가 1 mA 이하이면 절연성능이 적합한 것으로 봅니다(KEC 132).'
+        ],
+        formulas: [
+          'SELV · PELV: DC 250 V 시험 → 0.5 MΩ 이상',
+          'FELV · 사용전압 500 V 이하: DC 500 V 시험 → 1.0 MΩ 이상',
+          '사용전압 500 V 초과: DC 1,000 V 시험 → 1.0 MΩ 이상'
+        ],
+        tip: '“SELV·PELV는 250 V / 0.5 MΩ, 나머지 저압은 500 V / 1.0 MΩ, 500 V 초과는 1,000 V / 1.0 MΩ”으로 세 줄만 외웁니다.'
+      },
+      {
+        id: 'kc-10',
+        subject: '전기설비기술기준',
+        subjectKey: 'facility',
+        title: '접지극의 매설 깊이',
+        question: 'KEC 142.2에 따라 고압 이상의 전기설비 또는 변압기 중성점 접지용 접지극을 매설할 때 지표면에서의 최소 깊이는?',
+        options: [
+          '0.75 m 이상',
+          '0.5 m 이상',
+          '1.0 m 이상',
+          '1.5 m 이상'
+        ],
+        answer: 0,
+        explanation: [
+          '① KEC 142.2는 고압 이상의 전기설비 및 변압기 중성점 접지용 접지극을 지표면에서 0.75 m 이상의 깊이로 매설하도록 정하고 있습니다.',
+          '② 접지극을 깊게 매설하면 토양의 건조·동결의 영향을 덜 받고 접촉저항이 안정되어 접지저항을 낮추기 쉽습니다.',
+          '③ 다만 이 0.75 m 기준은 고압 이상의 전기설비와 변압기 중성점 접지용 접지극에 대한 것이므로, 문제의 설비 조건을 먼저 확인해야 합니다.',
+          '④ 접지극은 지하 금속관로 등과 이격하고, 접지도체가 손상되지 않도록 보호해야 합니다.'
+        ],
+        formulas: [
+          '접지극 매설 깊이: 지표면에서 0.75 m 이상 (고압 이상 설비, 변압기 중성점 접지)',
+          '접지도체 최소 단면적: 구리 6 mm² 이상',
+          '접지저항은 접지극 표면적·매설 깊이·토양 저항률에 따라 달라짐'
+        ],
+        tip: '0.75 m는 “고압 이상·변압기 중성점” 조건이 붙을 때의 기준입니다. 문제의 조건을 확인하세요.'
+      },
+      {
+        id: 'kc-11',
+        subject: '전기설비기술기준',
+        subjectKey: 'facility',
+        title: 'TT 계통의 누전차단기 보호 조건',
+        question: 'KEC 211.2.6에 따라 TT 계통에서 누전차단기로 자동차단 보호를 할 때 만족해야 하는 조건은? (R<sub>A</sub>: 노출도전부의 접지극 저항, I<sub>Δn</sub>: 누전차단기 정격감도전류)',
+        options: [
+          'R<sub>A</sub> × I<sub>Δn</sub> ≤ 25 V',
+          'R<sub>A</sub> × I<sub>Δn</sub> ≤ 50 V',
+          'R<sub>A</sub> × I<sub>Δn</sub> ≤ 100 V',
+          'R<sub>A</sub> × I<sub>Δn</sub> ≤ 150 V'
+        ],
+        answer: 1,
+        explanation: [
+          '① TT 계통에서는 누전차단기의 정격감도전류 I<sub>Δn</sub>이 흘렀을 때 접지극의 전위상승 R<sub>A</sub> × I<sub>Δn</sub>이 50 V를 넘지 않아야 합니다.',
+          '② 따라서 조건은 R<sub>A</sub> × I<sub>Δn</sub> ≤ 50 V입니다.',
+          '③ 예를 들어 I<sub>Δn</sub> = 30 mA이면 R<sub>A</sub> ≤ 50/0.03 ≈ 1,667 Ω이 되지만, KEC는 노출도전부의 접지극 저항 값을 100 Ω 이하로 제한하고 있습니다.',
+          '④ 선택지 ④의 150은 변압기 중성점 접지저항(150/I)의 숫자와 섞은 함정입니다.'
+        ],
+        formulas: [
+          'TT 계통: R<sub>A</sub> × I<sub>Δn</sub> ≤ 50 V',
+          '노출도전부 접지극 저항: 100 Ω 이하',
+          'TN 계통: 표 211.2-1의 자동차단 시간으로 보호'
+        ],
+        tip: '“TT는 50 V” 하나만 기억하면 계산 문제까지 풀 수 있습니다. R<sub>A</sub> = 50 / I<sub>Δn</sub>으로 변형해 쓰세요.'
+      },
+      {
+        id: 'kc-12',
+        subject: '전기설비기술기준',
+        subjectKey: 'facility',
+        title: '중성선의 단면적 기준',
+        question: 'KEC 231.3.2에 따라 2선식 단상회로에서 중성선의 단면적 기준으로 옳은 것은?',
+        options: [
+          '선도체 단면적의 1/2 이상',
+          '선도체 단면적의 1/3 이상',
+          '선도체 단면적 이상',
+          '16 mm² 이상이면 항상 충분하다'
+        ],
+        answer: 2,
+        explanation: [
+          '① KEC 231.3.2는 2선식 단상회로, 선도체가 구리 16 mm²(알루미늄 25 mm²) 이하인 다상회로, 제3고조파 왜형률이 15~33 %인 3상회로에서는 중성선의 단면적을 선도체 이상으로 하도록 하고 있습니다.',
+          '② 따라서 2선식 단상회로의 중성선은 선도체와 같은 굵기(선도체 단면적 이상)로 시설합니다.',
+          '③ 3상 4선식 회로에서 제3고조파 왜형률이 33 %를 초과하는 경우에는 중성선에 고조파 전류가 겹쳐 흐르므로 전류용량을 더 크게 설계해야 합니다.',
+          '④ 선택지 ①·②처럼 가늘게 하면 중성선 과열과 전압강하 위험이 커집니다.'
+        ],
+        formulas: [
+          '중성선 단면적 ≥ 선도체: 2선식 단상회로',
+          '중성선 ≥ 선도체: 선도체 Cu 16 mm² (Al 25 mm²) 이하 다상회로',
+          '중성선 ≥ 선도체: 제3고조파 왜형률 15~33 %인 3상회로'
+        ],
+        tip: '“단상 2선식이거나, 굵기가 16 mm² 이하이거나, 고조파가 15~33 %”이면 중성선을 선도체보다 가늘게 하지 않습니다.'
+      },
+      {
+        id: 'kc-13',
+        subject: '전기설비기술기준',
+        subjectKey: 'facility',
+        title: '옥내 저압전선으로 나전선을 사용할 수 있는 경우',
+        question: 'KEC 231.4에 따라 옥내 저압전선에 나전선을 사용할 수 있는 경우로 옳지 않은 것은?',
+        options: [
+          '애자공사에 의한 전기로용 전선',
+          '버스덕트공사',
+          '라이팅덕트공사',
+          '합성수지관공사'
+        ],
+        answer: 3,
+        explanation: [
+          '① 옥내의 저압전선에는 원칙적으로 나전선을 사용할 수 없습니다(KEC 231.4).',
+          '② 예외적으로 애자공사에 의한 전기로용 전선, 부식하는 장소나 출입이 제한된 장소의 전선, 버스덕트공사, 라이팅덕트공사, 접촉전선 등은 나전선을 사용할 수 있습니다.',
+          '③ 합성수지관공사는 전선을 관 속에 넣는 공사로, 절연전선을 사용해야 하며 나전선은 사용할 수 없습니다.',
+          '④ 나전선은 절연 피복이 없어 감전·단락 위험이 크므로 허용되는 곳도 사람이 쉽게 접촉하지 않는 장소로 제한됩니다.'
+        ],
+        formulas: [
+          '원칙: 옥내 저압전선에 나전선 사용 금지 (KEC 231.4)',
+          '예외: 애자공사 전기로용·부식 장소·출입 제한 장소, 버스덕트, 라이팅덕트, 접촉전선',
+          '저압 옥내배선 원칙: 단면적 2.5 mm² 이상 연동선'
+        ],
+        tip: '“관 속(합성수지관·금속관)”에는 나전선을 넣지 않습니다. 덕트 중에서도 버스덕트·라이팅덕트는 예외입니다.'
+      },
+      {
+        id: 'kc-14',
+        subject: '전기설비기술기준',
+        subjectKey: 'facility',
+        title: 'KEC 시행으로 폐지된 접지공사의 구분',
+        question: '2021년 KEC 시행과 함께 폐지되어 더 이상 사용하지 않는 접지공사의 구분으로 옳은 것은?',
+        options: [
+          '제1종·제2종·제3종·특별 제3종 접지공사',
+          '계통접지·보호접지·피뢰시스템 접지',
+          '단독접지·공통접지·통합접지',
+          'TN 계통·TT 계통·IT 계통'
+        ],
+        answer: 0,
+        explanation: [
+          '① 2021년 KEC 시행 전에는 접지공사를 제1종·제2종·제3종·특별 제3종 접지공사로 구분했으나, KEC 시행으로 이 종별 구분은 폐지되었습니다.',
+          '② 현재는 접지의 “목적”에 따라 계통접지·보호접지·피뢰시스템 접지로(선택지 ②), “시설 방식”에 따라 단독접지·공통접지·통합접지로(선택지 ③) 구분합니다.',
+          '③ 선택지 ④의 TN·TT·IT는 저압 배전계통의 접지 방식 분류입니다.',
+          '④ 시험에서 옛 문제의 “제1종 접지공사” 같은 표현이 그대로 나오면 폐지된 기준임을 기억해야 합니다.'
+        ],
+        formulas: [
+          '폐지: 제1종·제2종·제3종·특별 제3종 접지공사 (2021 KEC 시행 전)',
+          '목적별 분류: 계통접지 · 보호접지 · 피뢰시스템 접지 (KEC 141)',
+          '시설 방식: 단독접지 · 공통접지 · 통합접지'
+        ],
+        tip: '“종별접지(1·2·3종·특별3종)는 옛말, 지금은 목적별(계통·보호·피뢰)과 방식별(단독·공통·통합)”로 정리하세요.'
+      },
+      {
+        id: 'kc-15',
+        subject: '전기설비기술기준',
+        subjectKey: 'facility',
+        title: '목적별 접지시스템의 구분',
+        question: 'KEC 141에 따른 접지시스템의 “목적별” 구분으로 옳은 것은?',
+        options: [
+          '단독접지·공통접지·통합접지',
+          '계통접지·보호접지·피뢰시스템 접지',
+          '제1종·제2종·제3종 접지',
+          'TN 계통·TT 계통·IT 계통'
+        ],
+        answer: 1,
+        explanation: [
+          '① KEC 141은 접지를 목적에 따라 계통접지, 보호접지, 피뢰시스템 접지로 구분합니다.',
+          '② 계통접지: 전력계통의 한 점(변압기 중성점 등)을 대지에 접속, 보호접지: 감전방지를 위해 기계기구의 금속제 외함 등을 접속, 피뢰시스템 접지: 뇌격 전류를 대지로 흘리는 접지입니다.',
+          '③ 선택지 ①의 단독·공통·통합접지는 “시설 방식”에 따른 구분입니다.',
+          '④ 선택지 ④의 TN·TT·IT는 저압 배전계통의 접지 방식 분류이고, 선택지 ③은 이미 폐지된 종별 접지공사입니다.'
+        ],
+        formulas: [
+          '목적별: 계통접지 · 보호접지 · 피뢰시스템 접지 (KEC 141)',
+          '시설 방식별: 단독접지 · 공통접지 · 통합접지',
+          '저압 계통 접지방식: TN · TT · IT'
+        ],
+        tip: '“목적 = 계·보·피, 방식 = 단·공·통”으로 짝지어 기억하세요.'
+      },
+      {
+        id: 'kc-16',
+        subject: '전기설비기술기준',
+        subjectKey: 'facility',
+        title: '피뢰시스템이 접속되는 접지도체의 최소 단면적',
+        question: 'KEC에 따라 피뢰시스템이 접속되는 접지도체의 최소 단면적(구리 기준)은?',
+        options: [
+          '6 mm² 이상',
+          '10 mm² 이상',
+          '16 mm² 이상',
+          '25 mm² 이상'
+        ],
+        answer: 2,
+        explanation: [
+          '① KEC 142.3.1은 피뢰시스템이 접속되는 접지도체의 최소 단면적을 구리 16 mm² 이상으로 정하고 있습니다.',
+          '② 뇌서지 전류는 크고 순간적이므로 일반 접지도체(구리 6 mm² 이상, 선택지 ①)보다 굵은 도체를 사용합니다.',
+          '③ 변압기 중성점 접지도체도 공칭단면적 16 mm² 이상이 원칙이고, 7 kV 이하의 전로 등에 접속하는 경우에만 6 mm² 이상으로 할 수 있습니다.',
+          '④ 접지도체는 기계적 강도와 뇌전류에 대한 내열성을 함께 만족해야 합니다.'
+        ],
+        formulas: [
+          '피뢰시스템 접속 접지도체: 구리 16 mm² 이상',
+          '일반 접지도체(고장전류 작음): 구리 6 mm² 이상, 철 50 mm² 이상',
+          '변압기 중성점 접지도체: 16 mm² 이상 (7 kV 이하 전로 등 6 mm² 이상)'
+        ],
+        tip: '“피뢰 = 16, 보통 = 6”입니다. 피뢰도선(뇌전류 도통경로)의 최소 단면적도 구리 16 mm² 이상으로 같습니다.'
+      },
+      {
+        id: 'kc-17',
+        subject: '전기설비기술기준',
+        subjectKey: 'facility',
+        title: '배전회로·대용량 분기회로의 최대 차단시간',
+        question: 'KEC 211.2.3에 따라 배전회로(간선) 또는 32 A를 초과하는 분기회로에 대한 과전류차단기의 최대 차단시간으로 옳은 것은?',
+        options: [
+          'TN 계통 0.4초, TT 계통 0.2초',
+          'TN 계통 1초, TT 계통 0.5초',
+          'TN 계통 0.2초, TT 계통 0.07초',
+          'TN 계통 5초, TT 계통 1초'
+        ],
+        answer: 3,
+        explanation: [
+          '① 32 A 이하의 분기회로는 KEC 표 211.2-1의 대지전압별 차단시간(예: 220 V TN 0.4초, TT 0.2초)을 적용합니다.',
+          '② 배전회로(간선)나 32 A를 초과하는 분기회로는 표 211.2-1의 적용 대상이 아니고, TN 계통 5초 이하, TT 계통 1초 이하를 적용합니다(KEC 211.2.3).',
+          '③ 따라서 선택지 ④가 옳으며, 선택지 ①·③은 32 A 이하 분기회로에 적용되는 값입니다.',
+          '④ 차단시간 기준은 감전 시 인체에 흐르는 전류의 크기와 지속시간을 제한하기 위해 정해져 있습니다.'
+        ],
+        formulas: [
+          '32 A 이하 분기회로: 표 211.2-1 (220 V TN 0.4 s / TT 0.2 s)',
+          '배전회로·32 A 초과 분기회로: TN 5 s 이하, TT 1 s 이하 (KEC 211.2.3)',
+          '대지전압 U₀: 대지에서의 공칭 교류전압 [V]'
+        ],
+        tip: '“32 A 이하는 표, 초과·간선은 TN 5초·TT 1초”로 구분해 기억하세요.'
+      },
+      {
+        id: 'kc-18',
+        subject: '전기설비기술기준',
+        subjectKey: 'facility',
+        title: '절연저항 측정이 곤란한 경우의 절연성능 판정',
+        question: '정전이 어려워 절연저항 측정이 곤란한 전로에서 그 전로의 절연성능이 적합한 것으로 보는 기준은? (KEC 132)',
+        options: [
+          '저항 성분의 누설전류가 1 mA 이하',
+          '저항 성분의 누설전류가 10 mA 이하',
+          '저항 성분의 누설전류가 30 mA 이하',
+          '저항 성분의 누설전류가 100 mA 이하'
+        ],
+        answer: 0,
+        explanation: [
+          '① KEC 132는 정전이 어려워 절연저항 측정이 곤란한 경우, 저항 성분의 누설전류를 측정하여 1 mA 이하이면 그 전로의 절연성능이 적합한 것으로 보도록 하고 있습니다.',
+          '② 누설전류에는 저항 성분(대지로 흐르는 전류)과 용량 성분(콘덴서 성분)이 있는데, 절연 열화를 판정할 때는 저항 성분의 누설전류를 봅니다.',
+          '③ 선택지 ③의 30 mA는 인체감전보호용 누전차단기의 정격감도전류 기준(30 mA 이하)과 섞은 함정입니다.',
+          '④ 절연저항 측정이 가능하면 전로의 사용전압별 기준(0.5 MΩ, 1.0 MΩ)을 적용합니다.'
+        ],
+        formulas: [
+          '정전 곤란 시: 저항 성분 누설전류 1 mA 이하 → 적합 (KEC 132)',
+          '누설전류 = 저항 성분 전류 + 용량 성분 전류',
+          '인체감전보호용 누전차단기: 30 mA 이하 · 0.03초 이하'
+        ],
+        tip: '“1 mA”는 절연성능 판정 기준, “30 mA”는 누전차단기입니다. 두 숫자를 섞지 마세요.'
+      },
+      {
+        id: 'kc-19',
+        subject: '전기설비기술기준',
+        subjectKey: 'facility',
+        title: '욕실·화장실 콘센트의 누전차단기 기준',
+        question: 'KEC 234.5.1에 따라 욕조·샤워시설이 있는 욕실·화장실에 콘센트를 시설할 때 설치하는 전류동작형 누전차단기의 기준으로 옳은 것은?',
+        options: [
+          '정격감도전류 30 mA 이하, 동작시간 0.1초 이하',
+          '정격감도전류 15 mA 이하, 동작시간 0.03초 이하',
+          '정격감도전류 15 mA 이하, 동작시간 0.1초 이하',
+          '정격감도전류 200 mA 이하, 동작시간 0.03초 이하'
+        ],
+        answer: 1,
+        explanation: [
+          '① 물에 젖어 인체 저항이 매우 낮아지는 욕실·화장실에서는 감전 위험이 크므로, 일반 인체감전보호용(30 mA·0.03초)보다 더 예민한 누전차단기를 시설합니다.',
+          '② KEC 234.5.1의 기준은 정격감도전류 15 mA 이하, 동작시간 0.03초 이하입니다.',
+          '③ 선택지 ①의 30 mA·0.1초는 일반 인체감전보호용 기준(30 mA 이하·0.03초 이하)과도 다른 조합이고, 선택지 ④의 200 mA·0.1초는 정격전부하전류 50 A 이상 기기에 허용되는 완화 기준입니다.',
+          '④ 욕조·샤워시설이 있는 욕실·화장실의 콘센트는 이 누전차단기로 추가 보호해야 합니다.'
+        ],
+        formulas: [
+          '욕조·샤워시설 욕실·화장실 콘센트: 15 mA 이하 · 0.03초 이하 (KEC 234.5.1)',
+          '인체감전보호용: 30 mA 이하 · 0.03초 이하 (KEC 211.6.1)',
+          '정격전부하전류 50 A 이상 기기 예외: 200 mA 이하 · 0.1초 이내'
+        ],
+        tip: '“욕실은 15 mA” 숫자 하나만 추가로 기억하면 됩니다. 30 mA·0.03초는 일반 기준입니다.'
+      },
+      {
+        id: 'kc-20',
+        subject: '전기설비기술기준',
+        subjectKey: 'facility',
+        title: '전선로의 종류',
+        question: '전기설비기술기준상 전선로의 종류에 해당하지 않는 것은?',
+        options: [
+          '가공전선로',
+          '지중전선로',
+          '옥내전선로',
+          '옥상전선로'
+        ],
+        answer: 2,
+        explanation: [
+          '① 전기설비기술기준에서 전선로는 가공전선로, 지중전선로, 옥상전선로, 옥측전선로, 수상전선로 등으로 구분합니다.',
+          '② 가공전선로는 지지물 위에 전선을 가설한 전선로, 지중전선로는 땅속에 전선을 매설한 전선로, 옥상전선로는 건조물의 옥상에 시설한 전선로입니다.',
+          '③ “옥내전선로”라는 용어는 전기설비기술기준상 전선로의 종류가 아니며, 옥내는 전선로가 아니라 “옥내배선”으로 다룹니다.',
+          '④ 옥측전선로는 건조물의 외벽·난간 등을 따라 시설하는 전선로입니다.'
+        ],
+        formulas: [
+          '전선로 종류: 가공 · 지중 · 옥상 · 옥측 · 수상전선로 등',
+          '옥내배선: 건조물 안에 시설하는 전선(가공전선로·지중전선로와 구분)',
+          '전압 구분: 저압 1 kV(교류)·1.5 kV(직류) 이하, 고압 7 kV 이하, 특고압 7 kV 초과'
+        ],
+        tip: '“전선로”에는 옥내가 없고, 건물 안은 “옥내배선”입니다. 옥상·옥측은 전선로로 봅니다.'
       }
     ];
 
@@ -1599,9 +2833,25 @@
     /* ==========================================================
        문제 선택 · 세션 시작 · 타이머
        ========================================================== */
+    function miniIds() {
+      /* 세 과목에서 4문항 간격으로 5문항씩 고르게 뽑아 15문항을 구성합니다. */
+      var picks = [0, 4, 8, 12, 16];
+      var out = [];
+      for (var s = 0; s < SUBJECTS.length; s++) {
+        var list = QUESTIONS.filter(function (q) { return q.subjectKey === SUBJECTS[s].key; });
+        for (var i = 0; i < picks.length; i++) {
+          if (list[picks[i]]) out.push(list[picks[i]].id);
+        }
+      }
+      return out;
+    }
+
     function pickQuestions(kind, subjectKey) {
       if (kind === 'all') {
         return QUESTIONS.map(function (q) { return q.id; });
+      }
+      if (kind === 'mini') {
+        return miniIds();
       }
       if (kind === 'subject') {
         return QUESTIONS.filter(function (q) { return q.subjectKey === subjectKey; }).map(function (q) { return q.id; });
@@ -1620,14 +2870,17 @@
         var subj = getSubject(subjectKey);
         if (!subj) return;
         ids = pickQuestions('subject', subjectKey);
-        label = subj.name + ' 집중 풀기';
+        label = subj.name + ' 20문항 집중 풀기';
+      } else if (kind === 'mini') {
+        ids = pickQuestions('mini');
+        label = '미니 15문항 스피드 모드';
       } else if (kind === 'wrong') {
         ids = pickQuestions('wrong');
         label = '오답 다시 풀기';
       } else {
         kind = 'all';
         ids = pickQuestions('all');
-        label = '전체 15문항 실전 모의고사';
+        label = '전체 60문항 실전 모의고사';
       }
       if (!ids.length) {
         showToast('풀 문항이 없습니다.');
@@ -1841,6 +3094,8 @@
         startCustom(state.ids.slice(), '틀린 문항 다시 풀기');
       } else if (state.mode === 'subject' && state.subjectKey) {
         startQuiz('subject', state.subjectKey);
+      } else if (state.mode === 'mini') {
+        startQuiz('mini');
       } else if (state.mode === 'wrong') {
         if (pickQuestions('wrong').length === 0) {
           backToStart(true);
@@ -1915,6 +3170,22 @@
       return html;
     }
 
+    function omrSubjectHtml() {
+      if (state.mode !== 'all' && state.mode !== 'mini' && state.mode !== 'subject') return '';
+      var segs = [];
+      for (var i = 0; i < state.ids.length; i++) {
+        var q = getQuestion(state.ids[i]);
+        if (!q) continue;
+        var last = segs[segs.length - 1];
+        if (last && last.name === q.subject) last.end = i + 1;
+        else segs.push({ name: q.subject, start: i + 1, end: i + 1 });
+      }
+      if (!segs.length || segs.length > 3) return '';
+      return '<div class="omr-subjects" aria-hidden="true">' + segs.map(function (s) {
+        return '<span class="omr-subj">' + s.start + '–' + s.end + ' ' + s.name + '</span>';
+      }).join('') + '</div>';
+    }
+
     /* ==========================================================
        렌더링 : 시작 화면
        ========================================================== */
@@ -1933,7 +3204,7 @@
       var subjectBtns = SUBJECTS.map(function (s) {
         return '<button type="button" class="subject-btn subject-' + s.key + '" data-action="start-subject" data-subject="' + s.key + '">' +
           '<span class="subject-badge subject-' + s.key + '">' + s.name + '</span>' +
-          '<span class="subject-btn-sub">5문항 · 5분</span><span class="arrow">→</span></button>';
+          '<span class="subject-btn-sub">20문항 · 20분</span><span class="arrow">→</span></button>';
       }).join('');
       var bankCols = SUBJECTS.map(function (s) {
         var items = QUESTIONS.filter(function (q) { return q.subjectKey === s.key; }).map(function (q) {
@@ -1945,16 +3216,16 @@
       return '<div class="start-wrap">' +
         '<div class="mode-grid">' +
           '<article class="mode-card mode-featured">' +
-            '<div class="mode-top"><span class="mode-badge">실전</span><span class="mode-time">⏱ 15분</span></div>' +
-            '<h2>전체 15문항 실전 모의고사</h2>' +
-            '<p>전기이론 · 전기기기 · 전기설비기술기준을 각 5문항씩, 실제 시험처럼 1문항당 1분의 제한시간으로 풀어 봅니다.</p>' +
-            '<ul class="mode-list"><li>3과목 15문항</li><li>제한시간 15분 · 시간 종료 시 자동 제출</li><li>100점 환산 60점 이상 합격</li></ul>' +
+            '<div class="mode-top"><span class="mode-badge">실전</span><span class="mode-time">⏱ 60분</span></div>' +
+            '<h2>전체 60문항 실전 모의고사</h2>' +
+            '<p>전기이론 · 전기기기 · 전기설비기술기준을 각 20문항씩, 실제 시험처럼 1문항당 1분(총 60분)의 제한시간으로 풀어 봅니다.</p>' +
+            '<ul class="mode-list"><li>3과목 60문항 (과목당 20문항)</li><li>제한시간 60분 · 시간 종료 시 자동 제출</li><li>100점 환산 60점 이상 합격</li></ul>' +
             '<button type="button" class="btn btn-primary btn-lg btn-block" data-action="start-all">실전 모의고사 시작</button>' +
           '</article>' +
           '<article class="mode-card">' +
-            '<div class="mode-top"><span class="mode-badge badge-soft">과목별</span><span class="mode-time">⏱ 5분</span></div>' +
-            '<h2>과목별 집중 풀기</h2>' +
-            '<p>약한 과목만 골라 5문항씩 집중적으로 연습합니다.</p>' +
+            '<div class="mode-top"><span class="mode-badge badge-soft">과목별</span><span class="mode-time">⏱ 20분</span></div>' +
+            '<h2>과목별 20문항 집중 풀기</h2>' +
+            '<p>약한 과목만 골라 20문항씩 집중적으로 연습합니다.</p>' +
             '<div class="subject-btns">' + subjectBtns + '</div>' +
           '</article>' +
           '<article class="mode-card">' +
@@ -1963,6 +3234,14 @@
             '<p>이 브라우저에 저장된 틀린 문항만 모아 다시 풉니다. 맞히면 오답 목록에서 빠집니다.</p>' +
             (wrongIds.length ? '<div class="wrong-chips">' + chips + '</div>' : '<p class="empty-note">아직 저장된 오답이 없습니다. 모의고사를 한 번 풀면 틀린 문항이 여기에 모입니다.</p>') +
             '<button type="button" class="btn btn-amber btn-lg btn-block" data-action="start-wrong"' + (wrongIds.length ? '' : ' disabled') + '>오답만 다시 풀기' + (wrongIds.length ? ' (' + wrongIds.length + ')' : '') + '</button>' +
+          '</article>' +
+          '<article class="mode-card mode-wide">' +
+            '<div class="mode-wide-main">' +
+              '<div class="mode-top" style="justify-content:flex-start;gap:8px"><span class="mode-badge badge-soft">미니</span><span class="mode-time">⏱ 15문항 · 15분</span></div>' +
+              '<h2>미니 15문항 스피드 모드</h2>' +
+              '<p>세 과목에서 5문항씩 고르게 뽑은 15문항으로, 시험 전 짧게 실전 감각을 점검합니다.</p>' +
+            '</div>' +
+            '<button type="button" class="btn btn-outline" data-action="start-mini">미니 모의고사 시작</button>' +
           '</article>' +
         '</div>' +
         '<div class="grade-mode card">' +
@@ -1973,10 +3252,10 @@
           '</div>' +
         '</div>' +
         '<details class="bank-preview card">' +
-          '<summary>이번 사이트의 15문항 구성 미리보기 (과목별 주제)</summary>' +
+          '<summary>이번 사이트의 60문항 구성 미리보기 (과목별 주제)</summary>' +
           '<div class="bank-cols">' + bankCols + '</div>' +
         '</details>' +
-        '<p class="start-footnote">모든 문항은 전기기능사 필기 출제기준(2024~2026)을 바탕으로 새로 쓴 연습문제이며, KEC는 2026년 1월 5일 시행 기준을 반영했습니다.</p>' +
+        '<p class="start-footnote">모든 문항은 전기기능사 필기 출제기준(2024~2027)을 바탕으로 새로 쓴 연습문제이며, KEC는 2026년 1월 5일 시행 기준을 반영했습니다.</p>' +
       '</div>';
     }
 
@@ -2057,6 +3336,7 @@
         '<aside class="omr-side card" aria-label="OMR 답안지">' +
           '<div class="omr-head"><h2>OMR 답안지</h2><span class="omr-count">' + answeredCount + '/' + total + '</span></div>' +
           '<div class="omr-progress"><span style="width:' + (total ? Math.round(answeredCount / total * 100) : 0) + '%"></span></div>' +
+          omrSubjectHtml() +
           '<div class="omr-grid">' + bubbles + '</div>' +
           '<div class="omr-legend">' +
             '<span><i class="dot dot-current"></i>현재</span>' +
@@ -2176,7 +3456,19 @@
       if (state.screen === 'quiz') root.innerHTML = renderQuizHtml();
       else if (state.screen === 'result') root.innerHTML = renderResultHtml();
       else root.innerHTML = renderStartHtml();
-      if (state.screen === 'quiz') updateTimerDisplay();
+      if (state.screen === 'quiz') {
+        updateTimerDisplay();
+        /* 모바일 OMR 가로 스트립이 현재 문항 번호를 가운데에 두도록 스크롤합니다. */
+        var strip = document.querySelector('.omr-strip');
+        var cur = strip ? strip.querySelector('.omr-bubble.is-current') : null;
+        if (strip && cur && strip.scrollWidth > strip.clientWidth) {
+          var sr = strip.getBoundingClientRect();
+          var cr = cur.getBoundingClientRect();
+          if (cr.left < sr.left || cr.right > sr.right) {
+            strip.scrollLeft += (cr.left - sr.left) - (sr.width - cr.width) / 2;
+          }
+        }
+      }
     }
 
     /* ==========================================================
@@ -2212,6 +3504,7 @@
 
       if (action === 'switch-tab') { switchTab(el.getAttribute('data-tab')); return; }
       if (action === 'start-all') { startQuiz('all'); return; }
+      if (action === 'start-mini') { startQuiz('mini'); return; }
       if (action === 'start-subject') { startQuiz('subject', el.getAttribute('data-subject')); return; }
       if (action === 'start-wrong') { startQuiz('wrong'); return; }
       if (action === 'select-option') { selectOption(el.getAttribute('data-qid'), parseInt(el.getAttribute('data-idx'), 10)); return; }
@@ -2251,7 +3544,7 @@
     /* 디버깅·검증용 핸들(화면에는 보이지 않음) */
     window.__CBT__ = {
       CONFIG: CONFIG, state: state, QUESTIONS: QUESTIONS, SUBJECTS: SUBJECTS,
-      pickQuestions: pickQuestions, startQuiz: startQuiz, startCustom: startCustom,
+      pickQuestions: pickQuestions, miniIds: miniIds, startQuiz: startQuiz, startCustom: startCustom,
       beginSession: beginSession, selectOption: selectOption, goTo: goTo,
       nextQuestion: nextQuestion, prevQuestion: prevQuestion, submitQuiz: submitQuiz,
       finalize: finalize, computeResults: computeResults, tick: tick, formatTime: formatTime,
