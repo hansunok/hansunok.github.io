@@ -3,35 +3,587 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>글틈</title>
+<title>글틈 — 읽고, 쓰고, 남기는 독서·글쓰기 기록 앱</title>
+<meta name="description" content="읽은 책을 저장하고, 글을 쓸 때 그 책의 글귀를 바로 인용하는 한국어 독서·글쓰기 기록 앱. 안드로이드(Android 7.0 이상), 무료.">
+<meta name="theme-color" content="#FAF9F5">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9185416760411328" crossorigin="anonymous"></script>
 <style>
-  body { font-family: system-ui, -apple-system, "Noto Sans KR", sans-serif; max-width: 560px; margin: 48px auto; padding: 0 20px; color: #183D33; line-height: 1.7; }
-  h1 { font-size: 28px; margin-bottom: 4px; }
-  p { color: #69756E; }
-  a { color: #2E6C56; font-weight: 600; }
-  li { margin: 6px 0; }
-  .tool-card { margin: 32px 0 8px; padding: 20px 22px; border: 1px solid #D6E4DC; border-radius: 14px; background: #F5FAF7; }
-  .tool-card .label { display: inline-block; font-size: 12px; font-weight: 600; color: #2E6C56; margin-bottom: 6px; }
-  .tool-card h2 { font-size: 20px; margin: 0 0 6px; color: #183D33; }
-  .tool-card p { margin: 0 0 14px; }
-  .tool-card .btn { display: inline-block; background: #2E6C56; color: #fff; text-decoration: none; padding: 10px 18px; border-radius: 10px; font-weight: 600; }
-  .tool-card .btn:hover { background: #245646; }
+  :root {
+    --paper: #FAF9F5;
+    --paper-soft: #FBFBF8;
+    --ink: #183D33;
+    --ink-soft: #46564F;
+    --muted: #6C7770;
+    --moss: #2E6C56;
+    --moss-dark: #235545;
+    --sage: #F2F7F4;
+    --sage-deep: #E2EFE8;
+    --line: #DFDDD4;
+    --line-cool: #D4E1DA;
+    --white: #FFFFFF;
+    --navy: #1E3450;
+    --navy-soft: #2B4767;
+    --amber: #F2B84B;
+    --amber-deep: #A66A12;
+    --serif: 'Nanum Myeongjo', 'Noto Serif KR', 'Apple SD Gothic Neo', Georgia, 'Times New Roman', serif;
+    --sans: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background-color: var(--paper);
+    background-image: radial-gradient(1100px 520px at 50% -180px, #FFFFFF 0%, rgba(255,255,255,0) 70%);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+
+  a { color: var(--moss); }
+  a:focus-visible, button:focus-visible {
+    outline: 2px solid var(--moss);
+    outline-offset: 3px;
+    border-radius: 8px;
+  }
+
+  .wrap {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 22px;
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px; height: 1px;
+    padding: 0; margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  /* ── Hero ───────────────────────────────── */
+  .hero {
+    padding: 56px 0 12px;
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 22px;
+    padding: 6px 14px;
+    border: 1px solid var(--line-cool);
+    border-radius: 999px;
+    background: var(--sage);
+    color: var(--moss);
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    line-height: 1.4;
+  }
+  .badge::before {
+    content: "";
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--moss);
+    flex: none;
+  }
+
+  .wordmark {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: clamp(52px, 12vw, 78px);
+    font-weight: 700;
+    line-height: 1.04;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+  .wordmark .dot { color: var(--moss); }
+
+  .hero-sub {
+    max-width: 540px;
+    margin: 18px 0 0;
+    font-size: 17px;
+    line-height: 1.8;
+    color: var(--ink-soft);
+  }
+
+  .cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-top: 30px;
+  }
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 26px;
+    border-radius: 999px;
+    background: var(--moss);
+    color: #FFFFFF;
+    font-size: 15.5px;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: -0.01em;
+    box-shadow: 0 10px 24px -14px rgba(24, 61, 51, 0.55);
+    transition: background-color 0.18s ease, transform 0.18s ease;
+  }
+  .btn-primary:hover { background: var(--moss-dark); transform: translateY(-1px); }
+  .btn-primary svg { width: 15px; height: 15px; flex: none; }
+
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 13px 20px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--paper-soft);
+    color: var(--ink);
+    font-size: 14.5px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: border-color 0.18s ease, background-color 0.18s ease;
+  }
+  .btn-secondary:hover { border-color: var(--moss); background: var(--sage); }
+  .btn-secondary svg { width: 14px; height: 14px; flex: none; transition: transform 0.18s ease; }
+  .btn-secondary:hover svg { transform: translateY(2px); }
+
+  .hero-meta {
+    margin: 18px 0 0;
+    font-size: 13px;
+    color: var(--muted);
+    letter-spacing: 0.01em;
+  }
+
+  /* ── Quote ribbon ───────────────────────── */
+  .quote-card {
+    position: relative;
+    margin: 44px 0 0;
+    padding: 26px 26px 24px 30px;
+    border-left: 3px solid var(--moss);
+    border-radius: 0 18px 18px 0;
+    background: var(--sage);
+  }
+  .quote-card .mark {
+    display: block;
+    margin-bottom: 2px;
+    font-family: var(--serif);
+    font-size: 40px;
+    line-height: 1;
+    color: var(--moss);
+    opacity: 0.55;
+  }
+  .quote-card blockquote {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: clamp(19px, 3.4vw, 23px);
+    font-weight: 700;
+    line-height: 1.65;
+    color: var(--ink);
+  }
+  .quote-card figcaption {
+    margin-top: 12px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  /* ── Sections ───────────────────────────── */
+  section { scroll-margin-top: 24px; }
+
+  .section-head { margin: 64px 0 22px; }
+  .eyebrow {
+    margin: 0 0 8px;
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    color: var(--moss);
+  }
+  .section-title {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: clamp(26px, 4.6vw, 32px);
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+  }
+  .section-lead {
+    margin: 10px 0 0;
+    font-size: 15.5px;
+    color: var(--ink-soft);
+  }
+
+  /* ── Features ───────────────────────────── */
+  .features {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .feature {
+    position: relative;
+    padding: 24px 24px 26px;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    background: var(--sage);
+    transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
+  }
+  .feature:hover {
+    border-color: #C4D8CE;
+    box-shadow: 0 18px 36px -26px rgba(24, 61, 51, 0.35);
+    transform: translateY(-2px);
+  }
+
+  .feature-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+  }
+  .feature-icon {
+    display: grid;
+    place-items: center;
+    width: 44px; height: 44px;
+    border-radius: 13px;
+    background: var(--sage-deep);
+    color: var(--moss);
+  }
+  .feature-icon svg { width: 22px; height: 22px; }
+  .feature-num {
+    font-family: var(--serif);
+    font-size: 14px;
+    font-style: italic;
+    color: #93A79C;
+    letter-spacing: 0.04em;
+  }
+
+  .feature h3 {
+    margin: 0 0 8px;
+    font-family: var(--serif);
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: var(--ink);
+  }
+  .feature p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.78;
+    color: #4E5D56;
+  }
+
+  /* ── Trust strip ────────────────────────── */
+  .trust {
+    margin-top: 56px;
+    padding: 26px 24px;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    background: var(--paper-soft);
+  }
+  .trust-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 16px;
+    padding: 0;
+    list-style: none;
+  }
+  .trust-pills li {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 13px;
+    border: 1px solid var(--line-cool);
+    border-radius: 999px;
+    background: var(--white);
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #2F4A40;
+    line-height: 1.4;
+  }
+  .trust-pills svg { width: 13px; height: 13px; flex: none; color: var(--moss); }
+  .trust-notes {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 14px;
+    color: var(--ink-soft);
+  }
+  .trust-notes li {
+    position: relative;
+    padding-left: 16px;
+    margin: 4px 0;
+  }
+  .trust-notes li::before {
+    content: "";
+    position: absolute;
+    left: 2px; top: 0.72em;
+    width: 5px; height: 5px;
+    border-radius: 50%;
+    background: var(--moss);
+    opacity: 0.65;
+  }
+  .trust-note-sub {
+    display: block;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+
+  /* ── Other web tool ─────────────────────── */
+  .tool-section { margin-top: 64px; }
+
+  .tool-card {
+    position: relative;
+    overflow: hidden;
+    padding: 28px 26px 30px;
+    border-radius: 22px;
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-soft) 100%);
+    color: #E8EFF5;
+    box-shadow: 0 24px 46px -30px rgba(18, 35, 56, 0.65);
+  }
+  .tool-card::after {
+    content: "";
+    position: absolute;
+    right: -70px; top: -70px;
+    width: 190px; height: 190px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(242, 184, 75, 0.30) 0%, rgba(242, 184, 75, 0) 68%);
+    pointer-events: none;
+  }
+
+  .tool-label {
+    display: inline-block;
+    margin-bottom: 12px;
+    padding: 4px 12px;
+    border: 1px solid rgba(242, 184, 75, 0.45);
+    border-radius: 999px;
+    background: rgba(242, 184, 75, 0.14);
+    color: #F5C46A;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    line-height: 1.5;
+  }
+
+  .tool-card h2 {
+    margin: 0 0 8px;
+    font-family: var(--serif);
+    font-size: clamp(22px, 4vw, 26px);
+    font-weight: 700;
+    line-height: 1.35;
+    color: #FFFFFF;
+  }
+  .tool-card p {
+    margin: 0 0 20px;
+    font-size: 14.5px;
+    color: #BDCEDD;
+  }
+  .tool-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 22px;
+    border-radius: 999px;
+    background: var(--amber);
+    color: #1B2E44;
+    font-size: 14.5px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.18s ease, transform 0.18s ease;
+  }
+  .tool-btn:hover { background: #F8C86C; transform: translateY(-1px); }
+  .tool-btn .arrow { transition: transform 0.18s ease; }
+  .tool-btn:hover .arrow { transform: translateX(3px); }
+
+  /* ── Footer ─────────────────────────────── */
+  .footer {
+    margin-top: 64px;
+    padding: 26px 0 44px;
+    border-top: 1px solid var(--line);
+    font-size: 13.5px;
+    color: var(--muted);
+  }
+  .footer-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 14px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .footer-links a {
+    color: var(--moss);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: rgba(46, 108, 86, 0.35);
+    text-underline-offset: 3px;
+  }
+  .footer-links a:hover { text-decoration-color: var(--moss); }
+  .footer-copy { margin: 4px 0 0; font-size: 12.5px; color: var(--muted); }
+
+  /* ── Responsive ─────────────────────────── */
+  @media (min-width: 640px) {
+    .wrap { padding: 0 28px; }
+    .hero { padding: 84px 0 16px; }
+    .quote-card { margin-top: 52px; padding: 32px 34px 30px 38px; }
+    .features { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .feature { padding: 26px 26px 28px; }
+    .trust { padding: 28px 28px; }
+    .tool-card { padding: 34px 34px 36px; }
+    .footer-inner { flex-direction: row; flex-wrap: wrap; justify-content: space-between; align-items: center; }
+    .footer-copy { margin: 0; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; }
+    .feature:hover, .btn-primary:hover, .tool-btn:hover { transform: none; }
+  }
 </style>
 </head>
 <body>
-  <h1>글틈</h1>
-  <p>글쓰기와 독서 기록을 한곳에 모으는 안드로이드 앱입니다.</p>
-  <ul>
-    <li><a href="https://play.google.com/store/apps/details?id=com.geultteum.app">Google Play에서 보기</a></li>
-    <li><a href="https://sites.google.com/view/geultteum">개인정보처리방침</a></li>
-  </ul>
 
-  <section class="tool-card" aria-label="무료 학습 도구">
-    <span class="label">무료 학습 도구</span>
-    <h2>전기기능사 필기 CBT 모의고사</h2>
-    <p>무료 연습문제·해설·핵심 공식 정리</p>
-    <a class="btn" href="exam_elec.html">모의고사 풀어보기 →</a>
-  </section>
+  <main class="wrap">
+
+    <!-- Hero -->
+    <header class="hero">
+      <p class="badge">Android · 독서·글쓰기 기록 앱</p>
+      <h1 class="wordmark">글틈<span class="dot">.</span></h1>
+      <p class="hero-sub">읽은 책을 저장하고, 글을 쓸 때 그 책의 글귀를 바로 인용하고 싶어서 만든 한국어 독서·글쓰기 기록 앱.</p>
+      <div class="cta-row">
+        <a class="btn-primary" href="https://play.google.com/store/apps/details?id=com.geultteum.app" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.4v17.2a1 1 0 0 0 1.53.85l13.6-8.6a1 1 0 0 0 0-1.7L6.53 2.55A1 1 0 0 0 5 3.4Z"/></svg>
+          Google Play에서 받기
+        </a>
+        <a class="btn-secondary" href="#features">
+          기능 살펴보기
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </a>
+      </div>
+      <p class="hero-meta">Android 7.0 이상 · 무료</p>
+    </header>
+
+    <!-- Story pull-quote -->
+    <figure class="quote-card">
+      <span class="mark" aria-hidden="true">&ldquo;</span>
+      <blockquote>읽은 책을 저장하고, 글을 쓸 때 그 책의 글귀를 바로 인용하고 싶었습니다.</blockquote>
+      <figcaption>— 글틈을 만들며</figcaption>
+    </figure>
+
+    <!-- Features -->
+    <section id="features" aria-labelledby="features-title">
+      <div class="section-head">
+        <p class="eyebrow">주요 기능</p>
+        <h2 class="section-title" id="features-title">읽고, 쓰고, 남기는 일을 한곳에서</h2>
+        <p class="section-lead">글쓰기부터 서재, 원고 내보내기까지.</p>
+      </div>
+
+      <div class="features">
+        <article class="feature">
+          <div class="feature-top">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+            </span>
+            <span class="feature-num" aria-hidden="true">01</span>
+          </div>
+          <h3>자유로운 글쓰기</h3>
+          <p>키보드뿐 아니라 사진, 사진 속 글자 인식, 손글씨, 음성 받아쓰기로 생각을 편하게 남기세요.</p>
+        </article>
+
+        <article class="feature">
+          <div class="feature-top">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </span>
+            <span class="feature-num" aria-hidden="true">02</span>
+          </div>
+          <h3>내 서재 &amp; 문장 인용</h3>
+          <p>책 표지를 찍으면 제목·저자·출판사가 입력되고, 인상 깊은 문장은 태그해 글쓰기 중 바로 인용할 수 있어요.</p>
+        </article>
+
+        <article class="feature">
+          <div class="feature-top">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            </span>
+            <span class="feature-num" aria-hidden="true">03</span>
+          </div>
+          <h3>홈 위젯 &amp; 목표 챌린지</h3>
+          <p>스치는 생각은 홈 위젯으로 바로 메모하고, 목표 챌린지로 기록 습관을 이어 가요.</p>
+        </article>
+
+        <article class="feature">
+          <div class="feature-top">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </span>
+            <span class="feature-num" aria-hidden="true">04</span>
+          </div>
+          <h3>A4 원고 내보내기 &amp; 백업</h3>
+          <p>표지와 작가의 말이 들어간 A4 원고(PDF·Word)로 내보내거나 백업 파일로 기기를 옮길 수 있어요.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Privacy & lightness strip -->
+    <section class="trust" aria-labelledby="trust-title">
+      <h2 class="sr-only" id="trust-title">가볍고 조용한 기록</h2>
+      <ul class="trust-pills">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>로그인 없음</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>기기 저장</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>수집 데이터 없음</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>백업 지원</li>
+      </ul>
+      <ul class="trust-notes">
+        <li>회원가입·로그인 없이 기기에 바로 저장</li>
+        <li>제3자 공유·수집 데이터 없음<span class="trust-note-sub">(스토어 표기 기준)</span></li>
+      </ul>
+    </section>
+
+    <!-- Other web tool -->
+    <section class="tool-section" aria-labelledby="tool-title">
+      <div class="section-head">
+        <p class="eyebrow">다른 웹 도구</p>
+      </div>
+      <div class="tool-card">
+        <span class="tool-label">무료 학습 도구</span>
+        <h2 id="tool-title">전기기능사 필기 CBT 모의고사</h2>
+        <p>무료 연습문제·해설·핵심 공식 정리</p>
+        <a class="tool-btn" href="exam_elec.html">모의고사 풀어보기 <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <ul class="footer-links">
+          <li><a href="https://sites.google.com/view/geultteum" rel="noopener noreferrer">개인정보처리방침</a></li>
+          <li>문의: <a href="mailto:hansunok@gmail.com">hansunok@gmail.com</a></li>
+        </ul>
+        <p class="footer-copy">© 2026 글틈 · Sunok Han</p>
+      </div>
+    </footer>
+
+  </main>
+
 </body>
 </html>
